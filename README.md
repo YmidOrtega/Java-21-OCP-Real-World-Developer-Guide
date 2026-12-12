@@ -1,98 +1,64 @@
 # Java 21 OCP Real-World Developer Guide
 
-Notas de estudio en español para preparar el examen **Oracle Certified Professional: Java SE 21 Developer (1Z0-830)**, con explicaciones, ejemplos y una orientación práctica al desarrollo del día a día.
+**Study notes for the Oracle Certified Professional: Java SE 21 Developer exam (1Z0-830), written while
+preparing for it.** Every chapter explains the topics with runnable examples, then closes with a summary,
+the points the exam leans on, review questions and their worked answers. The notes are written in Spanish.
 
-## 📘 Basado en
+> Built on *OCP Oracle Certified Professional Java SE 21 Developer Study Guide* by Jeanne Boyarsky and Scott
+> Selikoff (Sybex, Wiley), and following its chapters. A personal summary, not a substitute for the book.
 
-Este proyecto nace de la lectura y el estudio del libro:
+## Where it stands
 
-> **OCP Oracle Certified Professional Java SE 21 Developer Study Guide: Exam 1Z0-830**
-> *Jeanne Boyarsky y Scott Selikoff* — Sybex (Wiley)
+Chapters 1 to 13 are written, with 313 review questions answered. Chapter 14 is next.
 
-La estructura de capítulos sigue la del libro. Estas notas son un resumen personal y **no sustituyen al libro**: si te resultan útiles, te recomiendo adquirirlo para tener el material completo y apoyar a sus autores.
+| # | Chapter | Main topics | |
+|---|---|---|---|
+| — | Introduction | The exam, study strategy, objective map, initial assessment | done |
+| 1 | Building blocks | Class structure, packages and imports, data types, variables and scope | done |
+| 2 | Operators | Unary, binary, assignment and comparison operators, the ternary | done |
+| 3 | Making decisions | `if`, `switch` and pattern matching, loops, flow control | done |
+| 4 | Core APIs | `String`, `StringBuilder`, arrays, `Math`, dates and times | done |
+| 5 | Methods | Method design, access modifiers, `static`, varargs, overloading | done |
+| 6 | Class design | Inheritance, constructors, initialization, abstract classes, immutability | done |
+| 7 | Beyond classes | Interfaces, enums, sealed classes, records, nested classes, polymorphism | done |
+| 8 | Lambdas and functional interfaces | Lambdas, method references, built-in functional interfaces | done |
+| 9 | Collections and generics | `List`, `Set`, `Queue`, `Map`, sorting, sequenced collections, generics | done |
+| 10 | Streams | `Optional`, the Stream API, primitive streams, advanced pipelines | done |
+| 11 | Exceptions and localization | Exception handling, resources, formatting values, internationalization | done |
+| 12 | Modules | Modular programs, module declarations, services, migration | done |
+| 13 | Concurrency | Threads, the Concurrency API, thread-safe code, parallel streams | done |
+| 14 | I/O | Files and directories, I/O streams, NIO.2, serialization | pending |
 
-## 📚 Contenidos
+## Read it
 
-El proyecto está organizado en una introducción y **14 capítulos**:
+The notes are Markdown with [Obsidian](https://obsidian.md/) links (`[[...]]`). Open `src/` as a vault and
+start from `Indice/`, one note per chapter linking to its sections. On GitHub they read fine, but the
+internal links are not clickable.
 
-| #  | Capítulo                           | Temas principales                                              | Estado |
-|----|------------------------------------|----------------------------------------------------------------|:------:|
-| —  | Introducción                       | El examen, estrategias de estudio, mapa de objetivos, evaluación inicial | ✅ |
-| 1  | Bloques de Construcción            | Estructura de clases, paquetes e imports, tipos de datos, variables y alcance | ✅ |
-| 2  | Operadores                         | Operadores unarios, binarios, de asignación y comparación, ternario | ✅ |
-| 3  | Toma de decisiones                 | `if`, `switch` y pattern matching, bucles, control de flujo    | ✅ |
-| 4  | API principales                    | `String`, `StringBuilder`, arrays, `Math`, fechas y horas      | ✅ |
-| 5  | Métodos                            | Diseño de métodos, modificadores de acceso, `static`, varargs, sobrecarga | ✅ |
-| 6  | Diseño de clases                   | Herencia, constructores, inicialización, clases abstractas, inmutabilidad | ✅ |
-| 7  | Más allá de las clases             | Interfaces, enums, sealed classes, records, clases anidadas, polimorfismo | ✅ |
-| 8  | Lambdas e Interfaces Funcionales   | Lambdas, referencias a métodos, interfaces funcionales integradas | ✅ |
-| 9  | Colecciones y Genéricos            | `List`, `Set`, `Queue`, `Map`, ordenación, colecciones secuenciadas, genéricos | ✅ |
-| 10 | Streams                            | `Optional`, Stream API, streams primitivos, pipelines avanzados | ✅ |
-| 11 | Excepciones y Localización         | Manejo de excepciones, recursos, formato de valores, internacionalización | ✅ |
-| 12 | Módulos                            | Programas modulares, declaraciones de módulos, servicios, migración | ✅ |
-| 13 | Concurrencia                       | Hilos, Concurrency API, código thread-safe, streams paralelos  | ✅ |
-| 14 | I/O                                | Archivos y directorios, streams de I/O, NIO.2, serialización   | ⏳ |
+To study with them: run the snippets in a JDK 21 project, answer the review questions before opening the
+answers, and go over the summary and exam points last.
 
-Cada capítulo incluye sus secciones teóricas, un **resumen**, los **aspectos esenciales del examen**, **preguntas de repaso** y sus **respuestas**.
-
-## 📝 Estructura del repositorio
+## Layout
 
 ```
-Java-21-OCP-Real-World-Developer-Guide/
-├── src/
-│   ├── Indice/          # Una nota por capítulo con enlaces a sus secciones
-│   └── Contenido/       # Notas de cada capítulo (con sus imágenes)
-│       ├── Introducción/
-│       ├── Capítulo 1/
-│       └── ...
-└── README.md
+src/
+├── Indice/        One note per chapter, linking to its sections
+└── Contenido/     The notes, one folder per chapter, with their images
 ```
 
-## 💡 Recomendación: usar Obsidian
+## Notice
 
-Las notas están escritas en Markdown con enlaces de [Obsidian](https://obsidian.md/) (`[[...]]`), así que se aprovechan mejor desde ahí:
-
-1. Descarga [Obsidian](https://obsidian.md/).
-2. Abre la carpeta `src/` como bóveda.
-3. Empieza por las notas de `Indice/` y navega a cada sección.
-
-En GitHub también se pueden leer, aunque los enlaces internos no serán clicables.
-
-## 🚀 Cómo usar este proyecto
-
-1. Sigue los capítulos en orden, empezando por la introducción.
-2. Escribe y ejecuta los fragmentos de código en tu IDE para comprobar el comportamiento.
-3. Responde las preguntas de repaso antes de mirar las respuestas.
-4. Repasa el resumen y los aspectos esenciales antes del examen.
-
-**Requisitos:** [JDK 21](https://www.oracle.com/java/technologies/downloads/#java21), un IDE (IntelliJ IDEA, Eclipse o VS Code) y conocimientos básicos de programación.
-
-## 🎓 Sobre el examen 1Z0-830
-
-- **Certificación:** Oracle Certified Professional: Java SE 21 Developer
-- **Duración:** 120 minutos
-- **Preguntas:** 50 (opción múltiple)
-- **Puntuación mínima:** 68 %
-
-Los datos pueden cambiar; consulta siempre la [página oficial del examen en Oracle University](https://education.oracle.com/) para información actualizada, precio y objetivos.
-
-## 💬 Contribuciones
-
-Si encuentras errores o tienes sugerencias, abre un *issue* o un *pull request*.
-
-## ⚖️ Aviso
-
-Este es un proyecto personal de estudio, sin ánimo de lucro, y **no está afiliado ni respaldado** por Oracle, Sybex/Wiley ni los autores del libro. El contenido original del libro *OCP Oracle Certified Professional Java SE 21 Developer Study Guide* es propiedad de sus autores y su editorial. Oracle y Java son marcas registradas de Oracle y/o sus filiales.
+A personal, non-commercial study project, not affiliated with or endorsed by Oracle, Sybex/Wiley or the
+book's authors. The book's content belongs to its authors and publisher. Oracle and Java are registered
+trademarks of Oracle and/or its affiliates. For the exam's current format, price and objectives, see
+[Oracle University](https://education.oracle.com/).
 
 ---
 
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/plate-dark.svg" />
+  <img src="docs/img/plate-light.svg" alt="Plate: Java 21 OCP Guide, handbuilt by Ymid Ortega, exam 1Z0-830, study notes in Spanish, Obsidian, since 2026. Serial: review questions per chapter, 1 to 13, adding up to 313" width="880" />
+</picture>
 
-**Hecho con ☕ por [Ymid Ortega](https://github.com/YmidOrtega)**
-
-[![GitHub](https://img.shields.io/badge/GitHub-YmidOrtega-181717?logo=github)](https://github.com/YmidOrtega)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?logo=linkedin)](https://linkedin.com/in/ymidortega)
-
-*Si este proyecto te resulta útil, ¡considera darle una ⭐!*
-
-</div>
+<sub>The serial is the number of review questions in each chapter, 1 to 13, counted from each
+`Preguntas de repaso.md`. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
