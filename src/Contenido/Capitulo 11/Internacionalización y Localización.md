@@ -21,7 +21,7 @@ Al ejecutarlo, **imprime** `en_US`. Esto puede ser diferente en otra computadora
 
 **Hay que notar** el formato. Primero viene el código de idioma en minúsculas. El idioma siempre **es requerido**. Luego viene un guión bajo seguido del código de país en mayúsculas. El país es opcional. La imagen a continuación muestra los dos formatos para objetos `Locale` que **hay que** recordar.
 
-![[Formatos de configuración regional.jpeg]]
+![[Formatos de configuración regional.svg]]
 
 Como práctica, **hay que** asegurarse de entender por qué cada uno de estos identificadores de `Locale` es inválido:
 

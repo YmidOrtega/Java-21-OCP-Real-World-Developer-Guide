@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="340" viewBox="0 0 360 340" role="img" aria-label="Ejemplo de un Set: pandas, leones y cebras sin orden ni índice">
+<title>Ejemplo de un Set: pandas, leones y cebras sin orden ni índice</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="359" height="339" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="180.0" y="44.0" font-size="20" fill="#EBE5E7" text-anchor="middle" font-weight="500">Set</text>
+<circle cx="180" cy="190" r="128" fill="#121112" stroke="#4A4547" stroke-width="1.4"/>
+<text x="212.0" y="150.0" font-size="20" fill="#EBE5E7" text-anchor="start">pandas</text>
+<text x="84.0" y="200.0" font-size="20" fill="#EBE5E7" text-anchor="start">leones</text>
+<text x="186.0" y="262.0" font-size="20" fill="#EBE5E7" text-anchor="start">cebras</text>
+</g>
+</svg>

@@ -143,7 +143,7 @@ a -> a.canHop()
 - El operador de flecha (`->`) para separar el parámetro y el cuerpo
 - Un cuerpo que llama a un único método y devuelve el resultado de ese método
 
-![[Sintaxis lambda que omite partes opcionales.png]]
+![[Sintaxis lambda que omite partes opcionales.svg]]
 
 El segundo ejemplo muestra la forma más detallada de una lambda que devuelve un `boolean`.
 
@@ -151,7 +151,7 @@ El segundo ejemplo muestra la forma más detallada de una lambda que devuelve un
 - El operador de flecha (`->`) para separar el parámetro y el cuerpo
 - Un cuerpo que tiene una o más líneas de código, incluyendo un punto y coma (`;`) y una sentencia `return`
 
-!![[Sintaxis de lambda incluidas las partes opcionales.png]]
+!![[Sintaxis de lambda incluidas las partes opcionales.svg]]
 
 Los paréntesis alrededor de los parámetros lambda **se pueden** omitir solo si hay un único parámetro y su tipo no **se declara** explícitamente. Java hace esto porque los desarrolladores comúnmente usan las expresiones lambda de esta manera y pueden escribir lo menos posible.
 

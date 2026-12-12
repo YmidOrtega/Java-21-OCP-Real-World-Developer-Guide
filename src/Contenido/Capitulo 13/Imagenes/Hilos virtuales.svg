@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="500" viewBox="0 0 720 500" role="img" aria-label="Hilos virtuales: se montan en un carrier mientras corren y lo liberan al bloquearse">
+<title>Hilos virtuales: se montan en un carrier mientras corren y lo liberan al bloquearse</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="719" height="499" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="680.0" height="200.0" rx="6.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="50.0" font-size="17" fill="#EBE5E7" text-anchor="middle">Proceso (Programa de Java)</text>
+<rect x="40.0" y="66.0" width="640.0" height="36.0" rx="3.0" fill="#2d2b2c" stroke="#3D393B" stroke-width="1.2"/>
+<text x="360.0" y="88.9" font-size="14" fill="#EBE5E7" text-anchor="middle">Memoria compartida</text>
+<rect x="44.0" y="138.0" width="210.0" height="60.0" rx="30.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="163.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Carrier</text>
+<text x="100.0" y="181.2" font-size="14" fill="#EBE5E7" text-anchor="middle">Thread</text>
+<path d="M100.0,138.0 L100.0,104.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="284.0" y="138.0" width="210.0" height="60.0" rx="30.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="340.0" y="163.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Carrier</text>
+<text x="340.0" y="181.2" font-size="14" fill="#EBE5E7" text-anchor="middle">Thread</text>
+<path d="M340.0,138.0 L340.0,104.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="600.0" y="128.0" font-size="13" fill="#9C9396" text-anchor="middle" font-style="italic">Bloqueado</text>
+<path d="M100.0,198.0 L100.0,262.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#m0)"/>
+<g class="a1">
+<rect x="152.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="198.0" y="165.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="198.0" y="178.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">A</text>
+<rect x="576.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<rect x="568.0" y="158.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="614.0" y="175.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="614.0" y="188.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">B</text>
+</g>
+<g class="a2">
+<rect x="556.0" y="134.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<rect x="548.0" y="144.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="594.0" y="161.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="594.0" y="174.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">A</text>
+<rect x="576.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<rect x="568.0" y="158.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="614.0" y="175.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="614.0" y="188.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">B</text>
+</g>
+<g class="a3">
+<rect x="556.0" y="134.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<rect x="548.0" y="144.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="594.0" y="161.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="594.0" y="174.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">A</text>
+<rect x="152.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="198.0" y="165.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="198.0" y="178.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">B</text>
+</g>
+<g class="a4">
+<rect x="392.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="438.0" y="165.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="438.0" y="178.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">A</text>
+<rect x="152.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="198.0" y="165.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="198.0" y="178.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">B</text>
+</g>
+<g class="a5">
+<rect x="152.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="198.0" y="165.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="198.0" y="178.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">A</text>
+<rect x="576.0" y="148.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<rect x="568.0" y="158.0" width="92.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="614.0" y="175.4" font-size="11.5" fill="#F4A7B9" text-anchor="middle">Virtual</text>
+<text x="614.0" y="188.6" font-size="11.5" fill="#F4A7B9" text-anchor="middle">B</text>
+</g>
+<g class="a6">
+<text x="360.0" y="486.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">Virtual A corre montado en un carrier; Virtual B espera bloqueado.</text>
+</g>
+<g class="a7">
+<text x="360.0" y="486.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">A se bloquea (por ejemplo, en E/S): se desmonta y libera el carrier.</text>
+</g>
+<g class="a8">
+<text x="360.0" y="486.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">B se desbloquea y se monta en el carrier libre.</text>
+</g>
+<g class="a9">
+<text x="360.0" y="486.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">A se desbloquea y sigue en otro carrier.</text>
+</g>
+<g class="a10">
+<text x="360.0" y="486.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">Muchos hilos virtuales comparten pocos carriers.</text>
+</g>
+<rect x="20.0" y="250.0" width="680.0" height="104.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<rect x="50.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="130.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<rect x="280.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<rect x="510.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="590.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<text x="360.0" y="340.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Planificador de hilos del SO</text>
+<rect x="165.0" y="404.0" width="110.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<g font-size="16"><text x="231.13" y="434.5" font-size="10.6" fill="#F4A7B9">1</text><text x="200.31" y="430.0" fill="#F4A7B9" xml:space="preserve">CPU</text></g>
+<path d="M120.0,354.0 C120.0,378.0 220.0,358.0 220.0,402.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="445.0" y="404.0" width="110.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<g font-size="16"><text x="511.13" y="434.5" font-size="10.6" fill="#F4A7B9">n</text><text x="480.31" y="430.0" fill="#F4A7B9" xml:space="preserve">CPU</text></g>
+<path d="M600.0,354.0 C600.0,378.0 500.0,358.0 500.0,402.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="360.0" y="430.0" font-size="16" fill="#9C9396" text-anchor="middle">· · ·</text>
+</g>
+<style>.a1{animation:a1 9.5s step-end infinite}@keyframes a1{0.000%{opacity:1} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a2{animation:a2 9.5s step-end infinite}@keyframes a2{0.000%{opacity:0} 20.000%{opacity:1} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a3{animation:a3 9.5s step-end infinite}@keyframes a3{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:1} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a4{animation:a4 9.5s step-end infinite}@keyframes a4{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:1} 80.000%{opacity:0} 100%{opacity:0}} .a5{animation:a5 9.5s step-end infinite}@keyframes a5{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:1} 100%{opacity:1}} .a6{animation:a6 9.5s step-end infinite}@keyframes a6{0.000%{opacity:1} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a7{animation:a7 9.5s step-end infinite}@keyframes a7{0.000%{opacity:0} 20.000%{opacity:1} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a8{animation:a8 9.5s step-end infinite}@keyframes a8{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:1} 60.000%{opacity:0} 80.000%{opacity:0} 100%{opacity:0}} .a9{animation:a9 9.5s step-end infinite}@keyframes a9{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:1} 80.000%{opacity:0} 100%{opacity:0}} .a10{animation:a10 9.5s step-end infinite}@keyframes a10{0.000%{opacity:0} 20.000%{opacity:0} 40.000%{opacity:0} 60.000%{opacity:0} 80.000%{opacity:1} 100%{opacity:1}}</style>
+</svg>

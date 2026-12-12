@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="731" height="134" viewBox="0 0 731 134" role="img" aria-label="Stream pipeline: fuente, operaciones intermedias y operación terminal">
+<title>Stream pipeline: fuente, operaciones intermedias y operación terminal</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="730" height="133" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="24.0" y="51.0" width="91.4" height="32.0" rx="16.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="69.7" y="72.2" font-size="15" fill="#F4A7B9" text-anchor="middle">Fuente</text>
+<rect x="155.4" y="24.0" width="310.0" height="86.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="310.4" y="50.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Operaciones intermedias</text>
+<rect x="505.4" y="51.0" width="202.2" height="32.0" rx="16.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="606.5" y="72.2" font-size="15" fill="#F4A7B9" text-anchor="middle">Operación terminal</text>
+<path d="M115.4,67.0 L155.4,67.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M465.4,67.0 L505.4,67.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="185.4" y="70.0" width="46.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="253.4" y="70.0" width="46.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M231.4,84.0 L253.4,84.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="321.4" y="70.0" width="46.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M299.4,84.0 L321.4,84.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="389.4" y="70.0" width="46.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M367.4,84.0 L389.4,84.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="290" viewBox="0 0 780 290" role="img" aria-label="Tipos de herencia: simple, con un único padre por clase, y múltiple, con varios padres">
+<title>Tipos de herencia: simple, con un único padre por clase, y múltiple, con varios padres</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="779" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="160.0" y="28.0" width="80.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="200.0" y="50.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Animal</text>
+<rect x="52.0" y="108.0" width="96.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="130.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Mamífero</text>
+<rect x="272.0" y="108.0" width="56.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="300.0" y="130.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Ave</text>
+<path d="M100.0,108.0 L180.0,64.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M300.0,108.0 L220.0,64.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="-6.0" y="188.0" width="112.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="50.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Murciélago</text>
+<path d="M50.0,188.0 L84.0,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="114.0" y="188.0" width="72.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="150.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Tigre</text>
+<path d="M150.0,188.0 L116.0,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="218.0" y="188.0" width="64.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="250.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Loro</text>
+<path d="M250.0,188.0 L290.7,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="310.0" y="188.0" width="80.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="350.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Águila</text>
+<path d="M350.0,188.0 L309.3,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="200.0" y="262.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Herencia simple</text>
+<rect x="554.0" y="108.0" width="72.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="590.0" y="130.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Perro</text>
+<rect x="450.0" y="28.0" width="80.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="490.0" y="50.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Animal</text>
+<path d="M545.0,108.0 L490.0,64.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<rect x="546.0" y="28.0" width="88.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="590.0" y="50.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Mascota</text>
+<path d="M590.0,108.0 L590.0,64.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<rect x="642.0" y="28.0" width="96.0" height="36.0" rx="18.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="690.0" y="50.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Amistoso</text>
+<path d="M635.0,108.0 L690.0,64.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<rect x="504.0" y="188.0" width="72.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="540.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Husky</text>
+<path d="M540.0,188.0 L572.0,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="596.0" y="188.0" width="88.0" height="36.0" rx="18.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="640.0" y="210.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Caniche</text>
+<path d="M640.0,188.0 L608.0,144.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="590.0" y="262.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Herencia múltiple</text>
+</g>
+</svg>

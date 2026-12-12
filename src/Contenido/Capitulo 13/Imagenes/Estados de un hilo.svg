@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-label="Estados de un hilo: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING y TERMINATED">
+<title>Estados de un hilo: NEW, RUNNABLE, BLOCKED, WAITING, TIMED_WAITING y TERMINATED</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="879" height="449" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="50.0" width="200.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="28.0" y="58.0" width="184.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="120.0" y="76.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">NEW</text>
+<text x="32.0" y="106.0" font-size="12" fill="#EBE5E7" text-anchor="start">Creado pero no</text>
+<text x="32.0" y="121.6" font-size="12" fill="#EBE5E7" text-anchor="start">iniciado</text>
+<rect x="300.0" y="50.0" width="200.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="308.0" y="58.0" width="184.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="400.0" y="76.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">RUNNABLE</text>
+<text x="312.0" y="106.0" font-size="12" fill="#EBE5E7" text-anchor="start">Ejecutándose o listo</text>
+<text x="312.0" y="121.6" font-size="12" fill="#EBE5E7" text-anchor="start">para ejecutarse</text>
+<rect x="640.0" y="50.0" width="220.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="648.0" y="58.0" width="204.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="750.0" y="76.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">TERMINATED</text>
+<text x="652.0" y="106.0" font-size="12" fill="#EBE5E7" text-anchor="start">Tarea completada</text>
+<rect x="20.0" y="330.0" width="230.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="28.0" y="338.0" width="214.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="135.0" y="356.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">BLOCKED</text>
+<text x="32.0" y="386.0" font-size="12" fill="#EBE5E7" text-anchor="start">Esperando para entrar</text>
+<text x="32.0" y="401.6" font-size="12" fill="#EBE5E7" text-anchor="start">a un bloque sincronizado</text>
+<rect x="300.0" y="330.0" width="220.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="308.0" y="338.0" width="204.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="410.0" y="356.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">WAITING</text>
+<text x="312.0" y="386.0" font-size="12" fill="#EBE5E7" text-anchor="start">Esperando indefinidamente</text>
+<text x="312.0" y="401.6" font-size="12" fill="#EBE5E7" text-anchor="start">para ser notificado</text>
+<rect x="640.0" y="330.0" width="220.0" height="92.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="648.0" y="338.0" width="204.0" height="28.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="750.0" y="356.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">TIMED_WAITING</text>
+<text x="652.0" y="386.0" font-size="12" fill="#EBE5E7" text-anchor="start">Esperando un tiempo</text>
+<text x="652.0" y="401.6" font-size="12" fill="#EBE5E7" text-anchor="start">especificado</text>
+<text x="120.0" y="22.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Crear hilo</text>
+<path d="M120.0,28.0 L120.0,48.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M220.0,86.8 L300.0,86.8" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<g font-size="13"><text x="232.00" y="80.0" fill="#8FD3C7">start</text><text x="272.00" y="80.0" fill="#978A8D">(</text><text x="280.00" y="80.0" fill="#978A8D">)</text></g>
+<path d="M500.0,86.8 L640.0,86.8" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="570.0" y="62.0" font-size="11.5" fill="#EBE5E7" text-anchor="middle"><tspan fill="#F2C98A">run()</tspan></text>
+<text x="570.0" y="77.0" font-size="11.5" fill="#EBE5E7" text-anchor="middle">se completa</text>
+<path d="M312.0,142.0 L146.5,330.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M204.0,330.0 L340.0,142.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="200.0" y="236.0" font-size="11.5" fill="#EBE5E7" text-anchor="end">Recurso</text>
+<text x="200.0" y="250.9" font-size="11.5" fill="#EBE5E7" text-anchor="end">solicitado</text>
+<text x="272.0" y="286.0" font-size="11.5" fill="#EBE5E7" text-anchor="start">Recurso</text>
+<text x="272.0" y="300.9" font-size="11.5" fill="#EBE5E7" text-anchor="start">concedido</text>
+<path d="M380.0,142.0 L366.0,330.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M436.4,330.0 L424.0,142.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="358.0" y="250.0" font-size="11.5" fill="#EBE5E7" text-anchor="end"><tspan fill="#F2C98A">wait()</tspan></text>
+<text x="446.0" y="214.0" font-size="11.5" fill="#EBE5E7" text-anchor="start"><tspan fill="#F2C98A">notify()</tspan></text>
+<text x="446.0" y="228.9" font-size="11.5" fill="#EBE5E7" text-anchor="start">o <tspan fill="#F2C98A">interrupt()</tspan></text>
+<path d="M490.0,142.0 L772.0,330.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M673.0,330.0 L460.0,142.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="650.0" y="214.0" font-size="11.5" fill="#EBE5E7" text-anchor="end"><tspan fill="#F2C98A">sleep()</tspan></text>
+<text x="575.0" y="300.0" font-size="11.5" fill="#EBE5E7" text-anchor="end">Tiempo transcurrido</text>
+<text x="575.0" y="314.9" font-size="11.5" fill="#EBE5E7" text-anchor="end">o <tspan fill="#F2C98A">interrupt()</tspan></text>
+</g>
+</svg>

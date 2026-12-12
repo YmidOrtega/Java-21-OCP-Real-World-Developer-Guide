@@ -78,7 +78,7 @@ Por lo tanto, cambiar con éxito la referencia de un objeto a un nuevo tipo de r
 
 Usando el ejemplo de `Lemur`, **se ilustra** esta propiedad en la siguiente imagen.
 
-![[Objeto frente a referencia.png]]
+![[Objeto frente a referencia.svg]]
 
 Como **se puede ver** en la imagen, el mismo objeto existe en memoria independientemente de cuál referencia está apuntando a él. Dependiendo del tipo de la referencia, solo **se puede** tener acceso a ciertos métodos. Por ejemplo, la referencia `hasTail` tiene acceso al método `isTailStriped()` pero no tiene acceso a la variable `age` definida en la clase `Lemur`. Como **se aprenderá** en la siguiente sección, es posible recuperar el acceso a la variable `age` moldeando explícitamente la referencia `hasTail` a una referencia de tipo `Lemur`.
 

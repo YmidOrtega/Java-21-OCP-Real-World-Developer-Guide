@@ -2,7 +2,7 @@ En esta sección, **se aprende** a crear un servicio. Un servicio está compuest
 
 En la sección de servicios **se usa** una aplicación de tours (_tour application_). Tiene cuatro módulos que **se muestran** en la siguiente imagen. En este ejemplo, los módulos `zoo.tours.api` y `zoo.tours.reservations` componen el servicio, ya que consisten en la interfaz y la funcionalidad de búsqueda.
 
-![[Módulos en la aplicación tour.jpg]]
+![[Módulos en la aplicación tour.svg]]
 
 > **Nota:** No **se requiere** tener cuatro módulos separados. **Se hace** para ilustrar los conceptos. Por ejemplo, la interfaz del proveedor de servicio y el localizador de servicios podrían estar en el mismo módulo.
 

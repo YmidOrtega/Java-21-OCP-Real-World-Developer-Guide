@@ -2,7 +2,7 @@
 
 **Se puede** visualizar un `Map` como se muestra en la imagen a continuación. No **se necesita** conocer los nombres de las interfaces específicas que implementan los diferentes mapas, pero sí **se debe** saber que `LinkedHashMap` mantiene el orden de inserción y `TreeMap` mantiene los elementos ordenados por clave.
 
-![[Ejemplo de un Map.png]]
+![[Ejemplo de un Map.svg]]
 
 Lo principal que todas las clases `Map` tienen en común es que tienen **claves** (_keys_) y **valores** (_values_). Más allá de eso, cada una ofrece diferente funcionalidad. A continuación, **se analizarán** las implementaciones que **se necesitan** conocer y los métodos disponibles.
 
@@ -26,7 +26,7 @@ A diferencia de `List` y `Set`, esto no es lo ideal. Pasar claves y valores es m
 
 ### Comparación de Implementaciones de Map
 
-Según la imagen [[Framework de Colecciones de Java.png]], `HashMap`, `LinkedHashMap` y `TreeMap` son las tres clases que implementan la interfaz `Map`.
+Según la imagen [[Framework de Colecciones de Java.svg]], `HashMap`, `LinkedHashMap` y `TreeMap` son las tres clases que implementan la interfaz `Map`.
 
 - Un `HashMap` almacena las claves en una tabla hash. Esto significa que utiliza el método `hashCode()` de las claves para recuperar sus valores de manera más eficiente.
 - Al igual que `LinkedHashSet`, el `LinkedHashMap` soporta la iteración sobre los elementos en un orden bien definido. Este es generalmente el orden de inserción, aunque también incluye métodos para añadir o eliminar elementos al principio o al final del mapa.

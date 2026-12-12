@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="310" viewBox="0 0 850 310" role="img" aria-label="Estructura de una instrucción if/else">
+<title>Estructura de una instrucción if/else</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="849" height="309" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="40.00" y="120.0" fill="#FF6B81">if</text><text x="69.54" y="120.0" fill="#978A8D">(</text><text x="79.39" y="120.0" fill="#EBE5E7">booleanExpression</text><text x="246.77" y="120.0" fill="#978A8D">)</text><text x="266.47" y="120.0" fill="#978A8D">{</text><text x="79.39" y="155.2" fill="#7B6D71">// Rama si es verdadero</text><text x="40.00" y="190.4" fill="#978A8D">}</text><text x="59.69" y="190.4" fill="#FF6B81">else</text><text x="108.92" y="190.4" fill="#978A8D">{</text><text x="79.39" y="225.6" fill="#7B6D71">// Rama si es falso</text><text x="40.00" y="260.8" fill="#978A8D">}</text></g>
+<text x="24.0" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">palabra clave if</text>
+<path d="M49.8,46.0 L49.8,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="163.1" y="62.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Paréntesis (obligatorios)</text>
+<path d="M163.1,67.0 L163.1,92.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M163.1,92.2 L80.5,92.2 Q74.5,92.2 74.5,98.2 L74.5,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M163.1,92.2 L245.7,92.2 Q251.7,92.2 251.7,98.2 L251.7,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M560,114.9 V255.7" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M560.0,114.9 L281.3,114.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M560.0,185.3 L123.8,185.3" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M560.0,255.7 L54.8,255.7" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M560.0,165.7 L49.4,165.7 Q44.9,165.7 44.9,170.1 L44.9,174.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M560,150.1 H572" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="578.0" y="138.1" font-size="12.5" fill="#EBE5E7" text-anchor="start">Llaves requeridas para un bloque de</text>
+<text x="578.0" y="154.3" font-size="12.5" fill="#EBE5E7" text-anchor="start">múltiples sentencias, opcionales</text>
+<text x="578.0" y="170.6" font-size="12.5" fill="#EBE5E7" text-anchor="start">para una sola sentencia</text>
+<text x="306.5" y="247.6" font-size="12.5" fill="#EBE5E7" text-anchor="start">Palabra clave else opcional</text>
+<path d="M300.5,243.6 L294.5,243.6 Q288.5,243.6 288.5,237.6 L288.5,207.9 Q288.5,201.9 282.5,201.9 L82.4,201.9 Q79.4,201.9 79.4,198.9 L79.4,195.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

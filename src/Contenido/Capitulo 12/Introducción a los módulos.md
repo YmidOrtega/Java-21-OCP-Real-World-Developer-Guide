@@ -20,11 +20,11 @@ En el Capítulo 1, "Bloques de Construcción", **se tuvo** una pequeña aplicaci
 
 Un módulo es un grupo de uno o más paquetes más un archivo especial llamado `module-info.java`. El contenido de este archivo es la declaración de módulo. La siguiente imagen muestra solo algunos de los módulos que un zoológico podría necesitar. **Se decidió** centrar el ejemplo en las interacciones con los animales. El zoológico completo podría tener fácilmente una docena de módulos. En ella **se observa** que hay flechas entre muchos de los módulos. Estas representan dependencias, donde un módulo depende del código de otro. El personal necesita alimentar a los animales para conservar sus empleos. La línea de `zoo.staff` a `zoo.animal.feeding` muestra que el primero depende del segundo.
 
-![[Diseño de un sistema modular.jpg]]
+![[Diseño de un sistema modular.svg]]
 
 Ahora **se profundiza** en uno de estos módulos. La siguiente imagen muestra qué hay dentro del módulo `zoo.animal.talks`. Hay tres paquetes con dos clases cada uno. (Es un zoológico pequeño.) También hay un archivo extraño llamado `module-info.java`. **Se requiere** que este archivo esté dentro de todos los módulos. **Se explica** esto con más detalle más adelante en el capítulo.
 
-![[Dentro de un módulo.jpg]]
+![[Dentro de un módulo.svg]]
 
 ### Beneficios de los módulos
 

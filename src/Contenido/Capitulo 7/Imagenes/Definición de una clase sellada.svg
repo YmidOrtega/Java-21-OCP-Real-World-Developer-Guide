@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="Definición de una clase sellada: sealed, permits y subclases final o non-sealed">
+<title>Definición de una clase sellada: sealed, permits y subclases final o non-sealed</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="15"><text x="210.00" y="150.0" fill="#FF6B81">public</text><text x="274.62" y="150.0" fill="#FF6B81">sealed</text><text x="339.23" y="150.0" fill="#FF6B81">class</text><text x="394.62" y="150.0" fill="#F4C1CB">Bear</text><text x="440.77" y="150.0" fill="#FF6B81">permits</text><text x="514.62" y="150.0" fill="#F4C1CB">Kodiak</text><text x="570.01" y="150.0" fill="#978A8D">,</text><text x="588.47" y="150.0" fill="#F4C1CB">Panda</text><text x="643.86" y="150.0" fill="#978A8D">{</text><text x="653.09" y="150.0" fill="#978A8D">}</text><text x="210.00" y="186.0" fill="#FF6B81">public</text><text x="274.62" y="186.0" fill="#FF6B81">final</text><text x="330.00" y="186.0" fill="#FF6B81">class</text><text x="385.39" y="186.0" fill="#F4C1CB">Kodiak</text><text x="450.01" y="186.0" fill="#FF6B81">extends</text><text x="523.85" y="186.0" fill="#F4C1CB">Bear</text><text x="570.01" y="186.0" fill="#978A8D">{</text><text x="579.24" y="186.0" fill="#978A8D">}</text><text x="210.00" y="222.0" fill="#FF6B81">public</text><text x="274.62" y="222.0" fill="#FF6B81">non-sealed</text><text x="376.16" y="222.0" fill="#FF6B81">class</text><text x="431.54" y="222.0" fill="#F4C1CB">Panda</text><text x="486.93" y="222.0" fill="#FF6B81">extends</text><text x="560.78" y="222.0" fill="#F4C1CB">Bear</text><text x="606.93" y="222.0" fill="#978A8D">{</text><text x="616.16" y="222.0" fill="#978A8D">}</text></g>
+<text x="262.3" y="92.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave <tspan fill="#F2C98A">sealed</tspan></text>
+<path d="M302.3,97.0 L302.3,135.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="372.3" y="66.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave <tspan fill="#F2C98A">class</tspan></text>
+<path d="M362.3,71.0 L362.3,135.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="503.1" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave <tspan fill="#F2C98A">permits</tspan></text>
+<path d="M473.1,45.0 L473.1,135.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M514.6,131.0 Q514.6,124.0 522.6,124.0 H566.6 Q574.6,124.0 574.6,117.0 Q574.6,124.0 582.6,124.0 H626.6 Q634.6,124.0 634.6,131.0" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="614.6" y="66.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Lista de clases permitidas</text>
+<path d="M574.6,71.0 L574.6,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="20.0" y="180.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">modificador de</text>
+<text x="20.0" y="196.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">subclase: <tspan fill="#F2C98A">final</tspan>,</text>
+<text x="20.0" y="212.5" font-size="12.5" fill="#EBE5E7" text-anchor="start"><tspan fill="#F2C98A">sealed</tspan> o</text>
+<text x="20.0" y="228.8" font-size="12.5" fill="#EBE5E7" text-anchor="start"><tspan fill="#F2C98A">non-sealed</tspan></text>
+<path d="M150.0,164.0 Q224.3,159.1 297.7,172.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M150.0,236.0 Q235.9,242.3 320.8,228.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="731.0" y="188.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Extiende</text>
+<text x="731.0" y="204.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">clase</text>
+<text x="731.0" y="220.5" font-size="12.5" fill="#EBE5E7" text-anchor="middle">sealed</text>
+<path d="M705.0,164.0 Q623.2,158.2 542.3,172.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M705.0,236.0 Q641.7,239.6 579.2,228.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

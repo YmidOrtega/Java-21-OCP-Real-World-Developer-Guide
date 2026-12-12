@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="340" viewBox="0 0 640 340" role="img" aria-label="Definición de una enumeración sencilla: Season con cuatro valores">
+<title>Definición de una enumeración sencilla: Season con cuatro valores</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="639" height="339" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="22"><text x="60.00" y="160.0" fill="#FF6B81">public</text><text x="154.77" y="160.0" fill="#FF6B81">enum</text><text x="222.47" y="160.0" fill="#F4C1CB">Season</text><text x="317.24" y="160.0" fill="#978A8D">{</text><text x="114.16" y="217.2" fill="#F4C1CB">WINTER</text><text x="195.39" y="217.2" fill="#978A8D">,</text><text x="222.47" y="217.2" fill="#F4C1CB">SPRING</text><text x="303.70" y="217.2" fill="#978A8D">,</text><text x="330.78" y="217.2" fill="#F4C1CB">SUMMER</text><text x="412.01" y="217.2" fill="#978A8D">,</text><text x="439.09" y="217.2" fill="#F4C1CB">FALL</text><text x="493.24" y="217.2" fill="#978A8D">;</text><text x="60.00" y="274.4" fill="#978A8D">}</text></g>
+<text x="100.6" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">acceso público</text>
+<text x="100.6" y="56.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">o de paquete</text>
+<path d="M100.6,61.2 L100.6,138.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="181.8" y="84.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra</text>
+<text x="181.8" y="100.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">clave enum</text>
+<path d="M181.8,105.2 L181.8,138.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="277.1" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nombre</text>
+<text x="277.1" y="56.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">de enum</text>
+<path d="M263.1,61.2 L263.1,138.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M114.2,229.4 Q114.2,236.4 122.2,236.4 H295.7 Q303.7,236.4 303.7,243.4 Q303.7,236.4 311.7,236.4 H485.2 Q493.2,236.4 493.2,229.4" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="303.7" y="263.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">valores de enum (separados por comas)</text>
+<text x="480.0" y="308.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Punto y coma opcional</text>
+<text x="480.0" y="324.6" font-size="12.5" fill="#EBE5E7" text-anchor="middle">para enums simples</text>
+<path d="M500.0,294.9 L500.0,226.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

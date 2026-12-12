@@ -2,7 +2,7 @@ Antes de entrar en materia, se abordará un poco de terminología. Un operador d
 
 La salida de la operación se denomina simplemente **resultado**. En realidad, la siguiente imagen contiene una segunda operación, en la que se utiliza el operador de asignación (`=`) para almacenar el resultado en la variable `c`.
 
-![[Operacion Matematica.png]]
+![[Operacion Matematica.svg]]
 
 Es seguro que se han utilizado los operadores de suma (`+`) y resta (`-`) desde la infancia. Java soporta muchos otros operadores que es necesario conocer para el examen. Si bien muchos deberían ser un repaso, algunos (como los operadores de asignación compuesta) pueden resultar nuevos.
 

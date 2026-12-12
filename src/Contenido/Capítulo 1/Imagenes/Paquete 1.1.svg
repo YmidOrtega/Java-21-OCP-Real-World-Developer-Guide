@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="290" viewBox="0 0 330 290" role="img" aria-label="Paquetes con sus fuentes y clases compiladas juntas">
+<title>Paquetes con sus fuentes y clases compiladas juntas</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="329" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="30.0" y="26.0" width="96.9" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="78.5" y="45.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">packagea</text>
+<rect x="60.0" y="66.0" width="122.8" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="121.4" y="85.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ClassA.java</text>
+<path d="M45.0,56.0 L45.0,75.0 Q45.0,81.0 51.0,81.0 L60.0,81.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60.0" y="106.0" width="131.4" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="125.7" y="125.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ClassA.class</text>
+<path d="M45.0,56.0 L45.0,115.0 Q45.0,121.0 51.0,121.0 L60.0,121.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="30.0" y="146.0" width="96.9" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="78.5" y="165.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">packageb</text>
+<rect x="60.0" y="186.0" width="122.8" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="121.4" y="205.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ClassB.java</text>
+<path d="M45.0,176.0 L45.0,195.0 Q45.0,201.0 51.0,201.0 L60.0,201.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="60.0" y="226.0" width="131.4" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="125.7" y="245.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ClassB.class</text>
+<path d="M45.0,176.0 L45.0,235.0 Q45.0,241.0 51.0,241.0 L60.0,241.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</svg>

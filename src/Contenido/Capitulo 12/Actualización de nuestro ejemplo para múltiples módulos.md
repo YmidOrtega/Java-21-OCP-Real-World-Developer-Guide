@@ -1,6 +1,6 @@
 Ahora que el módulo `zoo.animal.feeding` está sólido, **se puede** empezar a pensar en los otros módulos. Como **se ve** en la siguiente imagen, los otros tres módulos del sistema dependen del módulo `zoo.animal.feeding`.
 
-![[Módulos que dependen de zoo.animal.feeding.jpg]]
+![[Módulos que dependen de zoo.animal.feeding.svg]]
 
 ### Actualizando el módulo feeding
 
@@ -29,7 +29,7 @@ A continuación, **se crea** el módulo `zoo.animal.care`. Esta vez, **se van a*
 
 La siguiente imagen muestra los contenidos de este módulo. **Hay que recordar** que todos los módulos deben tener un archivo `module-info.java`.
 
-![[Contenido de zoo.animal.care.jpg]]
+![[Contenido de zoo.animal.care.svg]]
 
 El módulo contiene dos paquetes básicos y clases además del archivo `module-info.java`:
 
@@ -85,11 +85,11 @@ jar -cvf mods/zoo.animal.care.jar -C care/ .
 
 Hasta ahora, **se ha usado** en un módulo solo una sentencia `exports` y una `requires`. Ahora **se aprenderá** cómo manejar la exportación de múltiples paquetes o la directiva `requires` con múltiples módulos. En la siguiente imagen, **se observa** que el módulo `zoo.animal.talks` depende de dos módulos: `zoo.animal.feeding` y `zoo.animal.care`. Esto significa que debe haber dos sentencias `requires` en el archivo `module-info.java`.
 
-![[Dependencias de zoo.animal.talks.jpg]]
+![[Dependencias de zoo.animal.talks.svg]]
 
 La siguiente imagen muestra los contenidos de este módulo. **Se van a** exportar los tres paquetes de este módulo.
 
-![[Contenido de zoo.animal.talks.jpg]]
+![[Contenido de zoo.animal.talks.svg]]
 
 Primero, **se examina** el archivo `module-info.java` de `zoo.animal.talks`:
 
@@ -154,7 +154,7 @@ jar -cvf mods/zoo.animal.talks.jar -C talks/ .
 
 El módulo final es `zoo.staff`. La siguiente imagen muestra que solo hay un paquete dentro. No **se expondrá** este paquete fuera del módulo.
 
-![[Contenido de zoo.staff.jpg]]
+![[Contenido de zoo.staff.svg]]
 
 Basándose en la imagen de dependencias de `zoo.staff`, ¿**se sabe** qué debería ir en el archivo `module-info.java`?
 
@@ -170,7 +170,7 @@ module zoo.staff {
 
 La siguiente imagen muestra las dependencias de `zoo.staff`.
 
-![[Dependencias de zoo.staff.jpg]]
+![[Dependencias de zoo.staff.svg]]
 
 En este módulo, **se tiene** una única clase en el archivo Jobs.java:
 

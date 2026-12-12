@@ -10,7 +10,7 @@ La Máquina Virtual de Java (JVM) **crea** y **administra** dos tipos diferentes
 
 En este capítulo **se habla** mucho de las tareas y de su relación con los hilos. Una **tarea** **es** una unidad única de trabajo realizada por un hilo. Un hilo **puede completar** múltiples tareas independientes, pero solo una a la vez.
 
-![[Hilos plataforma.jpeg]]
+![[Hilos plataforma.svg]]
 
 Por memoria compartida, en general **se hace** referencia a las variables estáticas, así como a las variables de instancia y locales pasadas a un hilo. Sí, finalmente **puedes ver** cómo las variables estáticas **pueden ser** útiles para realizar tareas complejas y multihilo. **Recuerda** del Capítulo 5, "Métodos", que los métodos y variables estáticos se definen en un solo objeto de clase. Por ejemplo, si un hilo actualiza el valor de una variable estática, esta información queda inmediatamente disponible para que otros hilos del proceso la lean.
 
@@ -24,7 +24,7 @@ Cada vez que el hilo virtual está listo para ejecutarse, espera a que haya un h
 
 **Observa** cómo el otro hilo portador no está ejecutando ningún hilo virtual en ese momento. Los tres hilos virtuales bloqueados no están listos para continuar, así que no necesitan un hilo portador en este momento. No están ligados a hilos específicos del SO, lo que libera a los hilos del SO para que trabajen en otras tareas. (Gracias a Venkat Subramaniam por la analogía del mesero. ¡La extensión del mayordomo es toda nuestra!)
 
-![[Hilos virtuales.jpeg]]
+![[Hilos virtuales.svg]]
 
 En la documentación, puedes ver que un hilo portador se menciona como un tipo de hilo de plataforma. Con esto **se pretende** transmitir que se ejecuta en el sistema operativo. Desde el punto de vista del código, los hilos de plataforma y los hilos portadores **son** cosas diferentes.
 
@@ -237,7 +237,7 @@ Después de que se ha creado un objeto `Thread`, este se encuentra en uno de sei
 
 Cada hilo se inicializa con un estado `NEW`. Tan pronto como se llama a `start()`, el hilo pasa a un estado `RUNNABLE`. ¿Eso significa que realmente se está ejecutando? No exactamente: **puede que se esté** ejecutando, o puede que no. El estado `RUNNABLE` solo significa que el hilo es capaz de ejecutarse. Una vez que el trabajo del hilo se completa o se lanza una excepción no capturada, el estado del hilo se convierte en `TERMINATED` y no se realiza más trabajo.
 
-![[Estados de un hilo.jpeg]]
+![[Estados de un hilo.svg]]
 
 Mientras está en un estado `RUNNABLE`, el hilo puede pasar a uno de tres estados donde pausa su trabajo: `BLOCKED`, `WAITING` o `TIMED_WAITING`. En estos estados, un hilo no está usando ningún recurso de CPU (además de llevar la cuenta de un temporizador en el caso de `TIMED_WAITING`). La imagen anterior **incluye** transiciones comunes entre estados de hilos, pero hay otras posibilidades. Por ejemplo, un hilo en estado `WAITING` podría ser activado por `notifyAll()`.
 

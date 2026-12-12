@@ -1,4 +1,4 @@
-Una novedad en Java 21 son las colecciones secuenciadas (_sequenced collections_), que incluyen las tres interfaces de la imagen [[Framework de Colecciones de Java.png]]:
+Una novedad en Java 21 son las colecciones secuenciadas (_sequenced collections_), que incluyen las tres interfaces de la imagen [[Framework de Colecciones de Java.svg]]:
 
 - `SequencedCollection`
 - `SequencedSet`

@@ -240,7 +240,7 @@ Si funciona, se verá impreso _Got it_. Es posible que se haya notado que se esc
 
 La figura a continuación muestra dónde se crearon los archivos `.class` en la estructura de directorios.
 
-![[Paquete 1.1.png]]
+![[Paquete 1.1.svg]]
 
 ### Compilación en otro directorio
 
@@ -254,7 +254,7 @@ javac -d classes packagea/ClassA.java packageb/ClassB.java
 
 La respuesta correcta es en `classes/packagea/ClassA.class`. La estructura de paquetes se conserva bajo el directorio de destino indicado. La Figura a continuación muestra esta nueva estructura.
 
-![[Paquete 1.2.png]]
+![[Paquete 1.2.svg]]
 
 Para ejecutar el programa, se especifica el _classpath_ para que Java sepa dónde encontrar las clases. Existen tres opciones que se pueden utilizar. Las tres realizan la misma función:
 

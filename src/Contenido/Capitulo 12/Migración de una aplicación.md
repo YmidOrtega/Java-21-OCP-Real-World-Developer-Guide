@@ -12,13 +12,13 @@ Muchas aplicaciones no fueron diseñadas para usar el Sistema de Módulos de la 
 
 Antes de poder migrar la aplicación para que use módulos, **hay que** saber cómo están estructurados los paquetes y las librerías de la aplicación existente. Supongamos una aplicación simple con tres archivos JAR, como **se muestra** en la siguiente imagen. Las dependencias entre proyectos forman un grafo. Ambas representaciones en la imagen son equivalentes. Las flechas muestran las dependencias apuntando desde el proyecto que necesitará la dependencia hacia el que la pone disponible. En el lenguaje de los módulos, la flecha irá de `requires` a `exports`.
 
-![[Determinación del orden.jpg]]
+![[Determinación del orden.svg]]
 
 El lado derecho del diagrama facilita identificar la parte superior e inferior a las que se refieren las migraciones de arriba hacia abajo y de abajo hacia arriba. Los proyectos que no tienen ninguna dependencia están en la parte inferior. Los proyectos que sí tienen dependencias están en la parte superior.
 
 En este ejemplo, solo hay un orden de arriba hacia abajo que honra todas las dependencias. La siguiente imagen muestra que el orden no siempre es único. Dado que dos de los proyectos no tienen una flecha entre ellos, se permite cualquier orden al decidir el orden de migración.
 
-![[Determinación del orden cuando no es único.jpg]]
+![[Determinación del orden cuando no es único.svg]]
 
 ### Explorando una estrategia de migración de abajo hacia arriba (_bottom-up_)
 
@@ -32,7 +32,7 @@ El enfoque más fácil para la migración es una migración de abajo hacia arrib
 
 La siguiente imagen muestra este procedimiento aplicado para migrar tres proyectos. **Hay que notar** que cada proyecto **se convierte** en un módulo por turnos.
 
-![[Migración de abajo hacia arriba.jpg]]
+![[Migración de abajo hacia arriba.svg]]
 
 Con una migración de abajo hacia arriba, **se están poniendo** los proyectos de nivel inferior en buena forma. Esto facilita migrar los proyectos de nivel superior al final. También fomenta el cuidado con lo que **se expone**.
 
@@ -53,7 +53,7 @@ Para una migración de arriba hacia abajo, **se siguen** estos pasos:
 
 La siguiente imagen muestra este procedimiento aplicado para migrar tres proyectos. **Hay que notar** que cada proyecto **se convierte** en un módulo por turnos.
 
-![[Migración de arriba hacia abajo.jpg]]
+![[Migración de arriba hacia abajo.svg]]
 
 Con una migración de arriba hacia abajo, **se concede** que todas las dependencias de nivel inferior no están listas, pero que **se quiere** convertir la propia aplicación en un módulo.
 
@@ -74,13 +74,13 @@ Para el examen, **hay que** entender el proceso básico de dividir un proyecto g
 
 Supongamos que **se empieza** con una aplicación que tiene varios paquetes. El primer paso es romperlos en agrupaciones lógicas y dibujar las dependencias entre ellos. La siguiente imagen muestra la descomposición de un sistema imaginario. **Hay que notar** que hay siete paquetes tanto en el lado izquierdo como en el derecho. Hay menos módulos porque algunos paquetes comparten un módulo.
 
-![[Primer intento de descomposición.jpg]]
+![[Primer intento de descomposición.svg]]
 
 Hay un problema con esta descomposición. ¿**Se ve** cuál es? El Sistema de Módulos de la Plataforma Java no permite dependencias cíclicas. Una dependencia cíclica (_cyclic dependency_), o dependencia circular, es cuando dos cosas dependen directa o indirectamente la una de la otra. Si el módulo `zoo.tickets.delivery` requiere el módulo `zoo.tickets.discount`, no se permite que `zoo.tickets.discount` requiera el módulo `zoo.tickets.delivery`.
 
 Ahora que **se sabe** que la descomposición de la imagen no funcionará, ¿qué **se puede** hacer al respecto? Una técnica común es introducir otro módulo. Ese módulo contiene el código que los otros dos módulos comparten. La siguiente imagen muestra los nuevos módulos sin ninguna dependencia cíclica. **Hay que notar** el nuevo módulo `zoo.tickets.etech`. **Se crearon** nuevos paquetes para poner en ese módulo. Esto permite a los desarrolladores poner el código común ahí y romper la dependencia. ¡No más dependencias cíclicas!
 
-![[Eliminación de las dependencias cíclicas.jpg]]
+![[Eliminación de las dependencias cíclicas.svg]]
 
 ### Fallando al compilar con una dependencia cíclica
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Bloque de texto: inicio, fin y espacio en blanco incidental y esencial">
+<title>Bloque de texto: inicio, fin y espacio en blanco incidental y esencial</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="639" height="299" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="18"><text x="40.00" y="86.0" fill="#F4C1CB">String</text><text x="117.54" y="86.0" fill="#EBE5E7">bloqueDeTexto</text><text x="272.62" y="86.0" fill="#E0A9B7">=</text><text x="294.78" y="86.0" fill="#F4A7B9">""</text><text x="316.93" y="86.0" fill="#F4A7B9">"</text></g>
+<g font-size="18"><text x="84.31" y="117.5" fill="#F4A7B9">"Guía de Estudio de Java"</text></g>
+<g font-size="18"><text x="106.46" y="149.0" fill="#F4A7B9">por</text><text x="150.77" y="149.0" fill="#F4A7B9">Ymidツ</text></g>
+<g font-size="18"><text x="261.54" y="149.0" fill="#F4A7B9">""</text><text x="283.70" y="149.0" fill="#F4A7B9">";</text></g>
+<g font-size="18"><text x="294.78" y="86.0" fill="#F4A7B9">""</text><text x="316.93" y="86.0" fill="#F4A7B9">"</text></g>
+<g font-size="18"><text x="261.54" y="149.0" fill="#F4A7B9">""</text><text x="283.70" y="149.0" fill="#F4A7B9">"</text></g>
+<rect x="37.0" y="98.1" width="45.3" height="60.9" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="87.3" y="129.6" width="16.2" height="29.4" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 4"/>
+<path d="M295.8,65.6 Q295.8,58.6 303.6,58.6 H303.6 Q311.4,58.6 311.4,51.6 Q311.4,58.6 319.2,58.6 H319.2 Q327.0,58.6 327.0,65.6" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="388.0" y="34.0" font-size="13" fill="#EBE5E7" text-anchor="start">Inicio del bloque de texto</text>
+<path d="M382.0,30.0 Q339.8,15.1 311.4,49.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M262.5,160.0 V166.0 H293.8 V160.0" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M278.2,206.0 L278.2,166.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="278.2" y="224.0" font-size="13" fill="#EBE5E7" text-anchor="middle">Fin del bloque de texto</text>
+<path d="M95.4,238.0 L95.4,160.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="107.4" y="250.0" font-size="13" fill="#EBE5E7" text-anchor="start">Espacio en blanco esencial</text>
+<path d="M62.2,266.0 L62.2,160.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="58.2" y="284.0" font-size="13" fill="#EBE5E7" text-anchor="start">Espacio en blanco incidental</text>
+</g>
+</svg>

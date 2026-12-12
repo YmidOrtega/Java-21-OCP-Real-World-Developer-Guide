@@ -2,7 +2,7 @@ En esta sección, **se crea**, **se construye** y **se ejecuta** el módulo `zoo
 
 En las secciones siguientes, **se crea**, **se compila**, **se ejecuta** y **se empaqueta** el módulo `zoo.animal.feeding`.
 
-![[Contenido de zoo.animal.feeding.jpg]]
+![[Contenido de zoo.animal.feeding.svg]]
 ### Creación de los archivos
 
 Primero hay una clase muy simple que imprime una línea en un método `main()`. **Se sabe** que no es gran cosa de implementación. Todos esos programadores que **se contrataron** pueden rellenarla con lógica de negocio. En este proyecto, **se centra** en lo que **se necesita** saber para el examen. Así que, **se crea** una clase simple:
@@ -34,7 +34,7 @@ module zoo.animal.feeding {
 
 El siguiente paso es asegurarse de que los archivos estén en la estructura de directorios correcta. La siguiente imagen muestra la estructura de directorios esperada.
 
-![[Estructura de directorios del módulo zoo.animal.feeding.jpg]]
+![[Estructura de directorios del módulo zoo.animal.feeding.svg]]
 
 En particular, `feeding` es el directorio del módulo, y el archivo `module-info.java` está directamente debajo de él. Al igual que con un archivo JAR normal, también está el paquete `zoo.animal.feeding` con una subcarpeta por cada parte del nombre. La clase `Task` está en la subcarpeta adecuada para su paquete.
 
@@ -95,7 +95,7 @@ Aunque **se puede** usar la forma que **se prefiera**, **hay que asegurarse** de
 
 Antes de empaquetar el módulo, **se debe** asegurar que funcione ejecutándolo. Para eso, **se necesita** aprender la sintaxis completa. Supongamos que hay un módulo llamado `book.module`. Dentro de ese módulo hay un paquete llamado `com.sybex`, que tiene una clase llamada `OCP` con un método `main()`. La siguiente imagen muestra la sintaxis para ejecutar un módulo.
 
-![[Ejecución de un módulo con java.jpeg]]
+![[Ejecución de un módulo con java.svg]]
 
 **Hay que prestar** especial atención a la parte `book.module/com.sybex.OCP`. Es importante recordar que **se especifica** el nombre del módulo, seguido de una barra (`/`), y luego del nombre completo de la clase (_fully qualified class name_).
 

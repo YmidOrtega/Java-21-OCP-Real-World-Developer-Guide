@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="470" viewBox="0 0 800 470" role="img" aria-label="Sintaxis básica de try-with-resources: recursos, puntos y coma y cierre en orden inverso">
+<title>Sintaxis básica de try-with-resources: recursos, puntos y coma y cierre en orden inverso</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="469" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="15"><text x="190.00" y="90.0" fill="#FF6B81">try</text><text x="226.92" y="90.0" fill="#978A8D">(</text><text x="236.16" y="90.0" fill="#FF6B81">var</text><text x="273.08" y="90.0" fill="#EBE5E7">in</text><text x="300.77" y="90.0" fill="#E0A9B7">=</text><text x="319.23" y="90.0" fill="#FF6B81">new</text><text x="356.16" y="90.0" fill="#8FD3C7">FileInputStream</text><text x="494.62" y="90.0" fill="#978A8D">(</text><text x="503.85" y="90.0" fill="#F4A7B9">"data.txt"</text><text x="596.16" y="90.0" fill="#978A8D">)</text><text x="605.39" y="90.0" fill="#978A8D">;</text><text x="236.16" y="124.5" fill="#FF6B81">var</text><text x="273.08" y="124.5" fill="#EBE5E7">out</text><text x="310.00" y="124.5" fill="#E0A9B7">=</text><text x="328.47" y="124.5" fill="#FF6B81">new</text><text x="365.39" y="124.5" fill="#8FD3C7">FileOutputStream</text><text x="513.09" y="124.5" fill="#978A8D">(</text><text x="522.32" y="124.5" fill="#F4A7B9">"output.txt"</text><text x="633.09" y="124.5" fill="#978A8D">)</text><text x="642.32" y="124.5" fill="#978A8D">;</text><text x="651.55" y="124.5" fill="#978A8D">)</text><text x="670.01" y="124.5" fill="#978A8D">{</text><text x="226.92" y="159.0" fill="#7B6D71">// Protected code</text><text x="190.00" y="193.5" fill="#978A8D">}</text><text x="208.46" y="193.5" fill="#FF6B81">catch</text><text x="263.85" y="193.5" fill="#978A8D">(</text><text x="273.08" y="193.5" fill="#F4C1CB">IOException</text><text x="383.85" y="193.5" fill="#EBE5E7">e</text><text x="393.08" y="193.5" fill="#978A8D">)</text><text x="411.54" y="193.5" fill="#978A8D">{</text><text x="226.92" y="228.0" fill="#7B6D71">// Exception handler</text><text x="190.00" y="262.5" fill="#978A8D">}</text><text x="208.46" y="262.5" fill="#FF6B81">finally</text><text x="282.31" y="262.5" fill="#978A8D">{</text><text x="226.92" y="297.0" fill="#7B6D71">// finally block</text><text x="190.00" y="331.5" fill="#978A8D">}</text></g>
+<text x="250.0" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="end">Recursos</text>
+<path d="M256.0,36.0 Q269.7,53.5 263.8,75.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="700.0" y="34.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Punto y coma requerido</text>
+<text x="700.0" y="50.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">entre recursos</text>
+<path d="M700.0,56.0 Q669.0,94.3 620.6,85.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="611.5" y="189.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Punto y coma opcional</text>
+<path d="M651.5,175.5 L651.5,131.7" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="20.0" y="210.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Los recursos se</text>
+<text x="20.0" y="226.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">cierran aquí, en</text>
+<text x="20.0" y="242.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">orden inverso</text>
+<path d="M150.0,216.0 Q170.6,222.6 186.0,207.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="485.5" y="218.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Cláusulas opcionales</text>
+<text x="485.5" y="234.2" font-size="12.5" fill="#EBE5E7" text-anchor="start"><tspan fill="#F2C98A">catch</tspan> y <tspan fill="#F2C98A">finally</tspan></text>
+<path d="M479.5,214.0 C441.5,214.0 441.5,188.5 426.8,188.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M479.5,214.0 C441.5,214.0 441.5,257.5 297.5,257.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

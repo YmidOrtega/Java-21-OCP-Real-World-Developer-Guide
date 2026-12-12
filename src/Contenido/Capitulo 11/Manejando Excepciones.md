@@ -4,7 +4,7 @@
 
 Ahora que **se sabe** qué son las excepciones, **se explora** cómo **manejarlas**. Java usa una sentencia `try` para separar la lógica que podría lanzar una excepción de la lógica que **se encarga** de manejarla. La imagen muestra la sintaxis de una _sentencia try_.
 
-![[La sintaxis de una instrucción `try`.jpeg]]
+![[La sintaxis de una instrucción `try`.svg]]
 
 El código del bloque `try` **se ejecuta** normalmente. Si alguna de las sentencias lanza una excepción que puede ser atrapada por el tipo de excepción listado en el bloque `catch`, el bloque `try` deja de ejecutarse y la ejecución pasa a la sentencia `catch`. Si ninguna de las sentencias en el bloque `try` lanza una excepción que pueda atraparse, la _cláusula catch_ no **se ejecuta**.
 
@@ -164,7 +164,7 @@ Esto está mucho mejor. No hay código duplicado, la lógica común está toda e
 
 La imagen muestra la sintaxis del multi-catch. Es como una cláusula `catch` regular, excepto que **se especifican** dos o más tipos de excepción, separados por una barra vertical (`|`). La barra `|` también **se usa** como el operador "o", lo que hace fácil recordar que **se puede** usar cualquiera de los tipos de excepción. **Hay que notar** que solo hay un nombre de variable en la cláusula `catch`: Java **está diciendo** que la variable llamada `e` puede ser de tipo `Exception1` o `Exception2`.
 
-![[La sintaxis de un bloque multi-catch.jpeg]]
+![[La sintaxis de un bloque multi-catch.svg]]
 
 El examen puede intentar confundir con sintaxis no válida. **Hay que recordar** que las excepciones **pueden** listarse en cualquier orden dentro de la cláusula `catch`. Sin embargo, el nombre de la variable debe aparecer solo una vez y al final. ¿Se pueden ver cuáles son válidas o inválidas?
 
@@ -205,7 +205,7 @@ try {
 
 La sentencia `try` también permite ejecutar código al final con una _cláusula finally_, independientemente de si **se lanzó** una excepción. La imagen a continuación muestra la sintaxis.
 
-![[La sintaxis de una instrucción `try` con `finally`.jpeg]]
+![[La sintaxis de una instrucción `try` con `finally`.svg]]
 
 Hay dos caminos a través del código con un `catch` y un `finally`. Si **se lanza** una excepción, el bloque `finally` **se ejecuta** después del bloque `catch`. Si no **se lanza** ninguna excepción, el bloque `finally` **se ejecuta** después de que el bloque `try` **se completa**.
 

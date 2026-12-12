@@ -73,7 +73,7 @@ EVEN_WORSE_IDEA: {
 
 Como se vio al trabajar con sentencias `switch`, una sentencia `break` transfiere el flujo de control **fuera** de la sentencia envolvente. Lo mismo ocurre con una sentencia `break` que aparece dentro de un bucle `while`, `do/while` o `for`, ya que terminará el bucle prematuramente, como se muestra a continuación.
 
-![[La estructura de una instrucción break.png]]
+![[La estructura de una instrucción break.svg]]
 
 Note que en la imagen la sentencia `break` puede tomar un parámetro de etiqueta opcional. Sin un parámetro de etiqueta, la sentencia `break` terminará el bucle interno más cercano que esté actualmente en proceso de ejecución. El parámetro de etiqueta opcional permite salir de un bucle externo de nivel superior. En el siguiente ejemplo, se busca la primera posición de índice de arreglo `(x, y)` de un número dentro de un arreglo bidimensional no ordenado:
 
@@ -142,7 +142,7 @@ Se puede ver a partir de este ejemplo que usar una etiqueta en una sentencia `br
 
 Ahora se ampliará la discusión sobre el control avanzado de bucles con la sentencia `continue`, una sentencia que hace que el flujo finalice la ejecución de la iteración **actual** del bucle, como se muestra a continuación.
 
-![[La estructura de una instrucción continue.png]]
+![[La estructura de una instrucción continue.svg]]
 
 Es posible notar que la sintaxis de la sentencia `continue` refleja la de la sentencia `break`. De hecho, las sentencias son idénticas en cómo se utilizan, pero con resultados diferentes. Mientras que la sentencia `break` transfiere el control a la sentencia envolvente, la sentencia `continue` transfiere el control a la **expresión booleana** que determina si el bucle debería continuar. En otras palabras, **finaliza la iteración actual** del bucle. Además, al igual que la sentencia `break`, la sentencia `continue` se aplica al bucle interno más cercano en ejecución, utilizando sentencias de etiqueta opcionales para anular este comportamiento.
 

@@ -4,7 +4,7 @@ Las listas **se utilizan** comúnmente porque existen muchas situaciones en la p
 
 La imagen a continuación muestra cómo **se puede** visualizar un `List`. Cada elemento del `List` tiene un índice, y los índices comienzan en cero.
 
-![[Ejemplo de una lista.png]]
+![[Ejemplo de una lista.svg]]
 
 A veces no **importa** el orden de los elementos en una lista. `List` es como el tipo de dato "por defecto" (_go-to_). Cuando **se hace** una lista de compras antes de ir a la tienda, el orden de la lista suele ser el orden en el que **se pensaron** los artículos. Probablemente no **haya un apego** a ese orden en particular, pero conservarlo no perjudica en nada.
 
@@ -16,7 +16,7 @@ Lo principal que todas las implementaciones de `List` tienen en común es que es
 
 ### Comparación de Implementaciones de List
 
-Revisando la imagen de la seccion anterior ([[Framework de Colecciones de Java.png]]), **se deben** conocer dos clases que implementan la interfaz `List`: `ArrayList` y `LinkedList`. Un `ArrayList` es como un arreglo redimensionable (_resizable array_). Cuando **se añaden** elementos, el `ArrayList` crece automáticamente. Cuando no **se está seguro** de qué colección usar, **se debe usar** un `ArrayList`.
+Revisando la imagen de la seccion anterior ([[Framework de Colecciones de Java.svg]]), **se deben** conocer dos clases que implementan la interfaz `List`: `ArrayList` y `LinkedList`. Un `ArrayList` es como un arreglo redimensionable (_resizable array_). Cuando **se añaden** elementos, el `ArrayList` crece automáticamente. Cuando no **se está seguro** de qué colección usar, **se debe usar** un `ArrayList`.
 
 El principal beneficio de un `ArrayList` es que **se puede** buscar cualquier elemento en **tiempo constante**. Añadir o eliminar un elemento es más lento que acceder a él. Esto hace que un `ArrayList` sea una buena opción cuando **se lee** con mayor frecuencia (o en la misma proporción) de lo que **se escribe** en él.
 

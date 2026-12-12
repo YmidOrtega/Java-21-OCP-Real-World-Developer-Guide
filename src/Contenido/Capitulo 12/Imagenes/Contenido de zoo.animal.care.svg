@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="558" height="280" viewBox="0 0 558 280" role="img" aria-label="Contenido de zoo.animal.care">
+<title>Contenido de zoo.animal.care</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="557" height="279" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="14.0" y="14.0" width="530.0" height="252.0" rx="8.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="44.0" font-size="16" fill="#EBE5E7" text-anchor="start" font-weight="500">zoo.animal.care</text>
+<rect x="20.0" y="60.0" width="250.0" height="84.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="145.0" y="97.8" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">zoo.animal.care.medical</text>
+<text x="145.0" y="115.3" font-size="12.5" fill="#F4A7B9" text-anchor="middle">Diet.java</text>
+<rect x="288.0" y="60.0" width="250.0" height="84.0" rx="4.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="413.0" y="106.5" font-size="13" fill="#F4A7B9" text-anchor="middle" font-weight="500">module-info.java</text>
+<rect x="20.0" y="162.0" width="250.0" height="84.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="145.0" y="199.8" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">zoo.animal.care.details</text>
+<text x="145.0" y="217.3" font-size="12.5" fill="#F4A7B9" text-anchor="middle">HippoBirthday.java</text>
+</g>
+</svg>

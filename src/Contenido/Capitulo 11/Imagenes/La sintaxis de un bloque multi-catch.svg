@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="260" viewBox="0 0 780 260" role="img" aria-label="Sintaxis de un bloque multi-catch">
+<title>Sintaxis de un bloque multi-catch</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="779" height="259" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="24.00" y="40.0" fill="#FF6B81">try</text><text x="63.39" y="40.0" fill="#978A8D">{</text><text x="63.39" y="78.4" fill="#7B6D71">// Protected code</text><text x="24.00" y="116.8" fill="#978A8D">}</text><text x="43.69" y="116.8" fill="#FF6B81">catch</text><text x="102.77" y="116.8" fill="#978A8D">(</text><text x="112.62" y="116.8" fill="#F4C1CB" font-style="italic">Exception1</text><text x="220.93" y="116.8" fill="#E0A9B7">|</text><text x="240.62" y="116.8" fill="#F4C1CB" font-style="italic">Exception2</text><text x="348.93" y="116.8" fill="#EBE5E7">e</text><text x="358.78" y="116.8" fill="#978A8D">)</text><text x="378.47" y="116.8" fill="#978A8D">{</text><text x="63.39" y="155.2" fill="#7B6D71">// Exception handler</text><text x="24.00" y="193.6" fill="#978A8D">}</text></g>
+<text x="470.0" y="90.4" font-size="12.5" fill="#EBE5E7" text-anchor="start">Captura cualquiera</text>
+<text x="470.0" y="106.7" font-size="12.5" fill="#EBE5E7" text-anchor="start">de estas excepciones</text>
+<path d="M464.0,92.4 L166.1,92.4 Q161.8,92.4 161.8,96.7 L161.8,101.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M289.9,92.4 L289.9,101.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="560.0" y="130.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">Identificador único</text>
+<text x="560.0" y="147.1" font-size="12.5" fill="#EBE5E7" text-anchor="start">para todos los tipos</text>
+<text x="560.0" y="163.3" font-size="12.5" fill="#EBE5E7" text-anchor="start">de excepciones</text>
+<path d="M552.0,126.8 L360.0,126.8 Q358.8,126.8 358.8,125.5 L358.8,124.3" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="560.0" y="207.6" font-size="12.5" fill="#EBE5E7" text-anchor="start">Requerido | entre</text>
+<text x="560.0" y="223.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">tipos de excepciones</text>
+<path d="M552.0,203.6 L541.0,203.6 Q536.0,203.6 536.0,198.6 L536.0,139.8 Q536.0,134.8 531.0,134.8 L230.9,134.8 Q225.9,134.8 225.9,129.8 L225.9,124.3" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

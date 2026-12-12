@@ -8,7 +8,7 @@ Para crear un `enum`, **se declara** un tipo con la palabra clave `enum`, un nom
 
 **Se hace referencia** a un `enum` que solo contiene una lista de valores como un `enum` simple. Al trabajar con `enums` simples, el punto y coma (`;`) al final de la lista es opcional. **Se debe mantener** a mano el `enum` `Season`, ya que **se usa** a lo largo de esta sección.
 
-![[Definición de una enumeración sencilla.png]]
+![[Definición de una enumeración sencilla.svg]]
 
 > Los valores de un `enum` se consideran constantes y comúnmente se escriben usando `MAYÚSCULAS_SEPARADAS_POR_GUIONES_BAJOS` (_UPPER_SNAKE_CASE_). Por ejemplo, un `enum` que declara una lista de sabores de helado podría incluir valores como `VANILLA`, `ROCKY_ROAD`, `MINT_CHOCOLATE_CHIP`, y así sucesivamente.
 

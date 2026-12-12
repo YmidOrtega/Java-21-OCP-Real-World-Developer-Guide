@@ -71,7 +71,7 @@ public class Vet {
 
 La clase `Crane` tenía 15 líneas de largo. **Se puede escribir** eso mucho más concisamente, como se muestra en imagen a continuación. Dejando de lado por un momento la cláusula de salvaguarda en `numberEggs` dentro del constructor, ¡este `record` es equivalente e inmutable!
 
-![[Definición de un record.png]]
+![[Definición de un record.svg]]
 
 ¡Guau! ¡Tiene solo una línea de largo! Un `record` es un tipo especial de clase orientada a datos en la que el compilador inserta código repetitivo (_boilerplate_) por uno.
 
@@ -161,7 +161,7 @@ Si bien poder declarar un constructor es una característica agradable de los `r
 
 Afortunadamente, los autores de Java agregaron la capacidad de definir un **constructor compacto** (_compact constructor_) para los `records`. Un constructor compacto es un tipo especial de constructor usado para los `records` para procesar la validación y las transformaciones de manera concisa. No toma parámetros y establece implícitamente todos los campos. La imagen muestra un ejemplo de un constructor compacto.
 
-![[Declaración de un constructor compacto.png]]
+![[Declaración de un constructor compacto.svg]]
 
 ¡Genial! Ahora **se pueden verificar** los valores que **se deseen**, y no **se tienen** que listar todos los parámetros del constructor y las asignaciones triviales. Java ejecutará el constructor completo después del constructor compacto. También **se debe recordar** que un constructor compacto se declara sin paréntesis, ya que el examen podría intentar engañar con esto. Como se muestra en la imagen anterior, incluso **se pueden transformar** los parámetros del constructor, como **se discutirá** más a fondo en la siguiente sección.
 

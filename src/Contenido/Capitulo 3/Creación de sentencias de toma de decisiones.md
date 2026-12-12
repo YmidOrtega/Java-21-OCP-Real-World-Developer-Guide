@@ -43,7 +43,7 @@ Si bien los dos ejemplos anteriores son equivalentes, estilísticamente se suele
 
 A menudo, se desea ejecutar un bloque solo bajo ciertas circunstancias. La sentencia `if`, como se muestra en la imagen a continuación, logra esto permitiendo que la aplicación ejecute un bloque de código particular si y solo si una expresión booleana se evalúa como `true` en tiempo de ejecución.
 
-![[La estructura de una instrucción if.png]]
+![[La estructura de una instrucción if.svg]]
 
 Por ejemplo, imagine que se tiene una función que utiliza la hora del día, un valor entero de 0 a 23, para mostrar un mensaje al usuario:
 
@@ -92,7 +92,7 @@ if (hourOfDay >= 11) {
 
 Sin embargo, esto parece un poco redundante, ya que se está realizando una evaluación sobre `hourOfDay` dos veces. Afortunadamente, Java ofrece un enfoque más útil en forma de una sentencia `else`, como se muestra en la siguiente imagen.
 
-![[La estructura de una instrucción else.png]]
+![[La estructura de una instrucción else.svg]]
 
 Se retoma este ejemplo:
 
@@ -166,7 +166,7 @@ La variable `data` en este ejemplo se denomina **variable de patrón**. Note que
 
 La siguiente imagen muestra la anatomía de la coincidencia de patrones utilizando el operador `instanceof` y sentencias `if`. Añadir una variable después del tipo es lo que instruye al compilador para tratarlo como coincidencia de patrones. También se muestra una cláusula condicional opcional, que es una característica útil que se cubrirá a continuación.
 
-![[Coincidencia de patrones con if.png]]
+![[Coincidencia de patrones con if.svg]]
 
 ### Reasignación de variables de patrón
 

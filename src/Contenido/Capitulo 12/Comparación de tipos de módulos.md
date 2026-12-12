@@ -20,7 +20,7 @@ Para responder esto, **hay que** dar un poco de historia sobre los archivos JAR 
 
 Un archivo JAR contiene un archivo de texto especial llamado `META-INF/MANIFEST.MF` que contiene información sobre el JAR. Existe desde bastante antes que los módulos, desde los primeros días de Java y los JARs, para ser exactos. La siguiente imagen muestra cómo encaja el manifiesto dentro de la estructura de directorios de un archivo JAR.
 
-![[El manifiesto en la estructura de directorios de un JAR.jpg]]
+![[El manifiesto en la estructura de directorios de un JAR.svg]]
 
 El manifiesto contiene información adicional sobre el archivo JAR. Por ejemplo, a menudo contiene la versión de Java usada para compilar el archivo JAR.
 

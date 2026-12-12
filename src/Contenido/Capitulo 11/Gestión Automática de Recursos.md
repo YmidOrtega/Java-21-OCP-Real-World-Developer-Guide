@@ -54,7 +54,7 @@ Entre bastidores, el compilador reemplaza un bloque `try-with-resources` con un 
 
 La imagen a continuación muestra cómo luce una sentencia `try-with-resources`. **Hay que notar** que uno o más recursos **pueden** abrirse en la cláusula `try`. Cuando **se abren** múltiples recursos, **se cierran** en el orden _inverso_ al que fueron creados. También, **hay que notar** que los paréntesis **se usan** para listar esos recursos y los puntos y comas **se usan** para separar las declaraciones. Esto funciona igual que declarar múltiples índices en un bucle `for`.
 
-![[La sintaxis de una instrucción básica try-with-resources.jpeg]]
+![[La sintaxis de una instrucción básica try-with-resources.svg]]
 
 ¿Qué pasó con el bloque `catch` de la imagen? Resulta que un bloque `catch` es _opcional_ con una sentencia `try-with-resources`. Por ejemplo, **se puede** reescribir el ejemplo anterior de `readFile()` para que el método declare la excepción y así hacerlo aún más corto:
 

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="Sincronización con operaciones atómicas: cada lectura y escritura ocurren juntas">
+<title>Sincronización con operaciones atómicas: cada lectura y escritura ocurren juntas</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker><marker id="m2" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#9C9396"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="429" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="30.0" y="24.0" width="740.0" height="50.0" rx="25.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="400.0" y="55.3" font-size="18" fill="#EBE5E7" text-anchor="middle">Thread 1</text>
+<rect x="30.0" y="180.0" width="740.0" height="52.0" rx="4.0" fill="#2d2b2c" stroke="#3D393B" stroke-width="1.2"/>
+<rect x="30.0" y="336.0" width="740.0" height="50.0" rx="25.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="400.0" y="367.3" font-size="18" fill="#EBE5E7" text-anchor="middle">Thread 2</text>
+<g class="a1">
+<path d="M230.0,180.0 L230.0,75.0" fill="none" stroke="#A39A9D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="206.0" y="132.0" font-size="12" fill="#EBE5E7" text-anchor="end">Lee sheepCount como 1</text>
+</g>
+<g class="a2">
+<path d="M270.0,74.0 L270.0,179.0" fill="none" stroke="#e06a82" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="294.0" y="132.0" font-size="12" fill="#EBE5E7" text-anchor="start">Escribe sheepCount como 2</text>
+</g>
+<g class="a3">
+<path d="M500.0,232.0 L500.0,335.0" fill="none" stroke="#A39A9D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="476.0" y="289.0" font-size="12" fill="#EBE5E7" text-anchor="end">Lee sheepCount como 2</text>
+</g>
+<g class="a4">
+<path d="M540.0,336.0 L540.0,233.0" fill="none" stroke="#e06a82" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="564.0" y="289.0" font-size="12" fill="#EBE5E7" text-anchor="start">Escribe sheepCount como 3</text>
+</g>
+<rect x="215.0" y="80.0" width="70.0" height="94.0" rx="4.0" fill="none" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 4"/>
+<rect x="485.0" y="238.0" width="70.0" height="94.0" rx="4.0" fill="none" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="560.0" y="108.0" font-size="12" fill="#F2C98A" text-anchor="start">Operaciones atómicas:</text>
+<text x="560.0" y="123.6" font-size="12" fill="#F2C98A" text-anchor="start">leer y escribir pasan</text>
+<text x="560.0" y="139.2" font-size="12" fill="#F2C98A" text-anchor="start">juntas, sin intercalarse</text>
+<g class="a5">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 3</text>
+</g>
+<g class="a6">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 1</text>
+</g>
+<g class="a7">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 2</text>
+</g>
+<g class="a8">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 2</text>
+</g>
+<g class="a9">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 3</text>
+</g>
+<g class="a10">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 3</text>
+</g>
+<g class="a11">
+<text x="400.0" y="212.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Memoria compartida · sheepCount = 3</text>
+</g>
+<g class="a12">
+<text x="400.0" y="420.0" font-size="12.5" fill="#F2C98A" text-anchor="middle">sheepCount = 3: ningún incremento se pierde</text>
+</g>
+<path d="M40,400 H760" fill="none" stroke="#9C9396" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5" marker-end="url(#m2)"/>
+<text x="780.0" y="404.0" font-size="1" fill="#EBE5E7" text-anchor="start"></text>
+<text x="40.0" y="418.0" font-size="12" fill="#9C9396" text-anchor="start">Tiempo →</text>
+</g>
+<style>.a1{animation:a1 10.5s step-end infinite}@keyframes a1{0.000%{opacity:1} 14.286%{opacity:1} 28.571%{opacity:1} 42.857%{opacity:1} 57.143%{opacity:1} 71.429%{opacity:1} 85.714%{opacity:1} 100%{opacity:1}} .a2{animation:a2 10.5s step-end infinite}@keyframes a2{0.000%{opacity:1} 14.286%{opacity:0} 28.571%{opacity:1} 42.857%{opacity:1} 57.143%{opacity:1} 71.429%{opacity:1} 85.714%{opacity:1} 100%{opacity:1}} .a3{animation:a3 10.5s step-end infinite}@keyframes a3{0.000%{opacity:1} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:1} 57.143%{opacity:1} 71.429%{opacity:1} 85.714%{opacity:1} 100%{opacity:1}} .a4{animation:a4 10.5s step-end infinite}@keyframes a4{0.000%{opacity:1} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:1} 71.429%{opacity:1} 85.714%{opacity:1} 100%{opacity:1}} .a5{animation:a5 10.5s step-end infinite}@keyframes a5{0.000%{opacity:1} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:0} 85.714%{opacity:0} 100%{opacity:0}} .a6{animation:a6 10.5s step-end infinite}@keyframes a6{0.000%{opacity:0} 14.286%{opacity:1} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:0} 85.714%{opacity:0} 100%{opacity:0}} .a7{animation:a7 10.5s step-end infinite}@keyframes a7{0.000%{opacity:0} 14.286%{opacity:0} 28.571%{opacity:1} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:0} 85.714%{opacity:0} 100%{opacity:0}} .a8{animation:a8 10.5s step-end infinite}@keyframes a8{0.000%{opacity:0} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:1} 57.143%{opacity:0} 71.429%{opacity:0} 85.714%{opacity:0} 100%{opacity:0}} .a9{animation:a9 10.5s step-end infinite}@keyframes a9{0.000%{opacity:0} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:1} 71.429%{opacity:0} 85.714%{opacity:0} 100%{opacity:0}} .a10{animation:a10 10.5s step-end infinite}@keyframes a10{0.000%{opacity:0} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:1} 85.714%{opacity:0} 100%{opacity:0}} .a11{animation:a11 10.5s step-end infinite}@keyframes a11{0.000%{opacity:0} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:0} 85.714%{opacity:1} 100%{opacity:1}} .a12{animation:a12 10.5s step-end infinite}@keyframes a12{0.000%{opacity:1} 14.286%{opacity:0} 28.571%{opacity:0} 42.857%{opacity:0} 57.143%{opacity:0} 71.429%{opacity:1} 85.714%{opacity:1} 100%{opacity:1}}</style>
+</svg>

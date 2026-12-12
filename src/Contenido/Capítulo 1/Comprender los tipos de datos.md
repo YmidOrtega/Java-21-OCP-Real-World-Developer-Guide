@@ -104,7 +104,7 @@ No se debe confundir una referencia con el objeto al que hace referencia; son do
 
 Un objeto reside en el _heap_ (montículo) y no tiene nombre. Por lo tanto, no existe forma de acceder a un objeto excepto a través de una referencia. Los objetos se presentan en diversas formas y tamaños, y consumen cantidades variables de memoria. Un objeto no puede asignarse a otro objeto, y tampoco puede pasarse a un método ni devolverse desde él. Es el objeto el que es recolectado por el recolector de basura (_garbage collected_), no su referencia.
 
-![[Objeto vs referencia.jpg]]
+![[Objeto vs referencia.svg]]
 ### Diferenciación entre primitivos y tipos de referencia
 
 Existen algunas diferencias importantes que se deben conocer entre los primitivos y los tipos de referencia. En primer lugar, obsérvese que todos los nombres de tipos primitivos se escriben en minúsculas. Todas las clases incluidas en Java comienzan con mayúscula. Aunque no es obligatorio, es una práctica estándar, y se recomienda seguir esta convención también para las clases que se creen.
@@ -181,7 +181,7 @@ String eyeTest = "\"Guia de estudio de Java\"\n by Ymidツ";
 
 Si bien esto funciona, resulta difícil de leer. Afortunadamente, Java dispone de bloques de texto, también conocidos como cadenas multilínea. Véase la siguiente imagen para el equivalente en bloque de texto.
 
-![[Bloque de texto.png]]
+![[Bloque de texto.svg]]
 
 Un bloque de texto comienza y termina con tres comillas dobles (`"""`), y el contenido no necesita ser escapado. Esto resulta mucho más fácil de leer. Observe que el tipo sigue siendo `String`. Esto significa que cualquier método de `String` que ya se conozca o se aprenda en el capítulo 4 se aplica también a los bloques de texto. También implica que se utiliza un bloque de texto con cualquier método que acepte un `String`. Por ejemplo:
 

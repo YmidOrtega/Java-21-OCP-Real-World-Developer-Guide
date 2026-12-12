@@ -88,7 +88,7 @@ La clase `String` tiene docenas de métodos. Afortunadamente, solo es necesario 
 
 Para todos estos métodos, se debe recordar que una cadena es una secuencia de caracteres y que **Java cuenta desde 0** cuando se indexa. La siguiente imagen muestra cómo se indexa cada carácter en la cadena `"animals"`.
 
-![[Indexación para una cadena.png]]
+![[Indexación para una cadena.svg]]
 
 También es necesario saber que un `String` es **inmutable**, o inalterable. Esto significa que llamar a un método en un `String` devolverá un objeto `String` diferente en lugar de cambiar el valor de la referencia. En este capítulo, se utilizan objetos inmutables. En el Capítulo 6, «Diseño de clases», se aprenderá cómo crear objetos inmutables propios.
 
@@ -169,7 +169,7 @@ public String substring(int beginIndex, int endIndex)
 
 Resulta útil pensar en los índices de manera un poco diferente para los métodos de subcadena. Imagine que los índices están justo _antes_ del carácter al que apuntarían. La figura a continuación ayuda a visualizar esto. Note cómo la flecha con el 0 apunta antes del carácter que tendría el índice 0. La flecha con el 1 apunta entre los caracteres con índices 0 y 1. Hay siete caracteres en el `String`. Dado que Java utiliza índices basados en cero, esto significa que el último carácter tiene un índice de 6. La flecha con el 7 apunta inmediatamente **después** de este último carácter. Esto ayudará a recordar que `endIndex` no da una excepción de fuera de límites (_out-of-bounds_) cuando es uno más allá del final del `String`.
 
-![[Índices para una subcadena.png]]
+![[Índices para una subcadena.svg]]
 
 El siguiente código muestra cómo usar `substring()`:
 

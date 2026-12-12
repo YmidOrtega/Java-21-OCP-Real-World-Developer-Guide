@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="300" viewBox="0 0 660 300" role="img" aria-label="Formato de Period.of(1,2,3): P1Y2M3D">
+<title>Formato de Period.of(1,2,3): P1Y2M3D</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="659" height="299" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="18"><text x="24.00" y="44.0" fill="#F4C1CB">System</text><text x="90.46" y="44.0" fill="#978A8D">.</text><text x="101.54" y="44.0" fill="#EBE5E7">out</text><text x="134.77" y="44.0" fill="#978A8D">.</text><text x="145.85" y="44.0" fill="#8FD3C7">println</text><text x="223.39" y="44.0" fill="#978A8D">(</text><text x="234.47" y="44.0" fill="#F4C1CB">Period</text><text x="300.93" y="44.0" fill="#978A8D">.</text><text x="312.01" y="44.0" fill="#8FD3C7">of</text><text x="334.16" y="44.0" fill="#978A8D">(</text><text x="345.24" y="44.0" fill="#FFB088">1</text><text x="356.32" y="44.0" fill="#978A8D">,</text><text x="367.39" y="44.0" fill="#FFB088">2</text><text x="378.47" y="44.0" fill="#978A8D">,</text><text x="389.55" y="44.0" fill="#FFB088">3</text><text x="400.62" y="44.0" fill="#978A8D">)</text><text x="411.70" y="44.0" fill="#978A8D">)</text><text x="422.78" y="44.0" fill="#978A8D">;</text></g>
+<rect x="190.0" y="86.0" width="28.0" height="36.4" rx="3.0" fill="none" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="26"><text x="196.00" y="114.0" fill="#FF6B81">P</text></g>
+<rect x="220.0" y="86.0" width="44.0" height="36.4" rx="3.0" fill="none" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="26"><text x="226.00" y="114.0" fill="#FFB088">1Y</text></g>
+<rect x="266.0" y="86.0" width="44.0" height="36.4" rx="3.0" fill="none" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="26"><text x="272.00" y="114.0" fill="#FFB088">2M</text></g>
+<rect x="312.0" y="86.0" width="44.0" height="36.4" rx="3.0" fill="none" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="26"><text x="318.00" y="114.0" fill="#FFB088">3D</text></g>
+<text x="34.0" y="196.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">P de Period</text>
+<text x="34.0" y="212.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">(obligatorio)</text>
+<path d="M140.0,186.0 Q187.3,171.5 204.0,125.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="242.0" y="280.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Nº de años</text>
+<path d="M242.0,266.5 L242.0,125.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="288.0" y="230.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Nº de meses</text>
+<path d="M288.0,216.5 L288.0,125.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="450.0" y="196.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Nº de días</text>
+<path d="M444.0,192.0 Q368.9,191.5 334.0,125.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

@@ -37,7 +37,7 @@ En términos conceptuales, la idea aquí **es** que algunos trabajadores del zoo
 
 > **Nota:** El modificador `volatile` **se puede** usar en una variable de instancia para garantizar que un hilo no vea ningún valor intermedio mientras se está realizando una operación. Desafortunadamente, agregarlo a la variable `sheepCount` en nuestro ejemplo anterior es insuficiente para la seguridad de hilos, ya que `++sheepCount` es en realidad dos operaciones separadas de lectura y escritura. En la práctica, `volatile` rara vez **se usa**. Solo lo mencionamos porque se sabe que ha aparecido en el examen de vez en cuando.
 
-![[Falta de sincronización entre hilos.jpeg]]
+![[Falta de sincronización entre hilos.svg]]
 
 ### Protección de datos con clases atómicas
 
@@ -49,7 +49,7 @@ En este caso, cualquier hilo que intente acceder a la variable `sheepCount` mien
 
 Dado que acceder a primitivos y referencias es común en Java, la API de concurrencia **incluye** numerosas clases útiles en el paquete `java.util.concurrent.atomic`. La tabla 13.9 **lista** las clases atómicas con las que **debes** estar familiarizado para el examen. Como con muchas de las clases de la API de concurrencia, estas clases existen para hacerte la vida más fácil.
 
-![[Sincronización de hilos con operaciones atómicas.jpeg]]
+![[Sincronización de hilos con operaciones atómicas.svg]]
 
 **TABLA 13.9** Clases atómicas
 

@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="380" viewBox="0 0 860 380" role="img" aria-label="Eliminación de la dependencia cíclica: un módulo nuevo, zoo.tickets.etech">
+<title>Eliminación de la dependencia cíclica: un módulo nuevo, zoo.tickets.etech</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="859" height="379" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="180.0" y="40.0" font-size="15" fill="#EBE5E7" text-anchor="middle" font-weight="500">Antes</text>
+<text x="35.0" y="68.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.delivery</text>
+<rect x="35.0" y="76.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="120.0" y="92.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.etickets</text>
+<text x="120.0" y="107.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.printer</text>
+<text x="225.0" y="68.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.model</text>
+<rect x="225.0" y="76.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="310.0" y="96.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.type</text>
+<text x="35.0" y="168.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.discount</text>
+<rect x="35.0" y="176.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="120.0" y="192.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.coupons</text>
+<text x="120.0" y="207.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.promos</text>
+<text x="225.0" y="168.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.payment</text>
+<rect x="225.0" y="176.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="310.0" y="192.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.cash</text>
+<text x="310.0" y="207.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.credit</text>
+<path d="M205.0,100.0 L225.0,100.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M205.0,190.4 Q215.0,150.0 225.0,109.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M225.0,190.4 Q215.0,150.0 205.0,109.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M205.0,200.0 L225.0,200.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M310.0,176.0 L310.0,124.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M33.0,100.0 C-1.0,100.0 -1.0,200.0 33.0,200.0" fill="none" stroke="#e06a82" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)" marker-start="url(#m1)"/>
+<path d="M420,30 V360" fill="none" stroke="#312D2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="640.0" y="40.0" font-size="15" fill="#EBE5E7" text-anchor="middle" font-weight="500">Después</text>
+<text x="455.0" y="68.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.delivery</text>
+<rect x="455.0" y="76.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="540.0" y="92.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.etickets</text>
+<text x="540.0" y="107.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.printer</text>
+<text x="455.0" y="168.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.etech</text>
+<rect x="455.0" y="176.0" width="170.0" height="48.0" rx="4.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="540.0" y="192.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.electronic</text>
+<text x="540.0" y="207.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.email</text>
+<text x="455.0" y="268.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.discount</text>
+<rect x="455.0" y="276.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="540.0" y="292.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.coupons</text>
+<text x="540.0" y="307.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.promos</text>
+<text x="655.0" y="68.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.model</text>
+<rect x="655.0" y="76.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="740.0" y="96.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.type</text>
+<text x="655.0" y="188.0" font-size="11.5" fill="#9C9396" text-anchor="start">zoo.tickets.payment</text>
+<rect x="655.0" y="196.0" width="170.0" height="48.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="740.0" y="212.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.cash</text>
+<text x="740.0" y="227.0" font-size="11" fill="#EBE5E7" text-anchor="middle">zoo.tickets.credit</text>
+<path d="M625.0,100.0 L655.0,100.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M540.0,124.0 L540.0,176.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M540.0,276.0 L540.0,224.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M625.0,190.4 Q640.0,150.0 655.0,109.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M625.0,290.4 Q640.0,260.0 655.0,229.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M740.0,196.0 L740.0,124.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M655.0,210.4 Q640.0,160.0 625.0,109.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

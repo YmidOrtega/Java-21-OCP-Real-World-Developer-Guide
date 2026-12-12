@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" role="img" aria-label="Hilos de plataforma: cada uno ligado a un hilo del sistema operativo">
+<title>Hilos de plataforma: cada uno ligado a un hilo del sistema operativo</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="719" height="439" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="680.0" height="200.0" rx="6.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="50.0" font-size="17" fill="#EBE5E7" text-anchor="middle">Proceso (Programa de Java)</text>
+<rect x="40.0" y="66.0" width="640.0" height="36.0" rx="3.0" fill="#2d2b2c" stroke="#3D393B" stroke-width="1.2"/>
+<text x="360.0" y="88.9" font-size="14" fill="#EBE5E7" text-anchor="middle">Memoria compartida</text>
+<rect x="50.0" y="140.0" width="160.0" height="56.0" rx="28.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="130.0" y="163.8" font-size="14" fill="#EBE5E7" text-anchor="middle">Platform</text>
+<text x="130.0" y="182.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Thread</text>
+<path d="M130.0,140.0 L130.0,104.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M130.0,196.0 L130.0,262.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#m0)"/>
+<rect x="280.0" y="140.0" width="160.0" height="56.0" rx="28.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="163.8" font-size="14" fill="#EBE5E7" text-anchor="middle">Platform</text>
+<text x="360.0" y="182.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Thread</text>
+<path d="M360.0,140.0 L360.0,104.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M360.0,196.0 L360.0,262.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#m0)"/>
+<rect x="510.0" y="140.0" width="160.0" height="56.0" rx="28.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="590.0" y="163.8" font-size="14" fill="#EBE5E7" text-anchor="middle">Platform</text>
+<text x="590.0" y="182.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Thread</text>
+<path d="M590.0,140.0 L590.0,104.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M590.0,196.0 L590.0,262.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4" marker-end="url(#m0)"/>
+<rect x="20.0" y="250.0" width="680.0" height="104.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<rect x="50.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="130.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<rect x="280.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<rect x="510.0" y="264.0" width="160.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="590.0" y="290.9" font-size="14" fill="#EBE5E7" text-anchor="middle">OS Thread</text>
+<text x="360.0" y="340.0" font-size="14" fill="#EBE5E7" text-anchor="middle">Planificador de hilos del SO</text>
+<rect x="165.0" y="384.0" width="110.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<g font-size="16"><text x="231.13" y="414.5" font-size="10.6" fill="#F4A7B9">1</text><text x="200.31" y="410.0" fill="#F4A7B9" xml:space="preserve">CPU</text></g>
+<path d="M120.0,354.0 C120.0,378.0 220.0,358.0 220.0,382.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="445.0" y="384.0" width="110.0" height="40.0" rx="20.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<g font-size="16"><text x="511.13" y="414.5" font-size="10.6" fill="#F4A7B9">n</text><text x="480.31" y="410.0" fill="#F4A7B9" xml:space="preserve">CPU</text></g>
+<path d="M600.0,354.0 C600.0,378.0 500.0,358.0 500.0,382.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="360.0" y="410.0" font-size="16" fill="#9C9396" text-anchor="middle">· · ·</text>
+</g>
+</svg>

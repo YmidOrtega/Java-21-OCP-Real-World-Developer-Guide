@@ -341,7 +341,7 @@ wrong = Period.ofWeeks(1);
 
 El método `of()` toma **solo años, meses y días**. La capacidad de usar otro método de fábrica para pasar semanas es simplemente una conveniencia. Como se podría imaginar, el período real se almacena en términos de años, meses y días. Cuando se imprime el valor, Java muestra cualquier parte que no sea cero utilizando el formato que se muestra en la siguiente imagen.
 
-![[Formato de fecha.png]]
+![[Formato de fecha.svg]]
 
 Como se puede ver, la `P` siempre comienza el `String` para mostrar que es una medida de período. Luego vienen el número de años, el número de meses y el número de días. Si alguno de estos es cero, **se omiten**.
 
@@ -536,7 +536,7 @@ La pregunta del examen informará si una fecha/hora mencionada cae en un fin de 
 
 La imagen a continuación muestra qué sucede con los relojes. Cuando se cambian los relojes en marzo, el tiempo salta hacia adelante desde la 1:59 a.m. a las 3:00 a.m. Cuando se cambian los relojes en noviembre, el tiempo retrocede, y se experimenta la hora desde la 1:00 a.m. hasta la 1:59 a.m. dos veces. Los niños aprenden esto como "Saltar hacia adelante en la primavera y caer hacia atrás en el otoño" (_Spring forward in the spring, and fall back in the fall_).
 
-![[Cómo funciona el horario de verano.png]]
+![[Cómo funciona el horario de verano.svg]]
 
 Por ejemplo, el 9 de marzo de 2025, se adelantan los relojes una hora y se salta de las 2:00 a.m. a las 3:00 a.m. Esto significa que **no hay 2:30 a.m. ese día**. Si se quisiera saber la hora una hora después de la 1:30, serían las 3:30.
 

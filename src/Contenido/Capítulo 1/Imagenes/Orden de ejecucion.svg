@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="400" viewBox="0 0 800 400" role="img" aria-label="Orden de ejecución de Chick: campo, inicializador de instancia, constructor y main">
+<title>Orden de ejecución de Chick: campo, inicializador de instancia, constructor y main</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="399" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="470.0" height="316.0" rx="8.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<g class="s0"><rect x="56" y="204.1" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,212.3 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s0">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">1 · main invoca new Chick(): Java crea el objeto</text>
+</g>
+<g class="s1"><rect x="56" y="56.7" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,64.9 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s1">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">2 · Primero los campos: name = "Fluffy"</text>
+</g>
+<g class="s2"><rect x="56" y="77.8" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,86.0 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s2">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">3 · Luego el inicializador de instancia</text>
+</g>
+<g class="s3"><rect x="56" y="119.9" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,128.1 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s3">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">4 · Después el constructor: name = "Tiny"</text>
+</g>
+<g class="s4"><rect x="56" y="141.0" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,149.1 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s4">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">5 · El constructor imprime y termina</text>
+</g>
+<g class="s5"><rect x="56" y="225.2" width="420" height="17.6" rx="3" fill="#4e2831" opacity="0.75"/><path d="M30,233.4 h12" stroke="#e06a82" stroke-width="2" marker-end="url(#m0)"/></g>
+<g class="s5">
+<text x="36.0" y="362.0" font-size="13" fill="#EBE5E7" text-anchor="start">6 · De vuelta en main: imprime chick.name</text>
+</g>
+<text x="50.0" y="48.0" font-size="11" fill="#7B6D71" text-anchor="end">1</text>
+<text x="50.0" y="69.1" font-size="11" fill="#7B6D71" text-anchor="end">2</text>
+<text x="50.0" y="90.1" font-size="11" fill="#7B6D71" text-anchor="end">3</text>
+<text x="50.0" y="111.2" font-size="11" fill="#7B6D71" text-anchor="end">4</text>
+<text x="50.0" y="132.2" font-size="11" fill="#7B6D71" text-anchor="end">5</text>
+<text x="50.0" y="153.3" font-size="11" fill="#7B6D71" text-anchor="end">6</text>
+<text x="50.0" y="174.4" font-size="11" fill="#7B6D71" text-anchor="end">7</text>
+<text x="50.0" y="195.4" font-size="11" fill="#7B6D71" text-anchor="end">8</text>
+<text x="50.0" y="216.5" font-size="11" fill="#7B6D71" text-anchor="end">9</text>
+<text x="50.0" y="237.5" font-size="11" fill="#7B6D71" text-anchor="end">10</text>
+<text x="50.0" y="258.6" font-size="11" fill="#7B6D71" text-anchor="end">11</text>
+<text x="50.0" y="279.7" font-size="11" fill="#7B6D71" text-anchor="end">12</text>
+<g font-size="13"><text x="62.00" y="48.0" fill="#FF6B81">public</text><text x="118.00" y="48.0" fill="#FF6B81">class</text><text x="166.00" y="48.0" fill="#F4C1CB">Chick</text><text x="214.00" y="48.0" fill="#978A8D">{</text><text x="94.00" y="69.1" fill="#FF6B81">private</text><text x="158.00" y="69.1" fill="#F4C1CB">String</text><text x="214.00" y="69.1" fill="#EBE5E7">name</text><text x="254.00" y="69.1" fill="#E0A9B7">=</text><text x="270.01" y="69.1" fill="#F4A7B9">"Fluffy"</text><text x="334.01" y="69.1" fill="#978A8D">;</text><text x="94.00" y="90.1" fill="#978A8D">{</text><text x="110.00" y="90.1" fill="#F4C1CB">System</text><text x="158.00" y="90.1" fill="#978A8D">.</text><text x="166.00" y="90.1" fill="#EBE5E7">out</text><text x="190.00" y="90.1" fill="#978A8D">.</text><text x="198.00" y="90.1" fill="#8FD3C7">println</text><text x="254.00" y="90.1" fill="#978A8D">(</text><text x="262.00" y="90.1" fill="#F4A7B9">"setting field"</text><text x="382.01" y="90.1" fill="#978A8D">)</text><text x="390.01" y="90.1" fill="#978A8D">;</text><text x="406.01" y="90.1" fill="#978A8D">}</text><text x="94.00" y="111.2" fill="#FF6B81">public</text><text x="150.00" y="111.2" fill="#8FD3C7">Chick</text><text x="190.00" y="111.2" fill="#978A8D">(</text><text x="198.00" y="111.2" fill="#978A8D">)</text><text x="214.00" y="111.2" fill="#978A8D">{</text><text x="126.00" y="132.2" fill="#EBE5E7">name</text><text x="166.00" y="132.2" fill="#E0A9B7">=</text><text x="182.00" y="132.2" fill="#F4A7B9">"Tiny"</text><text x="230.00" y="132.2" fill="#978A8D">;</text><text x="126.00" y="153.3" fill="#F4C1CB">System</text><text x="174.00" y="153.3" fill="#978A8D">.</text><text x="182.00" y="153.3" fill="#EBE5E7">out</text><text x="206.00" y="153.3" fill="#978A8D">.</text><text x="214.00" y="153.3" fill="#8FD3C7">println</text><text x="270.01" y="153.3" fill="#978A8D">(</text><text x="278.01" y="153.3" fill="#F4A7B9">"setting constructor"</text><text x="446.01" y="153.3" fill="#978A8D">)</text><text x="454.01" y="153.3" fill="#978A8D">;</text><text x="94.00" y="174.4" fill="#978A8D">}</text><text x="94.00" y="195.4" fill="#FF6B81">public</text><text x="150.00" y="195.4" fill="#FF6B81">static</text><text x="206.00" y="195.4" fill="#FF6B81">void</text><text x="246.00" y="195.4" fill="#8FD3C7">main</text><text x="278.01" y="195.4" fill="#978A8D">(</text><text x="286.01" y="195.4" fill="#F4C1CB">String</text><text x="334.01" y="195.4" fill="#978A8D">[</text><text x="342.01" y="195.4" fill="#978A8D">]</text><text x="358.01" y="195.4" fill="#EBE5E7">args</text><text x="390.01" y="195.4" fill="#978A8D">)</text><text x="406.01" y="195.4" fill="#978A8D">{</text><text x="126.00" y="216.5" fill="#F4C1CB">Chick</text><text x="174.00" y="216.5" fill="#EBE5E7">chick</text><text x="222.00" y="216.5" fill="#E0A9B7">=</text><text x="238.00" y="216.5" fill="#FF6B81">new</text><text x="270.01" y="216.5" fill="#8FD3C7">Chick</text><text x="310.01" y="216.5" fill="#978A8D">(</text><text x="318.01" y="216.5" fill="#978A8D">)</text><text x="326.01" y="216.5" fill="#978A8D">;</text><text x="126.00" y="237.5" fill="#F4C1CB">System</text><text x="174.00" y="237.5" fill="#978A8D">.</text><text x="182.00" y="237.5" fill="#EBE5E7">out</text><text x="206.00" y="237.5" fill="#978A8D">.</text><text x="214.00" y="237.5" fill="#8FD3C7">println</text><text x="270.01" y="237.5" fill="#978A8D">(</text><text x="278.01" y="237.5" fill="#EBE5E7">chick</text><text x="318.01" y="237.5" fill="#978A8D">.</text><text x="326.01" y="237.5" fill="#EBE5E7">name</text><text x="358.01" y="237.5" fill="#978A8D">)</text><text x="366.01" y="237.5" fill="#978A8D">;</text><text x="94.00" y="258.6" fill="#978A8D">}</text><text x="62.00" y="279.7" fill="#978A8D">}</text></g>
+<text x="512.0" y="38.0" font-size="12" fill="#9C9396" text-anchor="start">Salida</text>
+<rect x="510.0" y="48.0" width="268.0" height="96.0" rx="6.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g class="o1">
+<text x="524.0" y="76.0" font-size="13" fill="#EBE5E7" text-anchor="start">setting field</text>
+</g>
+<g class="o2">
+<text x="524.0" y="100.0" font-size="13" fill="#EBE5E7" text-anchor="start">setting constructor</text>
+</g>
+<g class="o3">
+<text x="524.0" y="124.0" font-size="13" fill="#EBE5E7" text-anchor="start">Tiny</text>
+</g>
+<text x="512.0" y="182.0" font-size="12" fill="#9C9396" text-anchor="start">Objeto Chick en el montón</text>
+<rect x="510.0" y="192.0" width="268.0" height="56.0" rx="6.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="528.0" y="226.0" font-size="13" fill="#EBE5E7" text-anchor="start">name</text>
+<g class="v0">
+<text x="600.0" y="226.0" font-size="14" fill="#FF6B81" text-anchor="start">null</text>
+</g>
+<g class="v1">
+<text x="600.0" y="226.0" font-size="14" fill="#F4A7B9" text-anchor="start">"Fluffy"</text>
+</g>
+<g class="v3">
+<text x="600.0" y="226.0" font-size="14" fill="#F4A7B9" text-anchor="start">"Tiny"</text>
+</g>
+<text x="512.0" y="286.0" font-size="12" fill="#9C9396" text-anchor="start">Orden: campos e inicializadores</text>
+<text x="512.0" y="304.0" font-size="12" fill="#9C9396" text-anchor="start">de instancia en el orden en que</text>
+<text x="512.0" y="322.0" font-size="12" fill="#9C9396" text-anchor="start">aparecen, luego el constructor.</text>
+<style>.s0{animation:s0 13.3s step-end infinite} @keyframes s0{0%{opacity:1} 14.286%{opacity:0} 100%{opacity:0}} .s1{animation:s1 13.3s step-end infinite} @keyframes s1{0%{opacity:0} 14.286%{opacity:1} 28.571%{opacity:0} 100%{opacity:0}} .s2{animation:s2 13.3s step-end infinite} @keyframes s2{0%{opacity:0} 28.571%{opacity:1} 42.857%{opacity:0} 100%{opacity:0}} .s3{animation:s3 13.3s step-end infinite} @keyframes s3{0%{opacity:0} 42.857%{opacity:1} 57.143%{opacity:0} 100%{opacity:0}} .s4{animation:s4 13.3s step-end infinite} @keyframes s4{0%{opacity:0} 57.143%{opacity:1} 71.429%{opacity:0} 100%{opacity:0}} .s5{animation:s5 13.3s step-end infinite} @keyframes s5{0%{opacity:0} 71.429%{opacity:1} 100%{opacity:1}} .o1{animation:o1 13.3s step-end infinite} @keyframes o1{0%{opacity:0} 28.571%{opacity:1} 100%{opacity:1}} .o2{animation:o2 13.3s step-end infinite} @keyframes o2{0%{opacity:0} 57.143%{opacity:1} 100%{opacity:1}} .o3{animation:o3 13.3s step-end infinite} @keyframes o3{0%{opacity:0} 71.429%{opacity:1} 100%{opacity:1}} .v0{animation:v0 13.3s step-end infinite} @keyframes v0{0%{opacity:1} 14.286%{opacity:0} 100%{opacity:0}} .v1{animation:v1 13.3s step-end infinite} @keyframes v1{0%{opacity:0} 14.286%{opacity:1} 42.857%{opacity:0} 100%{opacity:0}} .v3{animation:v3 13.3s step-end infinite} @keyframes v3{0%{opacity:0} 42.857%{opacity:1} 100%{opacity:1}}</style>
+</g>
+</svg>

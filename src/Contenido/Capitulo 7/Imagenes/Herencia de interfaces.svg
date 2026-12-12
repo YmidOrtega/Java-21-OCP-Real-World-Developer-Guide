@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="340" viewBox="0 0 720 340" role="img" aria-label="Herencia de interfaces: Swan extiende Bird, que extiende Animal, e implementa Fly y Swim">
+<title>Herencia de interfaces: Swan extiende Bird, que extiende Animal, e implementa Fly y Swim</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="719" height="339" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="330.0" height="64.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="94.54" y="46.4" fill="#FF6B81">abstract</text><text x="172.08" y="46.4" fill="#FF6B81">class</text><text x="223.77" y="46.4" fill="#F4C1CB">Animal</text></g>
+<g font-size="14"><text x="90.23" y="67.4" fill="#FF6B81">abstract</text><text x="167.77" y="67.4" fill="#FF6B81">int</text><text x="202.23" y="67.4" fill="#8FD3C7">getType</text><text x="262.54" y="67.4" fill="#978A8D">(</text><text x="271.16" y="67.4" fill="#978A8D">)</text></g>
+<rect x="20.0" y="138.0" width="330.0" height="64.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="103.15" y="164.4" fill="#FF6B81">abstract</text><text x="180.69" y="164.4" fill="#FF6B81">class</text><text x="232.39" y="164.4" fill="#F4C1CB">Bird</text></g>
+<g font-size="14"><text x="68.69" y="185.4" fill="#FF6B81">abstract</text><text x="146.23" y="185.4" fill="#FF6B81">boolean</text><text x="215.15" y="185.4" fill="#8FD3C7">canSwoop</text><text x="284.08" y="185.4" fill="#978A8D">(</text><text x="292.69" y="185.4" fill="#978A8D">)</text></g>
+<rect x="20.0" y="256.0" width="330.0" height="64.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="141.92" y="282.4" fill="#FF6B81">class</text><text x="193.62" y="282.4" fill="#F4C1CB">Swan</text></g>
+<g font-size="14"><text x="172.08" y="303.4" fill="#E0A9B7">?</text><text x="180.69" y="303.4" fill="#E0A9B7">?</text><text x="189.31" y="303.4" fill="#E0A9B7">?</text></g>
+<rect x="480.0" y="138.0" width="220.0" height="64.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="534.00" y="164.4" fill="#FF6B81">interface</text><text x="620.15" y="164.4" fill="#F4C1CB">Fly</text></g>
+<g font-size="14"><text x="546.92" y="185.4" fill="#FF6B81">void</text><text x="590.00" y="185.4" fill="#8FD3C7">fly</text><text x="615.85" y="185.4" fill="#978A8D">(</text><text x="624.46" y="185.4" fill="#978A8D">)</text></g>
+<rect x="480.0" y="256.0" width="220.0" height="64.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="529.69" y="282.4" fill="#FF6B81">interface</text><text x="615.85" y="282.4" fill="#F4C1CB">Swim</text></g>
+<g font-size="14"><text x="542.61" y="303.4" fill="#FF6B81">void</text><text x="585.69" y="303.4" fill="#8FD3C7">swim</text><text x="620.15" y="303.4" fill="#978A8D">(</text><text x="628.77" y="303.4" fill="#978A8D">)</text></g>
+<path d="M185.0,138.0 L185.0,84.0" fill="none" stroke="#A39A9D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="197.0" y="116.0" font-size="13" fill="#FF6B81" text-anchor="start">extends</text>
+<path d="M185.0,256.0 L185.0,202.0" fill="none" stroke="#A39A9D" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="197.0" y="234.0" font-size="13" fill="#FF6B81" text-anchor="start">extends</text>
+<path d="M350.0,170.0 L480.0,170.0" fill="none" stroke="#e06a82" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="415.0" y="160.0" font-size="13" fill="#FF6B81" text-anchor="middle">implements</text>
+<path d="M350.0,288.0 L480.0,288.0" fill="none" stroke="#e06a82" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="415.0" y="278.0" font-size="13" fill="#FF6B81" text-anchor="middle">implements</text>
+</g>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="330" viewBox="0 0 720 330" role="img" aria-label="Módulos en la aplicación tour: interfaz del proveedor, localizador, consumidor y proveedor">
+<title>Módulos en la aplicación tour: interfaz del proveedor, localizador, consumidor y proveedor</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="719" height="329" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="14.0" y="14.0" width="340.0" height="300.0" rx="8.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2" stroke-dasharray="6 5"/>
+<text x="184.0" y="46.0" font-size="17" fill="#EBE5E7" text-anchor="middle" font-weight="500">Service</text>
+<rect x="40.0" y="66.0" width="290.0" height="62.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="125.00" y="92.0" fill="#EBE5E7">zoo</text><text x="152.69" y="92.0" fill="#978A8D">.</text><text x="161.92" y="92.0" fill="#EBE5E7">tours</text><text x="208.08" y="92.0" fill="#978A8D">.</text><text x="217.31" y="92.0" fill="#EBE5E7">api</text></g>
+<text x="185.0" y="113.0" font-size="12.5" fill="#9C9396" text-anchor="middle">(service provider interface)</text>
+<rect x="40.0" y="226.0" width="290.0" height="62.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="88.07" y="252.0" fill="#EBE5E7">zoo</text><text x="115.77" y="252.0" fill="#978A8D">.</text><text x="125.00" y="252.0" fill="#EBE5E7">tours</text><text x="171.15" y="252.0" fill="#978A8D">.</text><text x="180.38" y="252.0" fill="#EBE5E7">reservation</text></g>
+<text x="185.0" y="273.0" font-size="12.5" fill="#9C9396" text-anchor="middle">(service locator)</text>
+<rect x="410.0" y="66.0" width="290.0" height="62.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="504.23" y="92.0" fill="#EBE5E7">zoo</text><text x="531.92" y="92.0" fill="#978A8D">.</text><text x="541.15" y="92.0" fill="#EBE5E7">visitor</text></g>
+<text x="555.0" y="113.0" font-size="12.5" fill="#9C9396" text-anchor="middle">(consumer)</text>
+<rect x="410.0" y="226.0" width="290.0" height="62.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="481.15" y="252.0" fill="#EBE5E7">zoo</text><text x="508.84" y="252.0" fill="#978A8D">.</text><text x="518.08" y="252.0" fill="#EBE5E7">tours</text><text x="564.23" y="252.0" fill="#978A8D">.</text><text x="573.46" y="252.0" fill="#EBE5E7">agency</text></g>
+<text x="555.0" y="273.0" font-size="12.5" fill="#9C9396" text-anchor="middle">(service provider)</text>
+<path d="M185.0,226.0 L185.0,128.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M410.0,97.0 L330.0,97.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M410.0,118.7 L330.0,235.3" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M410.0,235.3 L330.0,118.7" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M330.0,263.2 L410.0,263.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m1)"/>
+<text x="382.0" y="312.0" font-size="11.5" fill="#e06a82" text-anchor="middle">carga en tiempo de ejecución</text>
+</g>
+</svg>

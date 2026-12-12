@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" role="img" aria-label="Framework de Colecciones de Java 21: interfaces, interfaces secuenciadas y clases">
+<title>Framework de Colecciones de Java 21: interfaces, interfaces secuenciadas y clases</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="899" height="359" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="279.5" y="25.0" width="100.9" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="330.0" y="44.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Collection</text>
+<rect x="146.5" y="105.0" width="47.1" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="170.0" y="124.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Set</text>
+<rect x="244.9" y="105.0" width="170.2" height="30.0" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="330.0" y="124.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">SequencedCollection</text>
+<rect x="468.8" y="105.0" width="62.5" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="500.0" y="124.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Queue</text>
+<path d="M170.0,105.0 L303.1,55.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M330.0,105.0 L330.0,55.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M500.0,105.0 L358.6,55.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="91.8" y="185.0" width="116.3" height="30.0" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="150.0" y="204.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">SequencedSet</text>
+<rect x="302.6" y="185.0" width="54.8" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="330.0" y="204.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">List</text>
+<rect x="468.8" y="185.0" width="62.5" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="500.0" y="204.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Deque</text>
+<path d="M150.0,185.0 L170.0,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M190.7,185.0 L279.0,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M330.0,185.0 L330.0,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M500.0,185.0 L500.0,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M478.1,185.0 L381.0,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="28.2" y="146.0" width="75.7" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="66.0" y="164.2" font-size="12" fill="#F4A7B9" text-anchor="middle">HashSet</text>
+<path d="M66.0,146.0 Q112.7,153.1 146.5,120.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="20.0" y="266.0" width="120.0" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="80.0" y="284.2" font-size="12" fill="#F4A7B9" text-anchor="middle">LinkedHashSet</text>
+<path d="M80.0,266.0 L132.6,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="167.2" y="266.0" width="75.7" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="205.0" y="284.2" font-size="12" fill="#F4A7B9" text-anchor="middle">TreeSet</text>
+<path d="M205.0,266.0 L173.3,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="254.8" y="266.0" width="90.5" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="300.0" y="284.2" font-size="12" fill="#F4A7B9" text-anchor="middle">ArrayList</text>
+<path d="M300.0,266.0 L321.8,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="371.1" y="266.0" width="97.8" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="420.0" y="284.2" font-size="12" fill="#F4A7B9" text-anchor="middle">LinkedList</text>
+<path d="M420.0,266.0 L341.0,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M449.4,266.0 L487.5,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="496.1" y="266.0" width="97.8" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="545.0" y="284.2" font-size="12" fill="#F4A7B9" text-anchor="middle">ArrayDeque</text>
+<path d="M545.0,266.0 L506.2,215.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="736.5" y="25.0" width="47.1" height="30.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="760.0" y="44.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Map</text>
+<rect x="731.8" y="105.0" width="116.3" height="30.0" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="790.0" y="124.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">SequencedMap</text>
+<path d="M778.4,105.0 L769.4,55.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="634.2" y="106.0" width="75.7" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="672.0" y="124.2" font-size="12" fill="#F4A7B9" text-anchor="middle">HashMap</text>
+<path d="M672.0,106.0 L750.6,55.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="675.0" y="186.0" width="120.0" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="735.0" y="204.2" font-size="12" fill="#F4A7B9" text-anchor="middle">LinkedHashMap</text>
+<path d="M735.0,186.0 L768.7,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="812.2" y="186.0" width="75.7" height="28.0" rx="14.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="850.0" y="204.2" font-size="12" fill="#F4A7B9" text-anchor="middle">TreeMap</text>
+<path d="M850.0,186.0 L813.3,135.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="610.0" y="270.0" width="26.0" height="16.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="644.0" y="282.0" font-size="12" fill="#9C9396" text-anchor="start">interfaz</text>
+<rect x="610.0" y="294.0" width="26.0" height="16.0" rx="3.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="644.0" y="306.0" font-size="12" fill="#9C9396" text-anchor="start">interfaz secuenciada (Java 21)</text>
+<rect x="610.0" y="318.0" width="26.0" height="16.0" rx="8.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="644.0" y="330.0" font-size="12" fill="#9C9396" text-anchor="start">clase</text>
+</g>
+</svg>

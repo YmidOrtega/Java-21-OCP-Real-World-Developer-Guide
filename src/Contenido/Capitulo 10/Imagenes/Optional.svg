@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="250" viewBox="0 0 600 250" role="img" aria-label="Optional vacío y Optional con el valor 95">
+<title>Optional vacío y Optional con el valor 95</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="599" height="249" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="70.0" y="58.0" width="110.0" height="110.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M70,58 L104,24 H214 L180,58 z" fill="#232122" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M180,58 L214,24 V134 L180,168 z" fill="#1B1A1B" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<g font-size="15"><text x="73.15" y="218.0" fill="#F4C1CB">Optional</text><text x="147.00" y="218.0" fill="#978A8D">.</text><text x="156.23" y="218.0" fill="#8FD3C7">empty</text><text x="202.39" y="218.0" fill="#978A8D">(</text><text x="211.62" y="218.0" fill="#978A8D">)</text></g>
+<rect x="380.0" y="58.0" width="110.0" height="110.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M380,58 L414,24 H524 L490,58 z" fill="#232122" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M490,58 L524,24 V134 L490,168 z" fill="#1B1A1B" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<rect x="402.0" y="88.0" width="66.0" height="36.0" rx="6.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="435.0" y="112.3" font-size="18" fill="#F4A7B9" text-anchor="middle">95</text>
+<g font-size="15"><text x="387.77" y="218.0" fill="#F4C1CB">Optional</text><text x="461.62" y="218.0" fill="#978A8D">.</text><text x="470.85" y="218.0" fill="#8FD3C7">of</text><text x="489.31" y="218.0" fill="#978A8D">(</text><text x="498.54" y="218.0" fill="#FFB088">95</text><text x="517.00" y="218.0" fill="#978A8D">)</text></g>
+</g>
+</svg>

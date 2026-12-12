@@ -41,7 +41,7 @@ Estos son los dos enfoques que utiliza Java al manejar excepciones. Un método p
 
 Una excepción es un **evento que altera el flujo del programa**. Java cuenta con la clase `Throwable` para todos los objetos que representan estos eventos. No todos ellos incluyen la palabra excepción en el nombre de su clase, lo cual puede resultar confuso. La imagen a continuación muestra las subclases principales de `Throwable`.
 
-![[Categorías de excepción.png]]
+![[Categorías de excepción.svg]]
 
 ¡Asegúrate de **memorizar la imagen anterior** para el examen! Repasaremos los detalles en este capítulo, pero es muy probable que aparezca en el examen.
 

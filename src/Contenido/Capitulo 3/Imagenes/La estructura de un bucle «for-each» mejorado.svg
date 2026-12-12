@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="810" height="250" viewBox="0 0 810 250" role="img" aria-label="Estructura de un bucle for-each">
+<title>Estructura de un bucle for-each</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="809" height="249" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="30.00" y="120.0" fill="#FF6B81">for</text><text x="69.39" y="120.0" fill="#978A8D">(</text><text x="79.23" y="120.0" fill="#EBE5E7">datatype</text><text x="167.85" y="120.0" fill="#EBE5E7">instance</text><text x="256.47" y="120.0" fill="#E0A9B7">:</text><text x="276.16" y="120.0" fill="#EBE5E7">collection</text><text x="374.62" y="120.0" fill="#978A8D">)</text><text x="394.32" y="120.0" fill="#978A8D">{</text><text x="69.39" y="160.0" fill="#7B6D71">// Body</text><text x="30.00" y="200.0" fill="#978A8D">}</text></g>
+<text x="16.0" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Palabra clave <tspan fill="#F2C98A">for</tspan></text>
+<path d="M44.8,46.0 L44.8,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="266.9" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Paréntesis (obligatorios)</text>
+<path d="M266.9,45.0 L266.9,54.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M266.9,54.0 L81.3,54.0 Q74.3,54.0 74.3,61.0 L74.3,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M266.9,54.0 L372.5,54.0 Q379.5,54.0 379.5,61.0 L379.5,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="261.4" y="80.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Dos puntos (obligatorios)</text>
+<path d="M261.4,85.0 L261.4,104.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="325.4" y="158.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Colección iterable de objetos</text>
+<path d="M325.4,144.5 L325.4,128.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="177.7" y="186.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Tipo de dato del miembro de la colección</text>
+<path d="M189.7,172.0 L189.7,148.0 Q189.7,142.0 183.7,142.0 L124.6,142.0 Q118.6,142.0 118.6,136.0 L118.6,127.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M510.0,114.9 V194.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M510.0,114.9 L409.2,114.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M510.0,194.9 L44.8,194.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M510.0,181.9 H522.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="526.0" y="170.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Llaves requeridas para un bloque de</text>
+<text x="526.0" y="186.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">múltiples sentencias, opcionales</text>
+<text x="526.0" y="202.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">para una sola sentencia</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="340" viewBox="0 0 800 340" role="img" aria-label="Definición de una interfaz: modificadores implícitos, método abstracto y variable constante">
+<title>Definición de una interfaz: modificadores implícitos, método abstracto y variable constante</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="339" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="15"><text x="24.00" y="130.0" fill="#FF6B81">public</text><text x="88.62" y="130.0" fill="#FF6B81">abstract</text><text x="171.70" y="130.0" fill="#FF6B81">interface</text><text x="264.01" y="130.0" fill="#F4C1CB">CanBurrow</text><text x="356.32" y="130.0" fill="#978A8D">{</text><text x="60.92" y="202.0" fill="#FF6B81">public</text><text x="125.54" y="202.0" fill="#FF6B81">abstract</text><text x="208.62" y="202.0" fill="#F4C1CB">Float</text><text x="264.01" y="202.0" fill="#8FD3C7">getSpeed</text><text x="337.85" y="202.0" fill="#978A8D">(</text><text x="347.08" y="202.0" fill="#FF6B81">int</text><text x="384.01" y="202.0" fill="#EBE5E7">age</text><text x="411.70" y="202.0" fill="#978A8D">)</text><text x="420.93" y="202.0" fill="#978A8D">;</text><text x="60.92" y="274.0" fill="#FF6B81">public</text><text x="125.54" y="274.0" fill="#FF6B81">static</text><text x="190.16" y="274.0" fill="#FF6B81">final</text><text x="245.54" y="274.0" fill="#FF6B81">int</text><text x="282.47" y="274.0" fill="#F4C1CB">MINIMUM_DEPTH</text><text x="411.70" y="274.0" fill="#E0A9B7">=</text><text x="430.16" y="274.0" fill="#FFB088">2</text><text x="439.39" y="274.0" fill="#978A8D">;</text><text x="24.00" y="310.0" fill="#978A8D">}</text></g>
+<text x="71.7" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">acceso público</text>
+<text x="71.7" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">o de paquete</text>
+<path d="M51.7,51.2 L51.7,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M88.6,113.0 Q88.6,106.0 96.6,106.0 H117.5 Q125.5,106.0 125.5,99.0 Q125.5,106.0 133.5,106.0 H154.5 Q162.5,106.0 162.5,113.0" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="125.5" y="66.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Modificador</text>
+<text x="125.5" y="82.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">implícito</text>
+<path d="M125.5,87.2 L125.5,97.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="213.2" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave</text>
+<text x="213.2" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">de interfaz</text>
+<path d="M213.2,51.2 L213.2,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="335.5" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Nombre de</text>
+<text x="335.5" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">la interfaz</text>
+<path d="M305.5,51.2 L305.5,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M60.9,211.2 Q60.9,218.2 68.9,218.2 H122.2 Q130.2,218.2 130.2,225.2 Q130.2,218.2 138.2,218.2 H191.4 Q199.4,218.2 199.4,211.2" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="130.2" y="241.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Modificadores implícitos</text>
+<text x="482.2" y="201.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Método de interfaz abstracto</text>
+<path d="M476.2,197.0 L436.2,197.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M60.9,283.2 Q60.9,290.2 68.9,290.2 H140.6 Q148.6,290.2 148.6,297.2 Q148.6,290.2 156.6,290.2 H228.3 Q236.3,290.2 236.3,283.2" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="148.6" y="313.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Modificadores implícitos</text>
+<text x="500.6" y="273.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Variable constante</text>
+<path d="M494.6,269.0 L454.6,269.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

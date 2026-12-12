@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="250" viewBox="0 0 620 250" role="img" aria-label="Estructura básica de un array: tipo, símbolo [] y tamaño">
+<title>Estructura básica de un array: tipo, símbolo [] y tamaño</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="619" height="249" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="28"><text x="40.00" y="160.0" fill="#FF6B81">int</text><text x="91.69" y="160.0" fill="#978A8D">[</text><text x="108.92" y="160.0" fill="#978A8D">]</text><text x="143.39" y="160.0" fill="#EBE5E7">numbers</text><text x="281.24" y="160.0" fill="#E0A9B7">=</text><text x="315.70" y="160.0" fill="#FF6B81">new</text><text x="384.62" y="160.0" fill="#FF6B81">int</text><text x="436.32" y="160.0" fill="#978A8D">[</text><text x="453.55" y="160.0" fill="#FFB088">3</text><text x="470.78" y="160.0" fill="#978A8D">]</text><text x="488.01" y="160.0" fill="#978A8D">;</text></g>
+<text x="24.0" y="44.0" font-size="15" fill="#EBE5E7" text-anchor="start">Tipo de array</text>
+<path d="M65.8,54.0 L65.8,131.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="210.0" y="74.0" font-size="15" fill="#EBE5E7" text-anchor="start">Símbolo de array (obligatorio)</text>
+<path d="M202.0,69.0 Q136.7,72.4 108.9,131.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="330.0" y="226.0" font-size="15" fill="#EBE5E7" text-anchor="start">Tamaño del arreglo</text>
+<path d="M502.0,221.0 Q496.2,185.5 462.2,173.8" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

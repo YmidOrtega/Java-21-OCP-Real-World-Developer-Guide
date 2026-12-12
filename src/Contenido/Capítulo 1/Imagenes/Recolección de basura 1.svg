@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="Dos referencias, one y two, cada una apuntando a su propio objeto">
+<title>Dos referencias, one y two, cada una apuntando a su propio objeto</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="499" height="229" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="24"><text x="50.00" y="78.0" fill="#EBE5E7">one</text></g>
+<g font-size="24"><text x="50.00" y="168.0" fill="#EBE5E7">two</text></g>
+<rect x="340.0" y="32.0" width="110.0" height="76.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="24"><text x="372.85" y="78.0" fill="#F4A7B9">"a"</text></g>
+<rect x="340.0" y="122.0" width="110.0" height="76.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="24"><text x="372.85" y="168.0" fill="#F4A7B9">"b"</text></g>
+<path d="M108.3,70.0 L336.0,70.0" fill="none" stroke="#A39A9D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M108.3,160.0 L336.0,160.0" fill="none" stroke="#A39A9D" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

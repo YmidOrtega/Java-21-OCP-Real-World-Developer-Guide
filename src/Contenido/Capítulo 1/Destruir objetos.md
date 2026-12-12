@@ -48,11 +48,11 @@ Cuando se presenta una pregunta sobre recolección de basura en el examen, se re
 
 ¿Ya tiene el papel y lápiz? Bien, se comienza. En la línea 3, se escribe `one` y `two` (solo las palabras, sin necesidad de cajas o flechas, ya que ningún objeto ha ido al _heap_ todavía). En la línea 4, se tiene el primer objeto. Dibuje una caja con la cadena "a" dentro y una flecha desde la palabra `one` hacia esa caja. La línea 5 es similar. Dibuje otra caja con la cadena "b" dentro esta vez y una flecha desde la palabra `two`. En este punto, el trabajo debería parecerse a la siguiente figura.
 
-![[Recolección de basura 1.png]]
+![[Recolección de basura 1.svg]]
 
 En la línea 6, la variable `one` cambia para apuntar a "b". Se debe borrar o tachar la flecha desde `one` y dibujar una nueva flecha desde `one` hacia "b". En la línea 7, existe una nueva variable, por lo que se escribe la palabra `three` y se dibuja una flecha desde `three` hacia "b". Observe que `three` apunta a lo que `one` apunta en este momento y no a lo que apuntaba al principio. Esta es la razón por la que se dibujan esquemas. Es fácil olvidar detalles como ese. En este punto, el trabajo debería asemejarse a la siguiente figura.
 
-![[Recolección de basura 2.png]]
+![[Recolección de basura 2.svg]]
 
 Finalmente, se tacha la línea entre `one` y "b", dado que la línea 8 establece esta variable en `null`. Ahora bien, el objetivo era determinar cuándo los objetos se volvían elegibles por primera vez para la recolección de basura. En la línea 6, se eliminó la única flecha que apuntaba a "a", haciendo que ese objeto sea elegible para la recolección de basura. "b" mantiene flechas apuntando hacia él hasta que sale del alcance. Esto significa que "b" no sale del alcance hasta el final del método en la línea 9.
 

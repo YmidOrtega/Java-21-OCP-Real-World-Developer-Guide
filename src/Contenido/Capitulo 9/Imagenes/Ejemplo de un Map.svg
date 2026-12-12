@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="220" viewBox="0 0 480 220" role="img" aria-label="Ejemplo de un Map: claves George y May con sus teléfonos">
+<title>Ejemplo de un Map: claves George y May con sus teléfonos</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="479" height="219" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="240.0" y="42.0" font-size="20" fill="#EBE5E7" text-anchor="middle" font-weight="500">Map</text>
+<rect x="30.0" y="60.0" width="170.0" height="44.0" rx="0.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="115.0" y="88.0" font-size="17" fill="#EBE5E7" text-anchor="middle">Key</text>
+<rect x="200.0" y="60.0" width="250.0" height="44.0" rx="0.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="325.0" y="88.0" font-size="17" fill="#EBE5E7" text-anchor="middle">Value</text>
+<rect x="30.0" y="104.0" width="170.0" height="44.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="115.0" y="131.9" font-size="17" fill="#EBE5E7" text-anchor="middle">George</text>
+<rect x="200.0" y="104.0" width="250.0" height="44.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="325.0" y="131.9" font-size="17" fill="#EBE5E7" text-anchor="middle">555-555-5555</text>
+<rect x="30.0" y="148.0" width="170.0" height="44.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="115.0" y="175.9" font-size="17" fill="#EBE5E7" text-anchor="middle">May</text>
+<rect x="200.0" y="148.0" width="250.0" height="44.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="325.0" y="175.9" font-size="17" fill="#EBE5E7" text-anchor="middle">777-777-7777</text>
+</g>
+</svg>

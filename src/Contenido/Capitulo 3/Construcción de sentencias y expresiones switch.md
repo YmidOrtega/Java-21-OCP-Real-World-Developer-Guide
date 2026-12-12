@@ -97,7 +97,7 @@ Ambos tipos de `switch` soportan una cláusula `default` opcional. Con expresion
 
 Sin más preámbulos, la siguiente imagen muestra la estructura de una sentencia `switch`. Si bien las sentencias `switch` pueden usar el operador flecha, se escriben más comúnmente con dos puntos.
 
-![[Una instrucción switch.png]]
+![[Una instrucción switch.svg]]
 
 La imagen que se mostrara a continuación muestra la estructura de una expresión `switch`, la cual devuelve un valor que se asigna a una variable. Compare con la anterior imagen y asegúrese de comprender las diferencias entre ambas.
 
@@ -121,7 +121,7 @@ var result = switch (bear) {
 };
 ```
 
-![[Una expresión switch.png]]
+![[Una expresión switch.svg]]
 
 **¡Hora del desafío!** Intente determinar cuál de estos compila:
 
@@ -410,7 +410,7 @@ La tercera solución para escribir un `switch` exhaustivo requiere alguna explic
 
 Hasta ahora, los ejemplos de expresiones `switch` mostrados utilizaban expresiones `case`. ¡Es hora de expandir el conocimiento a bloques `case`! Una expresión `switch` soporta tanto expresiones `case` como bloques `case`, denotándose estos últimos con llaves (`{}`). La siguiente imagen muestra ejemplos de ambos.
 
-![[Una expresión switch con un bloque case y una instrucción yield.png]]
+![[Una expresión switch con un bloque case y una instrucción yield.svg]]
 
 En la sección anterior, se dijo que una expresión `switch` debe devolver un valor. Pero, ¿cómo se devuelve un valor desde un bloque `case`? Se podría usar una sentencia `return`, pero eso finalizaría el método, no solo la expresión `switch`.
 
@@ -469,7 +469,7 @@ En este ejemplo, se emiten valores diferentes dependiendo del tipo de la variabl
 
 La figura que se mostrara a continuación muestra la estructura de la coincidencia de patrones con una expresión `switch`. También puede usarse con una sentencia `switch` que no devuelva un valor.
 
-Fácil hasta ahora, ¿verdad? De la figura que se mostrara, podría haberse notado que incluye una **cláusula de guardia** (_guard clause_), que es una cláusula condicional opcional que se puede agregar a una rama `case`. Esto es similar a lo que se vio en la imagen [[Coincidencia de patrones con if.png]] con una sentencia `if` de coincidencia de patrones. La única diferencia es que con `switch`, la palabra clave `when` es requerida entre la variable y la expresión.
+Fácil hasta ahora, ¿verdad? De la figura que se mostrara, podría haberse notado que incluye una **cláusula de guardia** (_guard clause_), que es una cláusula condicional opcional que se puede agregar a una rama `case`. Esto es similar a lo que se vio en la imagen [[Coincidencia de patrones con if.svg]] con una sentencia `if` de coincidencia de patrones. La única diferencia es que con `switch`, la palabra clave `when` es requerida entre la variable y la expresión.
 
 Se probará con un ejemplo. Suponga que el zoológico tiene diferentes entrenadores que pueden manejar animales de diferentes tamaños dependiendo del tipo de medida.
 
@@ -487,7 +487,7 @@ String getTrainer(Number height) {
 
 En este ejemplo, Joseph trabaja con el animal si la altura es un `Integer` mayor que 10. Daniel es seleccionado para todos los demás valores `Integer`. De manera similar, Peter maneja todas las medidas `Double` menores o iguales a 15.5, mientras que Kelly maneja los valores `Double` restantes. Finalmente, Ralph maneja todos los animales que no cumplen con uno de los requisitos anteriores, como si se usara `Short`.
 
-![[Coincidencia de patrones con switch.png]]
+![[Coincidencia de patrones con switch.svg]]
 
 Una ventaja de las guardias es que ahora `switch` puede hacer algo que nunca había hecho antes: puede manejar **rangos**. Anteriormente, si se quería soportar un rango de valores con un `switch`, se tenían que listar todos los valores `case` posibles. Con la cláusula `when`, se pueden soportar coincidencias de rango. ¡Bastante conveniente!
 

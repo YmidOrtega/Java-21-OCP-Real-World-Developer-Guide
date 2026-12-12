@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="250" viewBox="0 0 520 250" role="img" aria-label="Sintaxis lambda que omite partes opcionales: a -&gt; a.canHop()">
+  <title>Sintaxis lambda que omite partes opcionales: a -&gt; a.canHop()</title>
+  <defs>
+    <marker id="head" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="519" height="249" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+  <g font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="15" fill="#EBE5E7" text-anchor="middle">
+    <text x="156.61" y="44">Nombre del parámetro</text>
+    <text x="193.54" y="226">Flecha</text>
+    <text x="356.92" y="44" text-anchor="start">Cuerpo</text>
+  </g>
+  <g fill="none" stroke="#e06a82" stroke-width="1.6" stroke-linecap="round">
+    <path d="M156.61,54 V113.28" marker-end="url(#head)"/>
+    <path d="M193.54,206 V152" marker-end="url(#head)"/>
+    <path d="M348.92,39 C306.92,38 296.92,54 296.92,91.28" marker-end="url(#head)"/>
+    <path d="M223.08,117.28 Q223.08,109.28 233.08,109.28 H286.92 Q296.92,109.28 296.92,97.28 Q296.92,109.28 306.92,109.28 H360.77 Q370.77,109.28 370.77,117.28"/>
+  </g>
+  <g font-family="'Fira Code', 'JetBrains Mono', monospace" font-size="24" style="font-variant-ligatures: none" xml:space="preserve">
+    <text x="149.23" y="140" fill="#EBE5E7">a</text>
+    <text x="178.77" y="140" fill="#E0A9B7">-&gt;</text>
+    <text x="223.08" y="140" fill="#EBE5E7">a</text>
+    <text x="237.85" y="140" fill="#978A8D">.</text>
+    <text x="252.62" y="140" fill="#8FD3C7">canHop</text>
+    <text x="341.23" y="140" fill="#978A8D">()</text>
+  </g>
+</svg>

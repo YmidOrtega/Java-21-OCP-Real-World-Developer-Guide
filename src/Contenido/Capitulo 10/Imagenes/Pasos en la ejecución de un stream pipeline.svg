@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="717" height="290" viewBox="0 0 717 290" role="img" aria-label="Pasos en la ejecución de un stream pipeline: cada letrero recorre el pipeline completo antes del siguiente">
+<title>Pasos en la ejecución de un stream pipeline: cada letrero recorre el pipeline completo antes del siguiente</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="716" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="24.0" y="35.0" width="174.5" height="50.0" rx="25.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="111.2" y="55.5" font-size="15" fill="#F4A7B9" text-anchor="middle">Saca el letrero</text>
+<text x="111.2" y="75.0" font-size="15" fill="#F4A7B9" text-anchor="middle">de la caja</text>
+<rect x="238.5" y="17.0" width="250.0" height="86.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="363.5" y="43.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Operaciones intermedias</text>
+<rect x="528.5" y="35.0" width="165.2" height="50.0" rx="25.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="611.1" y="55.5" font-size="15" fill="#F4A7B9" text-anchor="middle">Pon el letrero</text>
+<text x="611.1" y="75.0" font-size="15" fill="#F4A7B9" text-anchor="middle">en la pila</text>
+<path d="M198.5,60.0 L238.5,60.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M488.5,60.0 L528.5,60.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="296.5" y="63.0" width="134.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="363.5" y="82.0" font-size="13" fill="#EBE5E7" text-anchor="middle">Pintar letrero</text>
+<g class="a1">
+<path d="M89.2,145.0 H143.2 L133.2,175.0 H79.2 z" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="111.2" y="165.0" font-size="14" fill="#EBE5E7" text-anchor="middle">1</text>
+</g>
+<g class="a2">
+<path d="M89.2,145.0 H143.2 L133.2,175.0 H79.2 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="111.2" y="165.0" font-size="14" fill="#F4A7B9" text-anchor="middle">1</text>
+</g>
+<g class="a3">
+<path d="M147.2,160.0 L325.5,160.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+<g class="a4">
+<path d="M341.5,145.0 H395.5 L385.5,175.0 H331.5 z" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="363.5" y="165.0" font-size="14" fill="#EBE5E7" text-anchor="middle">2</text>
+</g>
+<g class="a5">
+<path d="M341.5,145.0 H395.5 L385.5,175.0 H331.5 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="363.5" y="165.0" font-size="14" fill="#F4A7B9" text-anchor="middle">2</text>
+</g>
+<g class="a6">
+<path d="M399.5,160.0 L573.1,160.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+<g class="a7">
+<path d="M589.1,145.0 H643.1 L633.1,175.0 H579.1 z" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="611.1" y="165.0" font-size="14" fill="#EBE5E7" text-anchor="middle">3</text>
+</g>
+<g class="a8">
+<path d="M589.1,145.0 H643.1 L633.1,175.0 H579.1 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="611.1" y="165.0" font-size="14" fill="#F4A7B9" text-anchor="middle">3</text>
+</g>
+<g class="a9">
+<path d="M89.2,209.0 H143.2 L133.2,239.0 H79.2 z" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="111.2" y="229.0" font-size="14" fill="#EBE5E7" text-anchor="middle">4</text>
+</g>
+<g class="a10">
+<path d="M89.2,209.0 H143.2 L133.2,239.0 H79.2 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="111.2" y="229.0" font-size="14" fill="#F4A7B9" text-anchor="middle">4</text>
+</g>
+<g class="a11">
+<path d="M147.2,224.0 L325.5,224.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+<g class="a12">
+<path d="M341.5,209.0 H395.5 L385.5,239.0 H331.5 z" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="363.5" y="229.0" font-size="14" fill="#EBE5E7" text-anchor="middle">5</text>
+</g>
+<g class="a13">
+<path d="M341.5,209.0 H395.5 L385.5,239.0 H331.5 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="363.5" y="229.0" font-size="14" fill="#F4A7B9" text-anchor="middle">5</text>
+</g>
+<g class="a14">
+<path d="M399.5,224.0 L573.1,224.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+<g class="a15">
+<path d="M596.1,202.0 H650.1 L640.1,232.0 H586.1 z" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M589.1,209.0 H643.1 L633.1,239.0 H579.1 z" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="611.1" y="229.0" font-size="14" fill="#EBE5E7" text-anchor="middle">6</text>
+</g>
+<g class="a16">
+<path d="M596.1,202.0 H650.1 L640.1,232.0 H586.1 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M589.1,209.0 H643.1 L633.1,239.0 H579.1 z" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2" stroke-linejoin="round"/>
+<text x="611.1" y="229.0" font-size="14" fill="#F4A7B9" text-anchor="middle">6</text>
+</g>
+<text x="24.0" y="276.0" font-size="12" fill="#9C9396" text-anchor="start">Paso 1: sacar · Paso 2: pintar · Paso 3: apilar; luego el segundo letrero (4, 5, 6).</text>
+</g>
+<style>.a1{animation:a1 10.4s step-end infinite}@keyframes a1{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:1} 37.500%{opacity:1} 50.000%{opacity:1} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a2{animation:a2 10.4s step-end infinite}@keyframes a2{0.000%{opacity:0} 12.500%{opacity:1} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:0} 87.500%{opacity:0} 100%{opacity:0}} .a3{animation:a3 10.4s step-end infinite}@keyframes a3{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:1} 37.500%{opacity:1} 50.000%{opacity:1} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a4{animation:a4 10.4s step-end infinite}@keyframes a4{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:1} 50.000%{opacity:1} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a5{animation:a5 10.4s step-end infinite}@keyframes a5{0.000%{opacity:0} 12.500%{opacity:0} 25.000%{opacity:1} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:0} 87.500%{opacity:0} 100%{opacity:0}} .a6{animation:a6 10.4s step-end infinite}@keyframes a6{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:1} 50.000%{opacity:1} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a7{animation:a7 10.4s step-end infinite}@keyframes a7{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:1} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a8{animation:a8 10.4s step-end infinite}@keyframes a8{0.000%{opacity:0} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:1} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:0} 87.500%{opacity:0} 100%{opacity:0}} .a9{animation:a9 10.4s step-end infinite}@keyframes a9{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a10{animation:a10 10.4s step-end infinite}@keyframes a10{0.000%{opacity:0} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:1} 62.500%{opacity:0} 75.000%{opacity:0} 87.500%{opacity:0} 100%{opacity:0}} .a11{animation:a11 10.4s step-end infinite}@keyframes a11{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:1} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a12{animation:a12 10.4s step-end infinite}@keyframes a12{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a13{animation:a13 10.4s step-end infinite}@keyframes a13{0.000%{opacity:0} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:1} 75.000%{opacity:0} 87.500%{opacity:0} 100%{opacity:0}} .a14{animation:a14 10.4s step-end infinite}@keyframes a14{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:1} 87.500%{opacity:1} 100%{opacity:1}} .a15{animation:a15 10.4s step-end infinite}@keyframes a15{0.000%{opacity:1} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:0} 87.500%{opacity:1} 100%{opacity:1}} .a16{animation:a16 10.4s step-end infinite}@keyframes a16{0.000%{opacity:0} 12.500%{opacity:0} 25.000%{opacity:0} 37.500%{opacity:0} 50.000%{opacity:0} 62.500%{opacity:0} 75.000%{opacity:1} 87.500%{opacity:0} 100%{opacity:0}}</style>
+</svg>

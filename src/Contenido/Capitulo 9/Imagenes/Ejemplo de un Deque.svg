@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="90" viewBox="0 0 680 90" role="img" aria-label="Ejemplo de un Deque: Rover al frente, Bella atrás">
+<title>Ejemplo de un Deque: Rover al frente, Bella atrás</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="679" height="89" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="20.0" y="50.0" font-size="14" fill="#EBE5E7" text-anchor="start">Frente (cabeza)</text>
+<rect x="205.0" y="28.0" width="90.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="250.0" y="50.2" font-size="15" fill="#EBE5E7" text-anchor="middle">Rover</text>
+<rect x="315.0" y="28.0" width="90.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="360.0" y="50.2" font-size="15" fill="#EBE5E7" text-anchor="middle">Spot</text>
+<rect x="425.0" y="28.0" width="90.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="470.0" y="50.2" font-size="15" fill="#EBE5E7" text-anchor="middle">Bella</text>
+<path d="M150.0,45.0 L202.0,45.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M295.0,45 H315.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M405.0,45 H425.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="660.0" y="50.0" font-size="14" fill="#EBE5E7" text-anchor="end">Atrás (cola)</text>
+<path d="M560.0,45.0 L518.0,45.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

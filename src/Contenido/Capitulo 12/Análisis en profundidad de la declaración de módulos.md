@@ -42,7 +42,7 @@ Como **se vio** anteriormente en este capítulo, `requires moduleName` **especif
 
 Bueno, eso fue bastante de digerir. **Se observa** un ejemplo. La siguiente imagen muestra los módulos con líneas discontinuas para las relaciones redundantes y líneas sólidas para las relaciones especificadas en el `module-info.java`. Esto **muestra** cómo **se verían** las relaciones entre módulos si únicamente **se usaran** dependencias transitivas.
 
-![[Nuestra versión de módulos con dependencia transitiva.jpg]]
+![[Nuestra versión de módulos con dependencia transitiva.svg]]
 
 Por ejemplo, `zoo.animal.talks` depende de `zoo.animal.care`, que depende de `zoo.animal.feeding`. Eso **significa** que la flecha entre `zoo.animal.talks` y `zoo.animal.feeding` ya no **aparece** en la imagen.
 

@@ -165,7 +165,7 @@ Los operadores lógicos, `&`, `|` y `^`, pueden aplicarse tanto a tipos de datos
 
 Se recomienda familiarizarse con las tablas de `true` de la siguiente figura, donde se asume que `x` e `y` son tipos de datos booleanos.
 
-![[Las tablas de true lógica.png]]
+![[Las tablas de true lógica.svg]]
 
 Aquí hay algunos consejos para ayudar a recordar esta tabla:
 

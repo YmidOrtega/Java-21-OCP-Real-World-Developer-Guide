@@ -4,7 +4,7 @@ Un `enum` con muchos constructores, campos y métodos puede empezar a parecerse 
 
 **Se comenzará** con un ejemplo sencillo. Una clase sellada declara una lista de clases que pueden extenderla, mientras que las subclases declaran que extienden a la clase sellada. La imagen a continuación declara una clase sellada con dos subclases.
 
-![[Definición de una clase sellada.png]]
+![[Definición de una clase sellada.svg]]
 
 La imagen incluye tres palabras clave con las que **se debería estar** familiarizado para el examen.
 

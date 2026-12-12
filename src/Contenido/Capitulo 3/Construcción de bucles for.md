@@ -6,7 +6,7 @@ Con eso, se presenta la estructura de control de repetición más conveniente, l
 
 Un bucle `for` básico tiene la misma expresión de condición de terminación que los bucles `while`, así como dos nuevas secciones: un **bloque de inicialización** y una **sentencia de actualización**. La imagen a continuación muestra cómo se disponen estos componentes.
 
-![[La estructura de un bucle for básico.png]]
+![[La estructura de un bucle for básico.svg]]
 
 Aunque la anterior imagen pueda parecer un poco confusa y casi arbitraria al principio, la organización de los componentes y el flujo permiten crear sentencias extremadamente poderosas en una sola línea que de otra manera tomarían múltiples líneas con un bucle `while`. Cada una de las tres secciones está separada por un punto y coma (`;`). Además, las secciones de inicialización y actualización pueden contener múltiples sentencias, separadas por comas (`,`).
 
@@ -165,7 +165,7 @@ También tiende a hacer que el código sea difícil de seguir para otras persona
 
 El bucle `for-each` es una estructura especializada diseñada para iterar sobre arreglos y varias clases del marco de colecciones (_Collections Framework_), como se presenta en la siguiente imagen.
 
-![[La estructura de un bucle «for-each» mejorado.png]]
+![[La estructura de un bucle «for-each» mejorado.svg]]
 
 La declaración del bucle `for-each` está compuesta por una sección de inicialización y un objeto sobre el cual iterar. El lado derecho del bucle `for-each` **debe** ser uno de los siguientes:
 

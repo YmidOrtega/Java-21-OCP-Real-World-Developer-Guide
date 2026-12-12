@@ -21,7 +21,7 @@ Con el tiempo, la definición precisa de una interfaz ha cambiado, ya que ahora 
 
 En Java, una interfaz se define con la palabra clave `interface`, análoga a la palabra clave `class` utilizada al definir una clase. Consulte la siguiente imagen para una declaración de interfaz adecuada.
 
-![[Definición de una interfaz.png]]
+![[Definición de una interfaz.svg]]
 
 En la anterior imagen, la declaración de la interfaz incluye un único método abstracto y una variable constante. Las variables de interfaz se denominan constantes porque se asume que son `public`, `static` y `final`. Se inicializan con un valor constante cuando se declaran. Puesto que son `public` y `static`, pueden ser utilizadas fuera de la declaración de la interfaz sin requerir una instancia de la interfaz. La imagen anterior también incluye un método abstracto que, al igual que una variable de interfaz, se asume que es `public`.
 
@@ -59,7 +59,7 @@ public interface Climb {
 
 A continuación, se tiene una clase concreta `FieldMouse` que implementa la interfaz `Climb`, como se muestra en la imagen a continuación. 
 
-![[Implementación de una interfaz.png]]
+![[Implementación de una interfaz.svg]]
 
 La clase `FieldMouse` declara que implementa la interfaz `Climb` e incluye una versión sobrescrita de `getSpeed()` heredada de la interfaz `Climb`. La anotación `@Override` es opcional. Sirve para hacer saber a otros desarrolladores que el método es heredado.
 
@@ -98,7 +98,7 @@ En este ejemplo, la clase `Owl` implementa la interfaz `HasBigEyes` y debe imple
 
 Al igual que una clase abstracta, cuando una clase concreta hereda una interfaz, todos los métodos abstractos heredados deben ser implementados. Se ilustra este principio en la siguiente imagen. ¿Cuántos métodos abstractos hereda la clase concreta `Swan`?
 
-![[Herencia de interfaces.png]]
+![[Herencia de interfaces.svg]]
 
 ¿Te rindes? La clase concreta `Swan` hereda cuatro métodos abstractos que debe sobrescribir: `getType()`, `canSwoop()`, `fly()` y `swim()`.
 

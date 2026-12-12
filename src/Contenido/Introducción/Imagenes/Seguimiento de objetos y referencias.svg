@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="250" viewBox="0 0 780 250" role="img" aria-label="Seguimiento de objetos y referencias: o pasa a apuntar a Mono">
+<title>Seguimiento de objetos y referencias: o pasa a apuntar a Mono</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="779" height="249" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="90.0" y="40.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Referencias</text>
+<text x="298.0" y="40.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Objetos</text>
+<rect x="258.0" y="59.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="298.0" y="80.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Tortuga</text>
+<rect x="258.0" y="119.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="298.0" y="140.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Mono</text>
+<rect x="258.0" y="179.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="298.0" y="200.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Conejo</text>
+<rect x="30.0" y="59.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="90.0" y="80.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Objeto o</text>
+<path d="M150.0,76.0 L258.0,76.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="30.0" y="119.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="90.0" y="140.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Mamífero m</text>
+<path d="M150.0,136.0 L258.0,136.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="30.0" y="179.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="90.0" y="200.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Animal a</text>
+<path d="M150.0,196.0 L258.0,196.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M358.0,136.0 L412.0,136.0" fill="none" stroke="#e06a82" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="500.0" y="40.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Referencias</text>
+<text x="708.0" y="40.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">Objetos</text>
+<rect x="668.0" y="59.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 4"/>
+<text x="708.0" y="80.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Tortuga</text>
+<rect x="668.0" y="119.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="708.0" y="140.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Mono</text>
+<rect x="668.0" y="179.0" width="80.0" height="34.0" rx="4.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="708.0" y="200.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Conejo</text>
+<rect x="440.0" y="59.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="500.0" y="80.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Objeto o</text>
+<path d="M560.0,76.0 C610.0,76.0 608.0,128.0 668.0,130.0" fill="none" stroke="#e06a82" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<rect x="440.0" y="119.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="500.0" y="140.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Mamífero m</text>
+<path d="M560.0,136.0 L668.0,136.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="440.0" y="179.0" width="120.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="500.0" y="200.6" font-size="13" fill="#EBE5E7" text-anchor="middle">Animal a</text>
+<path d="M560.0,196.0 L668.0,196.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

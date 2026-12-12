@@ -17,7 +17,7 @@ La imagen muestra la interfaz `Collection`, sus subinterfaces y algunas clases q
 
 **Se debe notar** que `Map` no implementa la interfaz `Collection`. **Se considera** parte del Java Collections Framework aunque técnicamente no sea un `Collection`. Sin embargo, es una colección (note la minúscula), en el sentido de que contiene un grupo de objetos. La razón por la que los mapas **se tratan** de forma diferente es que necesitan métodos distintos al ser pares clave/valor.
 
-![[Framework de Colecciones de Java.png]]
+![[Framework de Colecciones de Java.svg]]
 
 > ¿**Se observa** algo nuevo en la imagen? ¡Las **colecciones secuenciadas** son una novedad absoluta en Java 21! Más adelante en este capítulo **se analizarán** `SequencedSet`, `SequencedCollection` y `SequencedMap`.
 

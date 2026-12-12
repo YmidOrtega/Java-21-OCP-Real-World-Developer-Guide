@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="360" viewBox="0 0 560 360" role="img" aria-label="Clases utilizadas para mostrar el acceso privado y el acceso por paquete">
+<title>Clases utilizadas para mostrar el acceso privado y el acceso por paquete</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="559" height="359" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="520.0" height="190.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="42.0" font-size="13" fill="#9C9396" text-anchor="start">pond.duck</text>
+<rect x="44.0" y="56.0" width="222.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="111.92" y="87.0" fill="#F4C1CB">FatherDuck</text></g>
+<rect x="294.0" y="56.0" width="222.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="361.92" y="87.0" fill="#F4C1CB">MotherDuck</text></g>
+<rect x="44.0" y="126.0" width="222.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="107.61" y="157.0" fill="#F4C1CB">BadDuckling</text></g>
+<rect x="294.0" y="126.0" width="222.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="353.31" y="157.0" fill="#F4C1CB">GoodDuckling</text></g>
+<rect x="20.0" y="228.0" width="270.0" height="112.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="250.0" font-size="13" fill="#9C9396" text-anchor="start">pond.swan</text>
+<rect x="44.0" y="266.0" width="222.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="116.23" y="297.0" fill="#F4C1CB">BadCygnet</text></g>
+</g>
+</svg>

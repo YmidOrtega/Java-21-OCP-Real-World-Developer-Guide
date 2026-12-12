@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="300" viewBox="0 0 620 300" role="img" aria-label="Dependencias de zoo.animal.talks">
+<title>Dependencias de zoo.animal.talks</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="619" height="299" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="14.0" y="14.0" width="592.0" height="272.0" rx="8.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<rect x="40.0" y="40.0" width="200.0" height="70.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="380.0" y="40.0" width="200.0" height="70.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="40.0" y="190.0" width="200.0" height="70.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="380.0" y="190.0" width="200.0" height="70.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="56.92" y="80.0" fill="#EBE5E7">zoo</text><text x="84.61" y="80.0" fill="#978A8D">.</text><text x="93.84" y="80.0" fill="#EBE5E7">animal</text><text x="149.23" y="80.0" fill="#978A8D">.</text><text x="158.46" y="80.0" fill="#EBE5E7">feeding</text></g>
+<g font-size="15"><text x="410.77" y="80.0" fill="#EBE5E7">zoo</text><text x="438.46" y="80.0" fill="#978A8D">.</text><text x="447.69" y="80.0" fill="#EBE5E7">animal</text><text x="503.08" y="80.0" fill="#978A8D">.</text><text x="512.31" y="80.0" fill="#EBE5E7">care</text></g>
+<g font-size="15"><text x="66.15" y="230.0" fill="#EBE5E7">zoo</text><text x="93.84" y="230.0" fill="#978A8D">.</text><text x="103.08" y="230.0" fill="#EBE5E7">animal</text><text x="158.46" y="230.0" fill="#978A8D">.</text><text x="167.69" y="230.0" fill="#EBE5E7">talks</text></g>
+<g font-size="15"><text x="438.46" y="230.0" fill="#EBE5E7">zoo</text><text x="466.15" y="230.0" fill="#978A8D">.</text><text x="475.38" y="230.0" fill="#EBE5E7">staff</text></g>
+<path d="M380.0,75.0 L240.0,75.0" fill="none" stroke="#A39A9D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M140.0,190.0 L140.0,110.0" fill="none" stroke="#e06a82" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M240.0,190.0 L380.0,110.0" fill="none" stroke="#e06a82" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<path d="M380.0,190.0 L240.0,110.0" fill="none" stroke="#A39A9D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M480.0,190.0 L480.0,110.0" fill="none" stroke="#A39A9D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M380.0,225.0 L240.0,225.0" fill="none" stroke="#A39A9D" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

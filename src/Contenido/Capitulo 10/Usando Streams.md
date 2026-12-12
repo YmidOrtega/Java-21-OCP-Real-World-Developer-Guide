@@ -16,7 +16,7 @@ Muchas cosas pueden suceder en las estaciones de la línea de ensamblaje en el c
 - **Operaciones intermedias (_Intermediate operations_):** Transforma el stream en otro. Puede haber tan pocas o tantas operaciones intermedias como **se desee**. Dado que los streams usan evaluación perezosa, las operaciones intermedias no **se ejecutan** hasta que **se ejecute** la operación terminal.
 - **Operación terminal (_Terminal operation_):** Produce un resultado. Dado que los streams solo **se pueden** usar una vez, el stream ya no es válido después de que una operación terminal **se completa**.
   
-![[Stream pipeline.jpeg]]
+![[Stream pipeline.svg]]
 
 **Hay que notar** que las operaciones son desconocidas desde afuera. Al ver la línea de ensamblaje desde el exterior, solo **se importa** lo que entra y sale. Lo que sucede en el medio es un detalle de implementación.
 
@@ -36,7 +36,7 @@ Una fábrica típicamente tiene un capataz que supervisa el trabajo. Java actúa
 
 **Se verán** algunos ejemplos de esto. No **se está** usando código en estos ejemplos porque es realmente importante entender el concepto del stream pipeline antes de comenzar a escribir el código. La imagen muestra un stream pipeline con una operación intermedia.
 
-![[Pasos en la ejecución de un stream pipeline.jpeg]]
+![[Pasos en la ejecución de un stream pipeline.svg]]
 
 **Se observa** lo que sucede desde el punto de vista del capataz. Primero, **ve** que la fuente está tomando letreros de la caja. El capataz **establece** un trabajador en la mesa para desempacar la caja y dice que **espere** una señal para comenzar. Luego, el capataz **ve** la operación intermedia para pintar el letrero. **Establece** un trabajador con pintura y dice que **espere** una señal para comenzar. Finalmente, el capataz **ve** la operación terminal para poner los letreros en un montón. **Establece** un trabajador para hacer esto y **grita** a los tres trabajadores que deben empezar.
 
@@ -44,7 +44,7 @@ Supongamos que hay dos letreros en la caja. El Paso 1 es el primer trabajador to
 
 El capataz es inteligente y puede tomar decisiones sobre cómo realizar mejor el trabajo según lo que **se necesite**. Como ejemplo, **se explora** el stream pipeline en la siguiente imagen.
 
-![[Un stream pipeline con un límite.jpeg]]
+![[Un stream pipeline con un límite.svg]]
 
 El capataz todavía **ve** una fuente de tomar letreros de la caja y **asigna** un trabajador para hacer eso bajo demanda. Todavía **ven** una operación intermedia para pintar y **establecen** otro trabajador con instrucciones para esperar y luego pintar. Luego, **ven** un paso intermedio en el que solo **se necesitan** dos letreros. **Establecen** un trabajador para contar los letreros que pasan y notificar al capataz cuando el trabajador haya visto dos. Finalmente, **establecen** un trabajador para la operación terminal de poner los letreros en un montón.
 
@@ -691,7 +691,7 @@ Una vez que **se empieza** a usar streams en el código, **se puede** encontrar 
 
 En este ejemplo, **se ven** las tres partes del pipeline. La imagen a continuación muestra cómo cada operación intermedia en el pipeline **alimenta** a la siguiente.
 
-![[Stream pipeline con múltiples operaciones intermedias.jpeg]]
+![[Stream pipeline con múltiples operaciones intermedias.svg]]
 
 **Hay que recordar** que el capataz de la línea de ensamblaje está **determinando** cómo implementar mejor el stream pipeline. **Establecen** todas las mesas con instrucciones para esperar antes de comenzar. Le **dicen** al trabajador de `limit()` que les informe cuando hayan pasado dos elementos. Le **dicen** al trabajador de `sorted()` que deben simplemente **recolectar** todos los elementos a medida que **llegan** y **ordenarlos** todos de una vez. Después de ordenarlos, deben **comenzar** a pasarlos al trabajador de `limit()` uno a la vez. Los datos **fluyen** de la siguiente manera:
 

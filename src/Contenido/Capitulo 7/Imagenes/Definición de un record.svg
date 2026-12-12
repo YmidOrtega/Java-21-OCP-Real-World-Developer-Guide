@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="740" height="230" viewBox="0 0 740 230" role="img" aria-label="Definición de un record: palabra clave, nombre y lista de campos">
+<title>Definición de un record: palabra clave, nombre y lista de campos</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="739" height="229" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="17"><text x="24.00" y="150.0" fill="#FF6B81">public</text><text x="97.23" y="150.0" fill="#FF6B81">record</text><text x="170.47" y="150.0" fill="#8FD3C7">Crane</text><text x="222.77" y="150.0" fill="#978A8D">(</text><text x="233.24" y="150.0" fill="#FF6B81">int</text><text x="275.08" y="150.0" fill="#EBE5E7">numberEggs</text><text x="379.70" y="150.0" fill="#978A8D">,</text><text x="400.62" y="150.0" fill="#F4C1CB">String</text><text x="473.86" y="150.0" fill="#EBE5E7">name</text><text x="515.70" y="150.0" fill="#978A8D">)</text><text x="536.63" y="150.0" fill="#978A8D">{</text><text x="557.55" y="150.0" fill="#978A8D">}</text></g>
+<text x="128.6" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave record</text>
+<path d="M128.6,45.0 L128.6,133.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="226.6" y="72.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nombre del record</text>
+<path d="M196.6,77.0 L196.6,133.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M226.8,127.4 Q226.8,120.4 234.8,120.4 H366.5 Q374.5,120.4 374.5,113.4 Q374.5,120.4 382.5,120.4 H514.2 Q522.2,120.4 522.2,127.4" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="414.5" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Lista de campos encerrados entre paréntesis</text>
+<path d="M374.5,45.0 L374.5,111.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="492.3" y="206.0" font-size="12.5" fill="#EBE5E7" text-anchor="end">Puede declarar constructores, métodos y constantes opcionales</text>
+<path d="M498.3,202.0 Q540.5,199.3 552.3,158.8" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

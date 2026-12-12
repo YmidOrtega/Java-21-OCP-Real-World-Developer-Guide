@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="370" viewBox="0 0 760 370" role="img" aria-label="Sintaxis de una instrucción try con finally">
+<title>Sintaxis de una instrucción try con finally</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="759" height="369" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="60.00" y="40.0" fill="#FF6B81">try</text><text x="99.39" y="40.0" fill="#978A8D">{</text><text x="99.39" y="78.4" fill="#7B6D71">// Código protegido</text><text x="60.00" y="116.8" fill="#978A8D">}</text><text x="79.69" y="116.8" fill="#FF6B81">catch</text><text x="138.77" y="116.8" fill="#978A8D">(</text><text x="148.62" y="116.8" fill="#EBE5E7" font-style="italic">exception_type</text><text x="296.31" y="116.8" fill="#EBE5E7">identifier</text><text x="394.78" y="116.8" fill="#978A8D">)</text><text x="414.47" y="116.8" fill="#978A8D">{</text><text x="99.39" y="155.2" fill="#7B6D71">// Manejador de excepciones</text><text x="60.00" y="193.6" fill="#978A8D">}</text><text x="79.69" y="193.6" fill="#FF6B81">finally</text><text x="158.46" y="193.6" fill="#978A8D">{</text><text x="99.39" y="232.0" fill="#7B6D71">// Bloque finally</text><text x="60.00" y="270.4" fill="#978A8D">}</text></g>
+<text x="470.0" y="36.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">El bloque <tspan fill="#F2C98A">catch</tspan> es opcional</text>
+<text x="470.0" y="52.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">cuando se usa <tspan fill="#F2C98A">finally</tspan></text>
+<path d="M560.0,58.0 L560.0,84.4 Q560.0,92.4 552.0,92.4 L108.6,92.4 Q104.3,92.4 104.3,96.7 L104.3,101.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="470.0" y="189.6" font-size="12.5" fill="#EBE5E7" text-anchor="start">El bloque <tspan fill="#F2C98A">finally</tspan> siempre se</text>
+<text x="470.0" y="205.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">ejecuta, ocurra o no una</text>
+<text x="470.0" y="222.1" font-size="12.5" fill="#EBE5E7" text-anchor="start">excepción</text>
+<path d="M462.0,185.6 L174.3,187.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="51.5" y="310.4" font-size="12.5" fill="#EBE5E7" text-anchor="start">La palabra clave <tspan fill="#F2C98A">finally</tspan></text>
+<path d="M91.5,296.9 L91.5,201.1" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

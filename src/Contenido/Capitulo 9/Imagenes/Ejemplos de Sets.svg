@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="300" viewBox="0 0 800 300" role="img" aria-label="Ejemplos de Sets: HashSet por hashCode, LinkedHashSet en orden de inserción y TreeSet ordenado">
+<title>Ejemplos de Sets: HashSet por hashCode, LinkedHashSet en orden de inserción y TreeSet ordenado</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="299" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<text x="150.0" y="40.0" font-size="15" fill="#EBE5E7" text-anchor="middle" font-weight="500">HashSet</text>
+<rect x="20.0" y="56.0" width="160.0" height="36.0" rx="0.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="13"><text x="30.00" y="79.0" fill="#8FD3C7">hashCode</text><text x="94.00" y="79.0" fill="#978A8D">(</text><text x="102.00" y="79.0" fill="#978A8D">)</text></g>
+<rect x="180.0" y="56.0" width="100.0" height="36.0" rx="0.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="230.0" y="78.5" font-size="13" fill="#EBE5E7" text-anchor="middle">Datos</text>
+<rect x="20.0" y="92.0" width="160.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="114.5" font-size="13" fill="#FFB088" text-anchor="middle">-995544615</text>
+<rect x="180.0" y="92.0" width="100.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="230.0" y="114.5" font-size="13" fill="#EBE5E7" text-anchor="middle">pandas</text>
+<rect x="20.0" y="128.0" width="160.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="150.6" font-size="13" fill="#9C9396" text-anchor="middle">…</text>
+<rect x="180.0" y="128.0" width="100.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="20.0" y="164.0" width="160.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="186.6" font-size="13" fill="#FFB088" text-anchor="middle">-705903059</text>
+<rect x="180.0" y="164.0" width="100.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="230.0" y="186.6" font-size="13" fill="#EBE5E7" text-anchor="middle">cebras</text>
+<rect x="20.0" y="200.0" width="160.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="222.6" font-size="13" fill="#9C9396" text-anchor="middle">…</text>
+<rect x="180.0" y="200.0" width="100.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<rect x="20.0" y="236.0" width="160.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="100.0" y="258.6" font-size="13" fill="#FFB088" text-anchor="middle">102978519</text>
+<rect x="180.0" y="236.0" width="100.0" height="36.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="230.0" y="258.6" font-size="13" fill="#EBE5E7" text-anchor="middle">leones</text>
+<text x="450.0" y="40.0" font-size="15" fill="#EBE5E7" text-anchor="middle" font-weight="500">LinkedHashSet</text>
+<rect x="308.0" y="83.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="350.0" y="104.5" font-size="13" fill="#EBE5E7" text-anchor="middle">pandas</text>
+<rect x="408.0" y="83.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="450.0" y="104.5" font-size="13" fill="#EBE5E7" text-anchor="middle">leones</text>
+<rect x="508.0" y="83.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="550.0" y="104.5" font-size="13" fill="#EBE5E7" text-anchor="middle">cebras</text>
+<path d="M392.0,100.0 L408.0,100.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)" marker-start="url(#m0)"/>
+<path d="M492.0,100.0 L508.0,100.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)" marker-start="url(#m0)"/>
+<text x="450.0" y="146.0" font-size="12" fill="#9C9396" text-anchor="middle">orden de inserción</text>
+<text x="690.0" y="40.0" font-size="15" fill="#EBE5E7" text-anchor="middle" font-weight="500">TreeSet</text>
+<rect x="648.0" y="69.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="690.0" y="90.5" font-size="13" fill="#EBE5E7" text-anchor="middle">pandas</text>
+<rect x="593.0" y="153.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="635.0" y="174.6" font-size="13" fill="#EBE5E7" text-anchor="middle">leones</text>
+<path d="M666.9,103.0 L635.0,153.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="703.0" y="153.0" width="84.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="745.0" y="174.6" font-size="13" fill="#EBE5E7" text-anchor="middle">cebras</text>
+<path d="M713.1,103.0 L745.0,153.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="690.0" y="222.0" font-size="12" fill="#9C9396" text-anchor="middle">árbol ordenado</text>
+</g>
+</svg>

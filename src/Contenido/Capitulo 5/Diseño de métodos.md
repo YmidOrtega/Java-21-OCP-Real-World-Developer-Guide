@@ -4,7 +4,7 @@ En capítulos anteriores, se aprendió cómo escribir fragmentos de código sin 
 
 Todo programa interesante de Java que se ha visto ha tenido un método `main()`. También se pueden escribir otros métodos. Por ejemplo, se puede escribir un método básico para tomar una siesta, como se muestra a continuación.
 
-![[Declaración de método.png]]
+![[Declaración de método.svg]]
 
 A esto se le llama **declaración de método**, la cual especifica toda la información necesaria para llamarlo. Hay muchas partes, y se cubrirá cada una con más detalle. Dos de las partes (el nombre del método y la lista de parámetros) se denominan **firma del método** (_method signature_). La firma del método proporciona instrucciones sobre cómo los invocadores pueden hacer referencia a este método. La firma del método no incluye el tipo de retorno ni los modificadores de acceso, los cuales controlan desde dónde se puede referenciar el método.
 

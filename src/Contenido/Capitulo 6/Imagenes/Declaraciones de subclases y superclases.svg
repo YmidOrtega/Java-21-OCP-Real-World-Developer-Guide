@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="290" viewBox="0 0 800 290" role="img" aria-label="Declaraciones de subclase y superclase: Rhinoceros extiende Mammal">
+<title>Declaraciones de subclase y superclase: Rhinoceros extiende Mammal</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="20"><text x="40.00" y="50.0" fill="#FF6B81">public</text><text x="126.16" y="50.0" fill="#FF6B81">class</text><text x="200.00" y="50.0" fill="#F4C1CB">Mammal</text><text x="286.16" y="50.0" fill="#978A8D">{</text><text x="310.78" y="50.0" fill="#978A8D">}</text></g>
+<g font-size="20"><text x="40.00" y="250.0" fill="#FF6B81">public</text><text x="126.16" y="250.0" fill="#FF6B81">final</text><text x="200.00" y="250.0" fill="#FF6B81">class</text><text x="273.85" y="250.0" fill="#F4C1CB">Rhinoceros</text><text x="409.24" y="250.0" fill="#FF6B81">extends</text><text x="507.70" y="250.0" fill="#F4C1CB">Mammal</text><text x="593.86" y="250.0" fill="#978A8D">{</text><text x="618.48" y="250.0" fill="#978A8D">}</text></g>
+<text x="76.9" y="112.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">acceso público</text>
+<text x="76.9" y="128.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">o de paquete</text>
+<path d="M76.9,96.0 L76.9,59.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M76.9,134.0 L76.9,230.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="230.8" y="112.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra</text>
+<text x="230.8" y="128.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">clave <tspan fill="#F2C98A">class</tspan></text>
+<path d="M230.8,96.0 Q201.1,63.0 156.9,59.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M230.8,134.0 L230.8,230.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="335.4" y="168.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nombre</text>
+<text x="335.4" y="184.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">de la clase</text>
+<path d="M335.4,152.0 Q304.6,86.1 236.9,59.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M335.4,190.0 L335.4,230.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="156.9" y="168.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave</text>
+<text x="156.9" y="184.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle"><tspan fill="#F2C98A">final</tspan> (opcional)</text>
+<path d="M156.9,190.0 L156.9,230.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M409.2,226.0 Q409.2,219.0 417.2,219.0 H487.4 Q495.4,219.0 495.4,212.0 Q495.4,219.0 503.4,219.0 H573.6 Q581.6,219.0 581.6,226.0" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="495.4" y="112.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">extiende clase padre</text>
+<path d="M495.4,117.0 L495.4,210.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="700.0" y="47.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Superclase</text>
+<path d="M694.0,43.0 L329.1,43.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="700.0" y="247.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Subclase</text>
+<path d="M694.0,243.0 L636.8,243.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

@@ -16,7 +16,7 @@ Al trabajar con otros tipos, como las interfaces, **se tiende a usar** los térm
 
 **Se comenzará** con la declaración de una clase y su subclase.La imagen a continuación muestra un ejemplo de una superclase, `Mammal`, y una subclase `Rhinoceros`.
 
-![[Declaraciones de subclases y superclases.png]]
+![[Declaraciones de subclases y superclases.svg]]
 
 **Se indica** que una clase es una subclase al declararla con la palabra clave `extends`. No **se necesita** declarar nada en la superclase aparte de asegurarse de que no esté marcada como `final`. **Se detallará** más sobre esto en breve.
 
@@ -82,7 +82,7 @@ Para comprender realmente la herencia simple, puede ser útil contrastarla con l
 
 La imagen a continuación ilustra los diversos tipos de modelos de herencia. Los elementos de la izquierda se consideran herencia simple porque cada hija tiene exactamente un padre. **Se puede notar** que la herencia simple no excluye que los padres tengan múltiples hijas. El lado derecho muestra elementos que tienen herencia múltiple. Como **se puede observar**, un objeto `Perro` tiene múltiples designaciones parentales.
 
-![[Tipos de herencia.png]]
+![[Tipos de herencia.svg]]
 
 Parte de lo que hace que la herencia múltiple sea complicada es determinar de qué padre heredar valores en caso de un conflicto. Por ejemplo, si **se tiene** un objeto o método definido en todos los padres, ¿cuál hereda la hija? No existe un orden natural para los padres en este ejemplo, y es por eso que Java evita estos problemas al no permitir la herencia múltiple en absoluto.
 
@@ -101,6 +101,6 @@ La clave es que cuando Java detecta que **se define** una clase que no extiende 
 
 Por otro lado, cuando **se define** una nueva clase que extiende una clase existente, Java no extiende automáticamente la clase `Object`. Puesto que todas las clases heredan de `Object`, extender una clase existente significa que la hija ya hereda de `Object` por definición. Si **se observa** la estructura de herencia de cualquier clase, siempre terminará con `Object` en la cima del árbol, como se muestra a continuación.
 
-![[Herencia de objetos en Java.png]]
+![[Herencia de objetos en Java.svg]]
 
 Los tipos primitivos como `int` y `boolean` no heredan de `Object`, ya que no son clases. Como **se aprendió** en el Capítulo 5, mediante la conversión automática (_autoboxing_) pueden ser asignados o pasados como una instancia de una clase envoltorio (_wrapper class_) asociada, la cual sí hereda de `Object`.

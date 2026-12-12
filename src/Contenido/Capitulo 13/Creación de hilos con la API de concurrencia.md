@@ -174,7 +174,7 @@ Cuando se está apagando y las tareas se están ejecutando, `isShutdown()` **pue
 
 A menudo en Java, **necesitamos programar** una tarea para que ocurra en algún momento del futuro. Incluso podríamos necesitar programar la tarea para que ocurra repetidamente, en algún intervalo establecido. Por ejemplo, imagina que queremos revisar el suministro de comida para los animales del zoológico una vez por hora y rellenarlo según sea necesario.
 
-![[Ciclo de vida del ejecutor de hilos.jpeg]]
+![[Ciclo de vida del ejecutor de hilos.svg]]
 
 `ScheduledExecutorService`, que **es** una subinterfaz de `ExecutorService`, **se puede** usar justamente para una tarea como esta.
 

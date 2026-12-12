@@ -25,7 +25,7 @@ A continuación, se presenta la implementación del método `average()`:
 15: }
 ```
 
-![[Optional.png]]
+![[Optional.svg]]
 
 La línea 11 **retorna un `Optional` vacío** cuando no se puede calcular un promedio. Las líneas 12 y 13 suman las calificaciones. Existe una forma en programación funcional para realizar este cálculo, pero se abordará más adelante en el capítulo. De hecho, todo el método podría escribirse en una sola línea, pero eso no enseñaría cómo funciona `Optional`. La línea 14 **crea un `Optional` para envolver el promedio**. Se observa que se utiliza un método estático para crear un `Optional`. Esto se debe a que `Optional` se basa en el **patrón fábrica** (_factory pattern_) y no expone constructores públicos.
 

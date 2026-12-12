@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="330" viewBox="0 0 800 330" role="img" aria-label="Implementación de una interfaz: FieldMouse implementa Climb y CanBurrow">
+<title>Implementación de una interfaz: FieldMouse implementa Climb y CanBurrow</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="329" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="15"><text x="200.00" y="130.0" fill="#FF6B81">public</text><text x="264.62" y="130.0" fill="#FF6B81">class</text><text x="320.00" y="130.0" fill="#F4C1CB">FieldMouse</text><text x="421.54" y="130.0" fill="#FF6B81">implements</text><text x="523.09" y="130.0" fill="#F4C1CB">Climb</text><text x="569.24" y="130.0" fill="#978A8D">,</text><text x="587.70" y="130.0" fill="#F4C1CB">CanBurrow</text><text x="680.01" y="130.0" fill="#978A8D">{</text><text x="236.92" y="158.5" fill="#F2C98A">@Override</text><text x="236.92" y="187.0" fill="#FF6B81">public</text><text x="301.54" y="187.0" fill="#F4C1CB">Float</text><text x="356.93" y="187.0" fill="#8FD3C7">getSpeed</text><text x="430.77" y="187.0" fill="#978A8D">(</text><text x="440.01" y="187.0" fill="#FF6B81">int</text><text x="476.93" y="187.0" fill="#EBE5E7">age</text><text x="504.62" y="187.0" fill="#978A8D">)</text><text x="523.09" y="187.0" fill="#978A8D">{</text><text x="273.85" y="215.5" fill="#FF6B81">return</text><text x="338.47" y="215.5" fill="#FFB088">11f</text><text x="366.16" y="215.5" fill="#978A8D">;</text><text x="236.92" y="244.0" fill="#978A8D">}</text><text x="200.00" y="272.5" fill="#978A8D">}</text></g>
+<text x="336.2" y="50.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Nombre de la clase</text>
+<path d="M366.2,55.0 L366.2,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="467.7" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">palabra clave</text>
+<text x="467.7" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle"><tspan fill="#F2C98A">implements</tspan></text>
+<text x="467.7" y="62.5" font-size="12.5" fill="#EBE5E7" text-anchor="middle">(obligatoria)</text>
+<path d="M467.7,67.5 L467.7,115.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M523.1,111.0 Q523.1,104.0 531.1,104.0 H588.9 Q596.9,104.0 596.9,97.0 Q596.9,104.0 604.9,104.0 H662.8 Q670.8,104.0 670.8,111.0" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="632.9" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Nombre(s) de la interfaz</text>
+<text x="632.9" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">separados por comas (,)</text>
+<path d="M596.9,51.2 L596.9,95.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="20.0" y="154.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">anotación <tspan fill="#F2C98A">@Override</tspan></text>
+<text x="20.0" y="170.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">(opcional)</text>
+<path d="M178.0,150.5 Q205.9,143.9 232.9,153.7" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="20.0" y="221.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">palabra clave <tspan fill="#F2C98A">public</tspan></text>
+<text x="20.0" y="237.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">(obligatoria)</text>
+<path d="M186.0,217.5 Q232.3,229.4 264.6,194.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="444.6" y="156.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">Tipo de retorno covariante</text>
+<path d="M438.6,152.5 Q375.8,128.1 324.6,172.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M356.9,195.2 Q356.9,202.2 364.9,202.2 H427.4 Q435.4,202.2 435.4,209.2 Q435.4,202.2 443.4,202.2 H505.9 Q513.9,202.2 513.9,195.2" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="455.4" y="254.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">La firma coincide con el</text>
+<text x="455.4" y="270.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">método de la interfaz</text>
+<path d="M449.4,250.0 Q430.8,234.8 435.4,211.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

@@ -17,7 +17,7 @@ Si no se sigue este código, no hay motivo de pánico; se cubrirá en breve. En 
 
 La estructura de control repetitiva más simple en Java es la sentencia `while`, descrita en la imagen a continuación. Como todas las estructuras de control de repetición, tiene una **condición de terminación**, implementada como una expresión booleana. Un bucle continuará mientras esta expresión se evalúe como `true`.
 
-![[Estructura de una instrucción while.png]]
+![[Estructura de una instrucción while.svg]]
 
 Como se muestra en la imagen anterior, un bucle `while` es similar a una sentencia `if` en el sentido de que está compuesto por una expresión booleana y una sentencia, o un bloque de sentencias. Durante la ejecución, la expresión booleana se evalúa **antes** de cada iteración del bucle y sale si la evaluación devuelve `false`.
 
@@ -52,7 +52,7 @@ while (full < 5) {
 
 La segunda forma que puede tomar un bucle `while` se llama bucle `do/while`, el cual, al igual que un bucle `while`, es una estructura de control de repetición con una condición de terminación y una sentencia, o un bloque de sentencias, como se muestra a continuación.
 
-![[La estructura de una instrucción do while.png]]
+![[La estructura de una instrucción do while.svg]]
 
 A diferencia de un bucle `while`, sin embargo, un bucle `do/while` **garantiza** que la sentencia o bloque se ejecutará al menos **una vez**. Por ejemplo, ¿Cuál es la salida de las siguientes sentencias?
 

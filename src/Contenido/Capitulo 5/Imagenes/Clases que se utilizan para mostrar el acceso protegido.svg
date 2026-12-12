@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="480" viewBox="0 0 560 480" role="img" aria-label="Clases que se utilizan para mostrar el acceso protegido, por paquete">
+<title>Clases que se utilizan para mostrar el acceso protegido, por paquete</title>
+<defs></defs>
+<rect x="0.5" y="0.5" width="559" height="479" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="20.0" y="20.0" width="250.0" height="170.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="42.0" font-size="13" fill="#9C9396" text-anchor="start">pond.shore</text>
+<rect x="40.0" y="58.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="127.77" y="89.0" fill="#F4C1CB">Bird</text></g>
+<rect x="40.0" y="122.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="97.61" y="153.0" fill="#F4C1CB">BirdWatcher</text></g>
+<rect x="290.0" y="20.0" width="250.0" height="170.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="302.0" y="42.0" font-size="13" fill="#9C9396" text-anchor="start">pond.goose</text>
+<rect x="310.0" y="58.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="384.85" y="80.0" fill="#F4C1CB">Gosling</text></g>
+<g font-size="12"><text x="370.69" y="98.0" fill="#FF6B81">extends</text><text x="429.77" y="98.0" fill="#F4C1CB">Bird</text></g>
+<rect x="310.0" y="122.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="393.46" y="144.0" fill="#F4C1CB">Goose</text></g>
+<g font-size="12"><text x="370.69" y="162.0" fill="#FF6B81">extends</text><text x="429.77" y="162.0" fill="#F4C1CB">Bird</text></g>
+<rect x="20.0" y="202.0" width="250.0" height="106.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="224.0" font-size="13" fill="#9C9396" text-anchor="start">pond.inland</text>
+<rect x="40.0" y="240.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="63.15" y="271.0" fill="#F4C1CB">BirdWatcherFromAfar</text></g>
+<rect x="290.0" y="202.0" width="250.0" height="106.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="302.0" y="224.0" font-size="13" fill="#9C9396" text-anchor="start">pond.swan</text>
+<rect x="310.0" y="240.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="397.77" y="262.0" fill="#F4C1CB">Swan</text></g>
+<g font-size="12"><text x="370.69" y="280.0" fill="#FF6B81">extends</text><text x="429.77" y="280.0" fill="#F4C1CB">Bird</text></g>
+<rect x="20.0" y="324.0" width="250.0" height="106.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="32.0" y="346.0" font-size="13" fill="#9C9396" text-anchor="start">pond.duck</text>
+<rect x="40.0" y="362.0" width="210.0" height="52.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="14"><text x="93.31" y="393.0" fill="#F4C1CB">GooseWatcher</text></g>
+</g>
+</svg>

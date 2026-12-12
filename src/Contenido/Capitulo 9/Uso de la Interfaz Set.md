@@ -2,7 +2,7 @@
 
 La imagen a continuación muestra cómo **se puede** visualizar un `Set`. Lo principal que todas las implementaciones de `Set` tienen en común es que **no permiten duplicados**. A continuación, **se analizará** cada implementación que **se necesita** conocer para el examen y cómo escribir código usando `Set`.
 
-![[Ejemplo de un Set.png]]
+![[Ejemplo de un Set.svg]]
 
 ### Comparación de Implementaciones de Set
 
@@ -14,7 +14,7 @@ Finalmente, un `TreeSet` almacena sus elementos en una estructura de árbol orde
 
 La imagen a continuacion muestra cómo **se puede** visualizar el almacenamiento de estas tres clases. En la realidad, `HashSet` es más complicado, pero esta simplificación es suficiente para el propósito del examen.
 
-![[Ejemplos de Sets.png]]
+![[Ejemplos de Sets.svg]]
 
 > Para el examen, no **se necesita** saber cómo crear internamente una clase de tabla hash o de árbol (la implementación puede ser compleja). ¡Uf! ¡Solo **se necesita** saber cómo usarlas!
 

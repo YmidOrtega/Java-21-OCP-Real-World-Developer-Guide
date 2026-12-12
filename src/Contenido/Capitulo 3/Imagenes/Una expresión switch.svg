@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="370" viewBox="0 0 830 370" role="img" aria-label="Una expresión switch: asignación, palabra clave, paréntesis, default y llaves">
+<title>Una expresión switch: asignación, palabra clave, paréntesis, default y llaves</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="829" height="369" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="60.00" y="110.0" fill="#FF6B81">int</text><text x="99.39" y="110.0" fill="#EBE5E7">result</text><text x="168.31" y="110.0" fill="#E0A9B7">=</text><text x="188.00" y="110.0" fill="#FF6B81">switch</text><text x="256.93" y="110.0" fill="#978A8D">(</text><text x="266.77" y="110.0" fill="#EBE5E7">variableToTest</text><text x="404.62" y="110.0" fill="#978A8D">)</text><text x="424.32" y="110.0" fill="#978A8D">{</text><text x="99.39" y="166.0" fill="#FF6B81">case</text><text x="327.13" y="170.5" font-size="10.6" fill="#EBE5E7">1</text><text x="148.62" y="166.0" fill="#EBE5E7" xml:space="preserve">constantExpression</text><text x="345.55" y="166.0" fill="#E0A9B7">-&gt;</text><text x="375.08" y="166.0" fill="#FFB088">5</text><text x="384.93" y="166.0" fill="#978A8D">;</text><text x="99.39" y="222.0" fill="#FF6B81">case</text><text x="327.13" y="226.5" font-size="10.6" fill="#EBE5E7">2</text><text x="148.62" y="222.0" fill="#EBE5E7" xml:space="preserve">constantExpression</text><text x="335.70" y="222.0" fill="#978A8D">,</text><text x="533.91" y="226.5" font-size="10.6" fill="#EBE5E7">3</text><text x="355.39" y="222.0" fill="#EBE5E7" xml:space="preserve">constantExpression</text><text x="552.32" y="222.0" fill="#E0A9B7">-&gt;</text><text x="581.86" y="222.0" fill="#FFB088">10</text><text x="601.55" y="222.0" fill="#978A8D">;</text><text x="99.39" y="278.0" fill="#FF6B81">default</text><text x="178.16" y="278.0" fill="#E0A9B7">-&gt;</text><text x="207.70" y="278.0" fill="#FFB088">20</text><text x="227.39" y="278.0" fill="#978A8D">;</text><text x="60.00" y="306.0" fill="#978A8D">}</text><text x="69.85" y="306.0" fill="#978A8D">;</text></g>
+<text x="124.0" y="62.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Asignar expresión a valor</text>
+<path d="M124.0,67.0 L124.0,82.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M124.0,82.2 L80.8,82.2 Q74.8,82.2 74.8,88.2 L74.8,94.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M124.0,82.2 L167.2,82.2 Q173.2,82.2 173.2,88.2 L173.2,94.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="217.5" y="40.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Palabra clave switch</text>
+<path d="M217.5,45.0 L217.5,94.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="335.7" y="62.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">Paréntesis (obligatorios)</text>
+<path d="M335.7,67.0 L335.7,82.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M335.7,82.2 L267.9,82.2 Q261.9,82.2 261.9,88.2 L261.9,94.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M335.7,82.2 L403.5,82.2 Q409.5,82.2 409.5,88.2 L409.5,94.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="479.2" y="108.9" font-size="12.5" fill="#EBE5E7" text-anchor="start">Llave de inicio (obligatoria)</text>
+<path d="M473.2,104.9 L439.2,104.9" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="316.0" y="252.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Una rama default puede aparecer en cualquier lugar</text>
+<text x="316.0" y="268.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">dentro de la expresión switch y es obligatoria</text>
+<text x="316.0" y="284.5" font-size="12.5" fill="#EBE5E7" text-anchor="start">si no se manejan todos los valores posibles</text>
+<path d="M310.0,248.0 L140.9,248.0 Q133.8,248.0 133.8,255.1 L133.8,262.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="54.0" y="354.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Llave de cierre (obligatoria)</text>
+<path d="M64.9,340.5 L64.9,313.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="124.8" y="332.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">Punto y coma obligatorio si se usa con el operador de asignación</text>
+<path d="M118.8,328.0 L80.8,328.0 Q74.8,328.0 74.8,322.0 L74.8,313.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

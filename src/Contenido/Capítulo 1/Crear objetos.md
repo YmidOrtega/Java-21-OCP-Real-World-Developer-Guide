@@ -126,7 +126,7 @@ Tiny
 
 Se analizará lo que sucede aquí. Se comienza con el método `main()` porque es donde Java inicia la ejecución. En la línea 9, se invoca al constructor de `Chick`. Java crea un nuevo objeto. Primero, se inicializa `name` con "Fluffy" en la línea 2. A continuación, se ejecuta la instrucción `println()` en el inicializador de instancia en la línea 3. Una vez que se han ejecutado todos los campos e inicializadores de instancia, Java regresa al constructor. La línea 5 cambia el valor de `name` a "Tiny", y la línea 6 imprime otra instrucción. En este punto, el constructor finaliza y la ejecución regresa a la instrucción `println()` en la línea 10.
 
-![[Orden de ejecucion.gif]]
+![[Orden de ejecucion.svg]]
 
 El orden es importante para los campos y bloques de código. No es posible hacer referencia a una variable antes de que haya sido definida.
 

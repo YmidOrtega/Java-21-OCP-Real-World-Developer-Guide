@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="580" viewBox="0 0 700 580" role="img" aria-label="Migración de abajo hacia arriba: egg, después nest y al final chicken pasan al module path">
+<title>Migración de abajo hacia arriba: egg, después nest y al final chicken pasan al module path</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="699" height="579" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<circle cx="36" cy="36" r="10" fill="none" stroke="#9C9396" stroke-width="1"/>
+<text x="36.0" y="40.0" font-size="11" fill="#9C9396" text-anchor="middle">1</text>
+<text x="110.0" y="41.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">classpath</text>
+<text x="270.0" y="41.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">module path</text>
+<path d="M190,54 V256" fill="none" stroke="#3D393B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M350,20 V270" fill="none" stroke="#312D2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20,270 H350" fill="none" stroke="#312D2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="58.0" y="69.0" width="104.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="110.0" y="90.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">chicken</text>
+<rect x="58.0" y="133.0" width="104.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="110.0" y="154.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nest</text>
+<rect x="58.0" y="197.0" width="104.0" height="34.0" rx="17.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="110.0" y="218.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">egg</text>
+<path d="M110.0,103.0 L110.0,133.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M110.0,167.0 L110.0,197.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M162.0,86.0 C202.0,86.0 202.0,214.0 164.0,214.0" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<circle cx="366" cy="36" r="10" fill="none" stroke="#9C9396" stroke-width="1"/>
+<text x="366.0" y="40.0" font-size="11" fill="#9C9396" text-anchor="middle">2</text>
+<text x="440.0" y="41.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">classpath</text>
+<text x="600.0" y="41.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">module path</text>
+<path d="M520,54 V256" fill="none" stroke="#3D393B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M350,270 H680" fill="none" stroke="#312D2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="388.0" y="76.8" width="104.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="440.0" y="95.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">chicken</text>
+<text x="440.0" y="111.3" font-size="12.5" fill="#EBE5E7" text-anchor="middle">(unnamed)</text>
+<rect x="388.0" y="147.2" width="104.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="440.0" y="165.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nest</text>
+<text x="440.0" y="181.7" font-size="12.5" fill="#EBE5E7" text-anchor="middle">(unnamed)</text>
+<rect x="548.0" y="204.8" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="600.0" y="223.1" font-size="12.5" fill="#F4A7B9" text-anchor="middle">egg</text>
+<text x="600.0" y="239.3" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<path d="M440.0,120.8 L440.0,147.2" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M492.0,169.2 C537.0,169.2 503.0,226.8 548.0,226.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M492.0,98.8 C610.0,98.8 600.0,128.8 600.0,204.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<circle cx="36" cy="286" r="10" fill="none" stroke="#9C9396" stroke-width="1"/>
+<text x="36.0" y="290.0" font-size="11" fill="#9C9396" text-anchor="middle">3</text>
+<text x="110.0" y="291.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">classpath</text>
+<text x="270.0" y="291.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">module path</text>
+<path d="M190,304 V506" fill="none" stroke="#3D393B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<path d="M350,270 V520" fill="none" stroke="#312D2F" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="58.0" y="326.8" width="104.0" height="44.0" rx="22.0" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="110.0" y="345.1" font-size="12.5" fill="#EBE5E7" text-anchor="middle">chicken</text>
+<text x="110.0" y="361.3" font-size="12.5" fill="#EBE5E7" text-anchor="middle">(unnamed)</text>
+<rect x="218.0" y="384.4" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="270.0" y="402.6" font-size="12.5" fill="#F4A7B9" text-anchor="middle">nest</text>
+<text x="270.0" y="418.9" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<rect x="218.0" y="454.8" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="270.0" y="473.1" font-size="12.5" fill="#F4A7B9" text-anchor="middle">egg</text>
+<text x="270.0" y="489.3" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<path d="M162.0,348.8 C207.0,348.8 173.0,406.4 218.0,406.4" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M270.0,428.4 L270.0,454.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M110.0,370.8 C110.0,476.8 178.0,476.8 218.0,476.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<circle cx="366" cy="286" r="10" fill="none" stroke="#9C9396" stroke-width="1"/>
+<text x="366.0" y="290.0" font-size="11" fill="#9C9396" text-anchor="middle">4</text>
+<text x="440.0" y="291.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">classpath</text>
+<text x="600.0" y="291.0" font-size="13" fill="#EBE5E7" text-anchor="middle" font-weight="500">module path</text>
+<path d="M520,304 V506" fill="none" stroke="#3D393B" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 4"/>
+<rect x="548.0" y="320.4" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="600.0" y="338.6" font-size="12.5" fill="#F4A7B9" text-anchor="middle">chicken</text>
+<text x="600.0" y="354.9" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<rect x="548.0" y="387.6" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="600.0" y="405.9" font-size="12.5" fill="#F4A7B9" text-anchor="middle">nest</text>
+<text x="600.0" y="422.1" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<rect x="548.0" y="454.8" width="104.0" height="44.0" rx="22.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="600.0" y="473.1" font-size="12.5" fill="#F4A7B9" text-anchor="middle">egg</text>
+<text x="600.0" y="489.3" font-size="12.5" fill="#F4A7B9" text-anchor="middle">(named)</text>
+<path d="M600.0,364.4 L600.0,387.6" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M600.0,431.6 L600.0,454.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M652.0,342.4 C692.0,342.4 692.0,476.8 654.0,476.8" fill="none" stroke="#A39A9D" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="26.0" y="540.0" width="30.0" height="18.0" rx="9.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="64.0" y="553.0" font-size="12" fill="#9C9396" text-anchor="start">sin módulo</text>
+<rect x="186.0" y="540.0" width="30.0" height="18.0" rx="9.0" fill="#151415" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="4 3"/>
+<text x="224.0" y="553.0" font-size="12" fill="#9C9396" text-anchor="start">unnamed</text>
+<rect x="346.0" y="540.0" width="30.0" height="18.0" rx="9.0" fill="#252324" stroke="#4A4547" stroke-width="1.2"/>
+<text x="384.0" y="553.0" font-size="12" fill="#9C9396" text-anchor="start">automatic</text>
+<rect x="506.0" y="540.0" width="30.0" height="18.0" rx="9.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="544.0" y="553.0" font-size="12" fill="#9C9396" text-anchor="start">named</text>
+</g>
+</svg>

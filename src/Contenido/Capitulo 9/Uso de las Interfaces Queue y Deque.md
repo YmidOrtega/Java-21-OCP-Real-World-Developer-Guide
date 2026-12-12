@@ -4,13 +4,13 @@ Un `Deque` (cola de doble extremo; _double-ended queue_), a menudo pronunciado "
 
 **Se puede** visualizar una cola de doble extremo como se muestra en la imagen.
 
-![[Ejemplo de un Deque.png]]
+![[Ejemplo de un Deque.svg]]
 
 Suponiendo que **se está** usando esto como una cola FIFO. Rover es el primero, lo que significa que fue el primero en llegar. Bella es la última, lo que significa que fue la última en llegar y tiene la espera más larga por delante. Todas las colas tienen requisitos específicos para añadir y eliminar el siguiente elemento. Más allá de eso, cada una ofrece diferente funcionalidad. A continuación **se analizan** las implementaciones que **se necesitan** conocer y los métodos disponibles.
 
 ### Comparación de Implementaciones de Deque
 
-Revisando la imagen [[Framework de Colecciones de Java.png]] una vez más (¡ya **se debería** conocer bien a estas alturas!), tanto `LinkedList` como `ArrayDeque` implementan la interfaz `Deque`, la cual hereda de `Queue`. Ya **se vio** `LinkedList` anteriormente en la sección de `List`. El principal beneficio de un `LinkedList` es que implementa tanto la interfaz `List` como `Deque`. La desventaja (_trade-off_) es que no es tan eficiente como una cola "pura". **Se puede** usar la clase `ArrayDeque` si no **se necesitan** los métodos de `List`.
+Revisando la imagen [[Framework de Colecciones de Java.svg]] una vez más (¡ya **se debería** conocer bien a estas alturas!), tanto `LinkedList` como `ArrayDeque` implementan la interfaz `Deque`, la cual hereda de `Queue`. Ya **se vio** `LinkedList` anteriormente en la sección de `List`. El principal beneficio de un `LinkedList` es que implementa tanto la interfaz `List` como `Deque`. La desventaja (_trade-off_) es que no es tan eficiente como una cola "pura". **Se puede** usar la clase `ArrayDeque` si no **se necesitan** los métodos de `List`.
 
 ### Trabajo con Métodos de Queue y Deque
 
@@ -55,7 +55,7 @@ Deque<Integer> deque = new LinkedList<>();
 
 Esto es un poco más complicado, así que **se usa** la imagen a continuación para mostrar cómo se ve la cola en cada paso del código.
 
-![[Trabajar con un Deque.png]]
+![[Trabajar con un Deque.svg]]
 
 Las líneas 13 y 14 añaden con éxito un elemento al frente y al final de la cola, respectivamente. Algunas colas tienen un tamaño limitado, lo que causaría que el intento de ofrecer (_offering_) un elemento a la cola falle. No **se encontrará** un escenario como ese en el examen. La línea 15 observa el primer elemento de la cola, pero no lo elimina. Las líneas 16 y 17 eliminan los elementos de la cola, uno de cada extremo. Esto da como resultado una cola vacía. Las líneas 18 y 19 intentan observar el primer elemento de la cola, lo que da como resultado `null`.
 
@@ -77,7 +77,7 @@ Deque<Integer> stack = new ArrayDeque<>();
 
 Esta vez, la imagen muestra cómo se ve la pila en cada paso del código.
 
-![[Trabajar con un Srack.png]]
+![[Trabajar con un Srack.svg]]
 
 Las líneas 13 y 14 colocan con éxito un elemento en el frente / parte superior de la pila. El código restante también observa el frente.
 

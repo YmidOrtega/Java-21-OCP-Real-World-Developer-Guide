@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="330" viewBox="0 0 780 330" role="img" aria-label="Sintaxis de una instrucción try: llaves requeridas, tipo e identificador de la excepción">
+<title>Sintaxis de una instrucción try: llaves requeridas, tipo e identificador de la excepción</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="779" height="329" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="16"><text x="170.00" y="80.0" fill="#FF6B81">try</text><text x="209.39" y="80.0" fill="#978A8D">{</text><text x="209.39" y="118.4" fill="#7B6D71">// Código protegido</text><text x="170.00" y="156.8" fill="#978A8D">}</text><text x="189.69" y="156.8" fill="#FF6B81">catch</text><text x="248.77" y="156.8" fill="#978A8D">(</text><text x="258.62" y="156.8" fill="#EBE5E7" font-style="italic">exception_type</text><text x="406.31" y="156.8" fill="#EBE5E7">identifier</text><text x="504.78" y="156.8" fill="#978A8D">)</text><text x="524.47" y="156.8" fill="#978A8D">{</text><text x="209.39" y="195.2" fill="#7B6D71">// Manejador de excepciones</text><text x="170.00" y="233.6" fill="#978A8D">}</text></g>
+<text x="154.8" y="34.0" font-size="12.5" fill="#EBE5E7" text-anchor="start">La palabra clave <tspan fill="#F2C98A">try</tspan></text>
+<path d="M184.8,39.0 L184.8,64.2" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="20.0" y="112.4" font-size="12.5" fill="#EBE5E7" text-anchor="start">Se requieren</text>
+<text x="20.0" y="128.7" font-size="12.5" fill="#EBE5E7" text-anchor="start">llaves.</text>
+<path d="M120.0,108.4 Q177.1,123.2 223.2,86.5" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M120.0,108.4 Q157.9,106.2 172.9,141.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="174.3" y="271.6" font-size="12.5" fill="#EBE5E7" text-anchor="start">La palabra clave <tspan fill="#F2C98A">catch</tspan></text>
+<path d="M198.6,258.1 L198.6,164.3" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="590.0" y="108.4" font-size="12.5" fill="#EBE5E7" text-anchor="start">El identificador del</text>
+<text x="590.0" y="124.7" font-size="12.5" fill="#EBE5E7" text-anchor="start">objeto de excepción</text>
+<path d="M584.0,104.4 Q508.8,84.2 455.5,141.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="590.0" y="185.2" font-size="12.5" fill="#EBE5E7" text-anchor="start">El tipo de excepción</text>
+<text x="590.0" y="201.4" font-size="12.5" fill="#EBE5E7" text-anchor="start">que se está capturando</text>
+<path d="M584.0,181.2 Q457.5,147.1 327.5,164.3" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

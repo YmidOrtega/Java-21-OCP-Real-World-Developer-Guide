@@ -91,7 +91,7 @@ Si bien la imagen muestra un ejemplo clásico basado en hilos de una condición 
 
 ¿Qué resultado **devuelve** el servidor web cuando ambos usuarios intentan crear una cuenta con el mismo nombre de usuario en la imagen?
 
-![[Condición de carrera en la creación de usuarios.jpg]]
+![[Condición de carrera en la creación de usuarios.svg]]
 
 ### Posibles resultados de esta condición de carrera
 

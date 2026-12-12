@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="817" height="160" viewBox="0 0 817 160" role="img" aria-label="Un stream pipeline con un límite: pintar letrero y solo hacer 2 letreros">
+<title>Un stream pipeline con un límite: pintar letrero y solo hacer 2 letreros</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#A39A9D"/></marker></defs>
+<rect x="0.5" y="0.5" width="816" height="159" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="24.0" y="55.0" width="174.5" height="50.0" rx="25.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="111.2" y="75.5" font-size="15" fill="#F4A7B9" text-anchor="middle">Saca el letrero</text>
+<text x="111.2" y="95.0" font-size="15" fill="#F4A7B9" text-anchor="middle">de la caja</text>
+<rect x="238.5" y="37.0" width="350.0" height="86.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="413.5" y="63.0" font-size="16" fill="#EBE5E7" text-anchor="middle">Operaciones intermedias</text>
+<rect x="628.5" y="55.0" width="165.2" height="50.0" rx="25.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="711.1" y="75.5" font-size="15" fill="#F4A7B9" text-anchor="middle">Pon el letrero</text>
+<text x="711.1" y="95.0" font-size="15" fill="#F4A7B9" text-anchor="middle">en la pila</text>
+<path d="M198.5,80.0 L238.5,80.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M588.5,80.0 L628.5,80.0" fill="none" stroke="#A39A9D" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<rect x="248.5" y="83.0" width="134.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="315.5" y="102.0" font-size="13" fill="#EBE5E7" text-anchor="middle">Pintar letrero</text>
+<rect x="404.5" y="83.0" width="174.0" height="28.0" rx="3.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="491.5" y="102.0" font-size="13" fill="#EBE5E7" text-anchor="middle">Solo haz 2 letreros</text>
+<path d="M382.5,97.0 L404.5,97.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

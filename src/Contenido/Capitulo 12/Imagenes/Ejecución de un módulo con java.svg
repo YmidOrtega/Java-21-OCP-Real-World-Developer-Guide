@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="190" viewBox="0 0 800 190" role="img" aria-label="Ejecución de un módulo con java: ruta de módulos, módulo, paquete y clase">
+<title>Ejecución de un módulo con java: ruta de módulos, módulo, paquete y clase</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="799" height="189" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="17"><text x="20.00" y="100.0" fill="#EBE5E7">java</text><text x="72.31" y="100.0" fill="#EBE5E7">-</text><text x="82.77" y="100.0" fill="#EBE5E7">-</text><text x="93.23" y="100.0" fill="#EBE5E7">module</text><text x="156.00" y="100.0" fill="#EBE5E7">-</text><text x="166.47" y="100.0" fill="#EBE5E7">path</text><text x="218.77" y="100.0" fill="#EBE5E7">mods</text><text x="271.08" y="100.0" fill="#EBE5E7">-</text><text x="281.54" y="100.0" fill="#EBE5E7">-</text><text x="292.01" y="100.0" fill="#EBE5E7">module</text><text x="365.24" y="100.0" fill="#EBE5E7">book</text><text x="407.09" y="100.0" fill="#EBE5E7">.</text><text x="417.55" y="100.0" fill="#EBE5E7">module</text><text x="480.32" y="100.0" fill="#EBE5E7">/</text><text x="490.78" y="100.0" fill="#EBE5E7">com</text><text x="522.17" y="100.0" fill="#EBE5E7">.</text><text x="532.63" y="100.0" fill="#EBE5E7">sybex</text><text x="584.94" y="100.0" fill="#EBE5E7">.</text><text x="595.40" y="100.0" fill="#EBE5E7">OCP</text></g>
+<path d="M72.3,82.4 Q72.3,75.4 80.3,75.4 H158.5 Q166.5,75.4 166.5,68.4 Q166.5,75.4 174.5,75.4 H252.6 Q260.6,75.4 260.6,82.4" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="166.5" y="60.4" font-size="12.5" fill="#EBE5E7" text-anchor="middle">ubicación de los módulos</text>
+<text x="485.6" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">separador de</text>
+<text x="485.6" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">módulo/paquete</text>
+<path d="M485.6,51.2 L485.6,82.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="611.1" y="30.0" font-size="12.5" fill="#EBE5E7" text-anchor="middle">nombre</text>
+<text x="611.1" y="46.2" font-size="12.5" fill="#EBE5E7" text-anchor="middle">de la clase</text>
+<path d="M611.1,51.2 L611.1,82.4" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M365.2,110.8 Q365.2,117.8 373.2,117.8 H414.8 Q422.8,117.8 422.8,124.8 Q422.8,117.8 430.8,117.8 H472.3 Q480.3,117.8 480.3,110.8" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="436.8" y="144.8" font-size="12.5" fill="#EBE5E7" text-anchor="end">nombre del módulo</text>
+<path d="M490.8,110.8 Q490.8,117.8 498.8,117.8 H529.9 Q537.9,117.8 537.9,124.8 Q537.9,117.8 545.9,117.8 H576.9 Q584.9,117.8 584.9,110.8" fill="none" stroke="#e06a82" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="523.9" y="144.8" font-size="12.5" fill="#EBE5E7" text-anchor="start">nombre del paquete</text>
+</g>
+</svg>

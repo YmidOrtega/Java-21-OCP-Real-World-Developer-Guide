@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-label="Objeto frente a referencia: tres referencias de distinto tipo al mismo objeto Lemur">
+<title>Objeto frente a referencia: tres referencias de distinto tipo al mismo objeto Lemur</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="719" height="399" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="450.0" y="120.0" width="250.0" height="200.0" rx="6.0" fill="#121112" stroke="#2D2B2C" stroke-width="1.2"/>
+<text x="575.0" y="108.0" font-size="13" fill="#EBE5E7" text-anchor="middle">Objeto <tspan fill="#F2C98A">Lemur</tspan> en memoria</text>
+<rect x="468.0" y="140.0" width="214.0" height="50.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M575,140 V190" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="490.00" y="171.0" fill="#EBE5E7">age</text></g>
+<g font-size="15"><text x="612.00" y="171.0" fill="#FFB088">10</text></g>
+<g font-size="15"><text x="470.00" y="234.0" fill="#8FD3C7">hasHair</text><text x="534.62" y="234.0" fill="#978A8D">(</text><text x="543.85" y="234.0" fill="#978A8D">)</text></g>
+<g font-size="15"><text x="470.00" y="262.0" fill="#8FD3C7">isTailStriped</text><text x="590.00" y="262.0" fill="#978A8D">(</text><text x="599.23" y="262.0" fill="#978A8D">)</text></g>
+<text x="24.0" y="40.0" font-size="13" fill="#EBE5E7" text-anchor="start">Referencia de la interfaz <tspan fill="#F2C98A">HasTail</tspan></text>
+<rect x="24.0" y="52.0" width="260.0" height="50.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M150,52 V102" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="40.00" y="83.0" fill="#EBE5E7">hasTail</text></g>
+<circle cx="217" cy="77" r="4" fill="#e06a82"/>
+<path d="M217.0,77.0 L446.0,130.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="24.0" y="160.0" font-size="13" fill="#EBE5E7" text-anchor="start">Referencia de la clase <tspan fill="#F2C98A">Lemur</tspan></text>
+<rect x="24.0" y="172.0" width="260.0" height="50.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M150,172 V222" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="40.00" y="203.0" fill="#EBE5E7">lemur</text></g>
+<circle cx="217" cy="197" r="4" fill="#e06a82"/>
+<path d="M217.0,197.0 L446.0,180.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="24.0" y="280.0" font-size="13" fill="#EBE5E7" text-anchor="start">Referencia de la clase <tspan fill="#F2C98A">Primate</tspan></text>
+<rect x="24.0" y="292.0" width="260.0" height="50.0" rx="0.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<path d="M150,292 V342" stroke="#4A4547" stroke-width="1.2"/>
+<g font-size="15"><text x="40.00" y="323.0" fill="#EBE5E7">primate</text></g>
+<circle cx="217" cy="317" r="4" fill="#e06a82"/>
+<path d="M217.0,317.0 L446.0,230.0" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

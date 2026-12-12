@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="260" viewBox="0 0 620 260" role="img" aria-label="Operación matemática: operandos, operador y resultado asignado a c">
+<title>Operación matemática: operandos, operador y resultado asignado a c</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="619" height="259" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<g font-size="28"><text x="150.00" y="140.0" fill="#FF6B81">var</text><text x="218.92" y="140.0" fill="#EBE5E7">c</text><text x="253.39" y="140.0" fill="#E0A9B7">=</text><text x="287.85" y="140.0" fill="#EBE5E7">a</text><text x="322.31" y="140.0" fill="#E0A9B7">+</text><text x="356.77" y="140.0" fill="#EBE5E7">b</text><text x="374.01" y="140.0" fill="#978A8D">;</text></g>
+<text x="468.0" y="54.0" font-size="15" fill="#EBE5E7" text-anchor="start">Operandos</text>
+<path d="M460.0,49.0 Q362.6,39.4 296.5,111.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<path d="M460.0,49.0 Q405.2,68.9 365.4,111.6" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="468.0" y="200.0" font-size="15" fill="#EBE5E7" text-anchor="start">Operador</text>
+<path d="M460.0,195.0 Q385.7,207.7 330.9,155.8" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+<text x="30.0" y="236.0" font-size="15" fill="#EBE5E7" text-anchor="start">Resultado asignado a <tspan fill="#F2C98A">c</tspan></text>
+<path d="M262.0,230.0 Q267.0,182.6 227.5,155.8" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m0)"/>
+</g>
+</svg>

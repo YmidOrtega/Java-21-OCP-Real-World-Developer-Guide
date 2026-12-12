@@ -14,11 +14,11 @@ En otras palabras, un array es una lista ordenada. Puede contener duplicados. En
 
 La imagen a continuación muestra la forma más común de crear un array. Especifica el tipo del array (`int`) y el tamaño (3). Los corchetes indican que se trata de un array.
 
-![[La estructura básica de un array.png]]
+![[La estructura básica de un array.svg]]
 
 Cuando se utiliza esta forma para instanciar un array, todos los elementos se establecen en el **valor predeterminado** para ese tipo. Como se aprendió en el Capítulo 1, el valor predeterminado de un `int` es 0. Dado que `numbers` es una variable de referencia, apunta al objeto array, como se muestra en la siguiente imagen el valor predeterminado para todos los elementos es 0. Además, los índices comienzan en 0 y cuentan hacia arriba, tal como lo hacían para un `String`.
 
-![[Una matriz vacía.png]]
+![[Una matriz vacía.svg]]
 
 Otra forma de crear un array es especificar todos los elementos con los que debería comenzar.
 
@@ -28,7 +28,7 @@ int[] moreNumbers = new int[] {42, 55, 99};
 
 En este ejemplo, también se crea un array `int` de tamaño 3. Esta vez, se especifican los valores iniciales de esos tres elementos en lugar de usar los predeterminados. La imagen a continuación muestra cómo se ve este array.
 
-![[Una matriz inicializada.png]]
+![[Una matriz inicializada.svg]]
 
 Java reconoce que esta expresión es redundante. Dado que se está especificando el tipo del array en el lado izquierdo del signo igual, Java ya conoce el tipo. Y dado que se están especificando los valores iniciales, ya conoce el tamaño. Como atajo, Java permite escribir esto:
 
@@ -93,7 +93,7 @@ Java proporciona un método que imprime un array de forma agradable:
 
 Se puede ver el array `bugs` representado en la memoria en la siguiente figura. Hay que asegurarse de comprender esta figura. El array **no** asigna espacio para los objetos `String`. En su lugar, asigna espacio para una **referencia** a donde los objetos están realmente almacenados.
 
-![[Una matriz que apunta a cadenas.png]]
+![[Una matriz que apunta a cadenas.svg]]
 
 A modo de repaso rápido, ¿a qué se cree que apunta este array?
 
@@ -392,7 +392,7 @@ rectangle[0][1] = "set";
 
 Se puede visualizar el resultado como se muestra a continuación. Este array está escasamente poblado porque tiene muchos valores `null`. Se puede ver que `rectangle` todavía apunta a un array de tres elementos y que se tienen tres arrays de dos elementos. También se puede seguir el rastro desde la referencia hasta el único valor que apunta a un `String`. Se comienza en el índice 0 en el array superior. Luego se va al índice 1 en el siguiente array.
 
-![[Una array de arrays con poca densidad.png]]
+![[Una array de arrays con poca densidad.svg]]
 
 Aunque ese array resulta ser de forma rectangular, un array no necesita serlo. Considere este:
 
@@ -402,7 +402,7 @@ int[][] differentSizes = {{1, 4}, {3}, {9,8,7}};
 
 Todavía se comienza con un array de tres elementos. Sin embargo, esta vez los elementos en el siguiente nivel son todos de diferentes tamaños. Uno es de longitud 2, el siguiente de longitud 1 y el último de longitud 3. Vea la imagen siguiente. Esta vez el array es de primitivos, por lo que se muestran como si estuvieran en el propio array.
 
-![[Una array asimétrica de arrays.png]]
+![[Una array asimétrica de arrays.svg]]
 
 Otra forma de crear un array asimétrico es inicializar solo la primera dimensión de un array y definir el tamaño de cada componente del array en una sentencia separada.
 

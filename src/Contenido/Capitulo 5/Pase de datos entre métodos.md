@@ -49,6 +49,6 @@ public class Dog {
 
 En este caso, `speak()` llama a un método sobre el parámetro `s`. **No reasigna** `s` a un objeto diferente. En imagen que se muestra a continuación, se puede ver cómo el "paso por valor" se sigue utilizando. La variable `s` (parámetro) recibe una **copia del valor de la referencia** de la variable `name`. Esto significa que tanto `name` como `s` apuntan exactamente al **mismo objeto `StringBuilder`** en el _heap_. En consecuencia, los cambios de estado (mutaciones) realizados al objeto a través de cualquiera de las referencias son visibles para la otra.
 
-![[Copiar una referencia mediante el paso por valor.png]]
+![[Copiar una referencia mediante el paso por valor.svg]]
 
 A modo de repaso, Java utiliza el "paso por valor" para introducir datos en un método. Asignar un nuevo primitivo o una nueva referencia a un parámetro de método (usando `=`) no cambia la variable del invocador. Sin embargo, llamar a métodos mutadores en una referencia a un objeto (como `append`, `setX`, etc.) **sí afectará** el estado del objeto visto por el invocador, porque ambas referencias apuntan al mismo objeto subyacente.

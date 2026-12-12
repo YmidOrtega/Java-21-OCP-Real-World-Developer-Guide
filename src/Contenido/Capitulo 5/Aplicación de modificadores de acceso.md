@@ -13,7 +13,7 @@ Se comenzará con el acceso privado, que es el más simple. **Solo el código de
 
 Primero, observe la imagen a continuación que muestra las clases que se utilizarán para explorar el acceso privado y de paquete. Los cuadros grandes son los nombres de los paquetes. Los cuadros más pequeños dentro de ellos son las clases de cada paquete. Se puede consultar esta imagen si se desea ver rápidamente cómo se relacionan las clases.
 
-![[Clases utilizadas para mostrar el acceso privado y el acceso por paquetes.png]]
+![[Clases utilizadas para mostrar el acceso privado y el acceso por paquetes.svg]]
 
 Este es un código perfectamente legal porque todo está en una sola clase:
 
@@ -109,7 +109,7 @@ Al extender una clase, la subclase obtiene acceso a todos los miembros `protecte
 
 La siguiente imagen muestra las muchas clases que se crean en esta sección. Hay varias clases y paquetes, así que no hay que preocuparse por retenerlos todos en la memoria. Simplemente se puede revisar esta imagen a medida que se avanza.
 
-![[Clases que se utilizan para mostrar el acceso protegido.png]]
+![[Clases que se utilizan para mostrar el acceso protegido.svg]]
 
 Primero, se crea una clase `Bird` y se da acceso `protected` a sus miembros:
 
