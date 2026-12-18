@@ -56,9 +56,10 @@ trademarks of Oracle and/or its affiliates. For the exam's current format, price
 ---
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/img/plate-dark.svg" />
-  <img src="docs/img/plate-light.svg" alt="Plate: Java 21 OCP Guide, handbuilt by Ymid Ortega, exam 1Z0-830, study notes in Spanish, Obsidian, since 2026. Serial: review questions per chapter, 1 to 13, adding up to 313" width="880" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/img/seal-dark.svg" />
+  <img src="docs/img/seal-light.svg" alt="Seal: Java 21 OCP Guide, handbuilt by Ymid, exam 1Z0-830, study notes in Spanish, Obsidian, since 2026. Serial: review questions per chapter, 1 to 13, adding up to 313" width="880" />
 </picture>
 
 <sub>The serial is the number of review questions in each chapter, 1 to 13, counted from each
-`Preguntas de repaso.md`. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
+`Preguntas de repaso.md`.
+Each tick of the ring is a question, with a long one opening each chapter. By [Ymid Ortega](https://github.com/YmidOrtega).</sub>
