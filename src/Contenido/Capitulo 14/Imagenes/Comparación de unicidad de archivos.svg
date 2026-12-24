@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="362" viewBox="0 0 420 362" role="img" aria-label="Comparación de unicidad de archivos: snake es un enlace simbólico a cobra">
+<title>Comparación de unicidad de archivos: snake es un enlace simbólico a cobra</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker></defs>
+<rect x="0.5" y="0.5" width="419" height="361" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="24.0" y="24.0" width="88.3" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="68.2" y="43.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">animals</text>
+<rect x="54.0" y="64.0" width="71.1" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="89.5" y="83.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">cobra</text>
+<path d="M39.0,54.0 L39.0,73.0 Q39.0,79.0 45.0,79.0 L54.0,79.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.0" y="104.0" width="79.7" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="93.8" y="123.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">monkey</text>
+<path d="M39.0,54.0 L39.0,113.0 Q39.0,119.0 45.0,119.0 L54.0,119.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="144.0" width="96.9" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="132.5" y="163.9" font-size="14" fill="#F4A7B9" text-anchor="middle">tail.gif</text>
+<path d="M69.0,134.0 L69.0,153.0 Q69.0,159.0 75.0,159.0 L84.0,159.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="184.0" width="96.9" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="132.5" y="203.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ears.png</text>
+<path d="M69.0,134.0 L69.0,193.0 Q69.0,199.0 75.0,199.0 L84.0,199.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.0" y="224.0" width="62.5" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="85.2" y="243.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">wolf</text>
+<path d="M39.0,54.0 L39.0,233.0 Q39.0,239.0 45.0,239.0 L54.0,239.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="264.0" width="96.9" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="132.5" y="283.9" font-size="14" fill="#F4A7B9" text-anchor="middle">ears.png</text>
+<path d="M69.0,254.0 L69.0,273.0 Q69.0,279.0 75.0,279.0 L84.0,279.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.0" y="304.0" width="71.1" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="89.5" y="323.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">snake</text>
+<path d="M39.0,54.0 L39.0,313.0 Q39.0,319.0 45.0,319.0 L54.0,319.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="54.0" y="304.0" width="71.1" height="30.0" rx="4.0" fill="none" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="89.5" y="323.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">snake</text>
+<path d="M125.1,319.0 H236.0 Q250.0,319.0 250.0,305.0 V93.0 Q250.0,79.0 236.0,79.0 H127.1" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m0)"/>
+<text x="260.0" y="199.0" font-size="12" fill="#e06a82" text-anchor="start">enlace simbólico</text>
+</g>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="290" viewBox="0 0 460 290" role="img" aria-label="Sistema de archivos con ciclo: allBirds enlaza de vuelta a birds">
+<title>Sistema de archivos con ciclo: allBirds enlaza de vuelta a birds</title>
+<defs><marker id="m0" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#e06a82"/></marker><marker id="m1" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0,0.5 L10,5 L0,9.5 z" fill="#F2C98A"/></marker></defs>
+<rect x="0.5" y="0.5" width="459" height="289" rx="10" fill="#0c0b0c" stroke="#312D2F"/>
+<g font-family="'Fira Code', 'JetBrains Mono', monospace" style="font-variant-ligatures: none">
+<rect x="24.0" y="24.0" width="71.1" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="59.5" y="43.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">birds</text>
+<rect x="54.0" y="64.0" width="71.1" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="89.5" y="83.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">robin</text>
+<path d="M39.0,54.0 L39.0,73.0 Q39.0,79.0 45.0,79.0 L54.0,79.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="104.0" width="96.9" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="132.5" y="123.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">pictures</text>
+<path d="M69.0,94.0 L69.0,113.0 Q69.0,119.0 75.0,119.0 L84.0,119.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="114.0" y="144.0" width="96.9" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="162.5" y="163.9" font-size="14" fill="#F4A7B9" text-anchor="middle">nest.png</text>
+<path d="M99.0,134.0 L99.0,153.0 Q99.0,159.0 105.0,159.0 L114.0,159.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="114.0" y="184.0" width="105.5" height="30.0" rx="15.0" fill="#3a1f25" stroke="#6B3442" stroke-width="1.2"/>
+<text x="166.8" y="203.9" font-size="14" fill="#F4A7B9" text-anchor="middle">wings.gif</text>
+<path d="M99.0,134.0 L99.0,193.0 Q99.0,199.0 105.0,199.0 L114.0,199.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="224.0" width="96.9" height="30.0" rx="4.0" fill="#151415" stroke="#4A4547" stroke-width="1.2"/>
+<text x="132.5" y="243.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">allBirds</text>
+<path d="M69.0,94.0 L69.0,233.0 Q69.0,239.0 75.0,239.0 L84.0,239.0" fill="none" stroke="#A39A9D" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="84.0" y="224.0" width="96.9" height="30.0" rx="4.0" fill="none" stroke="#4A4547" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="132.5" y="243.9" font-size="14" fill="#EBE5E7" text-anchor="middle" font-weight="500">allBirds</text>
+<path d="M180.9,239.0 H276.0 Q290.0,239.0 290.0,225.0 V53.0 Q290.0,39.0 276.0,39.0 H97.1" fill="none" stroke="#e06a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 4" marker-end="url(#m0)"/>
+<text x="300.0" y="139.0" font-size="12" fill="#e06a82" text-anchor="start">enlace</text>
+<text x="300.0" y="154.6" font-size="12" fill="#e06a82" text-anchor="start">simbólico</text>
+<path d="M215.1,79.0 L129.1,79.0" fill="none" stroke="#F2C98A" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m1)"/>
+<text x="221.1" y="84.0" font-size="13" fill="#F2C98A" text-anchor="start" font-style="italic">inicio</text>
+</g>
+</svg>
